@@ -74,12 +74,12 @@
    "date": "2026-12-05",
    "status": "published",
    "title": {
-    "en": "Bitcoin Just Crashed. Is Any Money Real?",
-    "zh": "比特币崩了。有哪种钱是真的吗？"
+    "en": "Bitcoin Crashed Again. Is Your Money Any More Real?",
+    "zh": "比特币又崩了。你的钱就更真实吗？"
    },
    "why": {
-    "en": "Your salary, savings and rent work only because everyone accepts them. This week Bitcoin fell below $50,000, less than half its peak. Is all money just agreement, does some stand on real goods, or is leaning on any of it the mistake?",
-    "zh": "你的工资、存款和房租，只因大家都认可才成立。这周比特币跌破 5 万美元，不到高点的一半。所有的钱都只是约定吗？还是有些钱立在真实的物品上？抑或，依赖任何钱本身就是错？"
+    "en": "This week Bitcoin fell below $50,000, less than half its peak, and its fans replied that the dollar is only belief too. Your salary and savings are numbers everyone agrees to honour. Is all money just agreement, is some backed by real work, or is leaning on any of it the mistake?",
+    "zh": "这周比特币跌破 5 万美元，不到高点的一半；它的支持者回应说，美元也不过是一种信念。你的工资和存款，也只是大家同意承认的数字。所有的钱都只是约定吗？还是有些钱背后有真实的劳动？抑或，依赖任何钱本身就是错？"
    },
    "baselinePct": null,
    "joined": null,
@@ -88,22 +88,22 @@
     {
      "key": "A",
      "label": {
-      "en": "Money is only a shared agreement",
-      "zh": "钱只是一种共同的约定"
+      "en": "No — all money is just agreement",
+      "zh": "不——所有的钱都只是约定"
      }
     },
     {
      "key": "B",
      "label": {
-      "en": "Real money stands for real work and goods",
-      "zh": "真正的钱代表真实的劳动和物品"
+      "en": "Yes — when it stands for real work and goods",
+      "zh": "是——只要它代表真实的劳动和物品"
      }
     },
     {
      "key": "C",
      "label": {
-      "en": "Don't rest your life on any money",
-      "zh": "别把生活寄托在任何钱上"
+      "en": "Wrong question — no money is worth leaning on",
+      "zh": "问错了——什么钱都不值得依靠"
      }
     }
    ],
@@ -2118,8 +2118,8 @@
    "voiceId": "v-aristotle",
    "kind": "philosophy",
    "claim": {
-    "en": "I held that money exists by agreement, so it rests with us to change its value or make it useless.",
-    "zh": "我认为货币出于约定，所以它的价值由我们改变，甚至可以让它一文不值。"
+    "en": "I held that money exists not by nature but by agreement; that is what its Greek name means. Because we made it, it rests with us to change its value, or make it worthless.",
+    "zh": "我认为货币不是出于自然，而是出于约定，它的希腊名字正是这个意思。既然是我们造的，它的价值就由我们改变，甚至可以让它一文不值。"
    },
    "detail": {
     "en": "Aristotle was explaining how a city can exchange shoes for houses fairly, and coins were the only money he knew. Reading a crypto crash through him is our step. The objection is that he also calls money a security for future exchange, which only works if the agreement is stable; a currency whose value can halve in a year is barely doing the job he describes.",
@@ -2149,8 +2149,8 @@
    "voiceId": "v-hume",
    "kind": "philosophy",
    "claim": {
-    "en": "I wrote that money is not wealth but the oil of trade, an instrument we agreed on.",
-    "zh": "我写过：货币不是财富，只是贸易的润滑油，是我们约定的工具。"
+    "en": "I wrote that money is not wealth in itself, only the instrument people agreed on to ease exchange: not one of the wheels of trade, but the oil that makes them turn.",
+    "zh": "我写过：货币本身不是财富，只是人们约定用来便利交换的工具；它不是贸易的轮子，而是让轮子转动的油。"
    },
    "detail": {
     "en": "Hume was arguing against governments hoarding gold and silver, not about a currency anyone could invent. Taking him to Bitcoin is our step. The objection runs against his own oil image: oil is supposed to make trade smoother, and an asset that swings this hard is mostly held as a bet rather than used to buy anything.",
@@ -2180,8 +2180,8 @@
    "voiceId": "v-smith",
    "kind": "philosophy",
    "claim": {
-    "en": "I argued that wealth is land, houses and goods, not money, though people keep forgetting it.",
-    "zh": "我论证过：财富是土地、房屋和物品，不是货币，尽管人们总是忘记。"
+    "en": "I argued at length against the popular notion that wealth consists in money. A country's wealth is its land, houses and goods; people agree, then forget it halfway through their reasoning.",
+    "zh": "我用很长的篇幅反驳一种流行看法：财富就是货币。一个国家的财富是它的土地、房屋和物品；人们口头同意，推理到一半却又忘了。"
    },
    "detail": {
     "en": "Smith was attacking the mercantilists, who measured a nation by its gold. Using him to separate a coin's price from real wealth is our step. The objection is that he trusted gold and silver as money because they were costly to produce; on that test some defend Bitcoin, since mining it costs real energy, and Smith gives no ruling on a token that is costly to make and useless otherwise.",
@@ -2211,8 +2211,8 @@
    "voiceId": "v-marx",
    "kind": "philosophy",
    "claim": {
-    "en": "I argued that labour becomes value only when congealed in some object; a price with no labour behind it is not value.",
-    "zh": "我论证过：劳动只有凝结在物体里才成为价值；背后没有劳动的价格，不是价值。"
+    "en": "I argued that human labour creates value but becomes value only when it is congealed in some object. Money is how that value shows itself; a price with no labour behind it is empty.",
+    "zh": "我论证过：人的劳动创造价值，但只有凝结在某个物体里才成为价值。货币是这种价值显现的方式；背后没有劳动的价格是空的。"
    },
    "detail": {
     "en": "Marx was analysing commodities like linen and coats, and the money of his day was gold. Judging Bitcoin by his labour theory is our step. The objection is double: most economists reject the labour theory of value, and on its own terms Bitcoin mining is a great deal of labour and machinery, so a Marxist could just as well call it congealed labour that happens to produce nothing useful.",
@@ -2242,8 +2242,8 @@
    "voiceId": "v-epictetus",
    "kind": "philosophy",
    "claim": {
-    "en": "I taught that property is not in our power; whoever rests his peace on it hands it to others.",
-    "zh": "我教导说：财产不在我们能力之内；把平静寄托于它，就是把平静交给别人。"
+    "en": "I taught that some things are in our power and others are not. Property is not: it belongs with the weak things in others' hands, and whoever rests his peace on it hands it away.",
+    "zh": "我教导说：有些事在我们能力之内，有些不在。财产不在：它属于那些脆弱、握在别人手里的东西；把平静寄托于它，就是把平静交了出去。"
    },
    "detail": {
     "en": "Epictetus was teaching students how to live, not how to invest, and he was speaking of every kind of property alike. Applying him to a crash is our step. The objection is that he makes no difference between a reckless bet and a family's savings, and telling someone who has lost their rent money that it was never in their power is cold comfort, even if it is true.",
@@ -2273,8 +2273,8 @@
    "voiceId": "v-thoreau",
    "kind": "philosophy",
    "claim": {
-    "en": "I found that a man is rich in proportion to the things he can afford to let alone.",
-    "zh": "我发现，一个人的富有，取决于他能不去理会的东西有多少。"
+    "en": "I went to the woods and found that a man is rich in proportion to the number of things he can afford to let alone. The less a life leans on, the less can be taken from it.",
+    "zh": "我去了林中，发现一个人的富有，取决于他能够不去理会的东西有多少。一种生活依赖的越少，能被拿走的就越少。"
    },
    "detail": {
     "en": "Thoreau was describing how he chose not to buy a farm, and his point was about wanting less, not about money's nature. Applying it to a crypto crash is our step. The objection is that he could live cheaply partly because he had a family house in town and a friend's land to build on; letting things alone is easier when someone else is holding them.",
