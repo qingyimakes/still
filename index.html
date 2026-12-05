@@ -87,6 +87,22 @@ html,body{height:100%}
 html,body{-webkit-text-size-adjust:100%!important;text-size-adjust:100%!important}
 body{margin:0;background:var(--room);font-family:var(--sans);color:var(--ink);
      -webkit-font-smoothing:antialiased}
+/* Chinese (founder, 2026-12-05: keep Apple's faces, PingFang and Songti).
+   The page's lang follows the reader's choice (render()), so these apply only
+   to Chinese. Han characters fill the em box, so they need more leading than
+   Latin and a touch of open tracking, never negative; and Chinese has no
+   italic, so the browser's fake slant is switched off. */
+html[lang^="zh"]{font-synthesis-style:none;--leading-read:1.8}
+html[lang^="zh"] body{letter-spacing:.02em;line-break:strict;text-autospace:normal}
+html[lang^="zh"] p,html[lang^="zh"] li,html[lang^="zh"] .q-why{line-height:1.75}
+html[lang^="zh"] :is(.q-title,.page-title,.ob-h,.me-q,.me-pop h2,.me-id h1,.entry h2,.list-head h1,.tile h4,.book-card h4,.empty-pane h3){
+  line-height:1.36;letter-spacing:.02em}
+/* Han glyphs read larger than Latin at the same size: titles step down a
+   size, and fill their lines naturally (balance leaves short, broken lines). */
+html[lang^="zh"] .q-title{font-size:30px;text-wrap:pretty}
+html[lang^="zh"] .section-h,html[lang^="zh"] .reach{font-style:normal}
+/* English quotations keep their own spacing inside a Chinese page. */
+html[lang^="zh"] :is(q,.passage,.attrib,.en-orig,.brand,.nav-brand,.ob-brand){letter-spacing:normal}
 button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;
        text-align:left}
 a{color:inherit}
@@ -7656,6 +7672,7 @@ function viewHTML(e){
   return homeView();
 }
 function render(){
+  document.documentElement.lang = lang === 'zh' ? 'zh-Hans' : 'en';
   // Nothing re-draws the Answers page while its book is turning: rebuilding
   // it shut stopped the flip, and moving the turning book out and back in
   // cancelled the cover's turn (it snapped open) and restarted the riffle,
