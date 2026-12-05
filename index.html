@@ -2972,6 +2972,7 @@ function chatTarget(v){
   return PHIL.find(p => p.voiceId === v.id) || null;
 }
 function draw(){
+  track('draw');
   INTERP_OPEN = false;
   const pool = ANSWERS.length ? ANSWERS : quotable();
   drawn = pool[Math.floor(Math.random() * pool.length)] || null;
@@ -3870,7 +3871,7 @@ function usagePanel(){
       <div class="up-row">
         <div class="up-line"><span>${line}</span>${resets ? `<span>${t(`Resets ${resets}`, `${resets} 重置`)}</span>` : ''}</div>
         <div class="up-bar${f >= .9 ? ' low' : ''}"><i style="width:${(f * 100).toFixed(1)}%"></i></div>
-        ${guest ? `<p class="up-none">${t('Approved testers get 15 messages a day.','获批测试者每天可发 15 条消息。')}</p>` : ''}
+        ${guest ? `<p class="up-none">${t('Signed-in members get 30 messages a day.','登录会员每天可发 30 条消息。')}</p>` : ''}
       </div>
       ${usageAccess()}
     </div>`;
@@ -4608,6 +4609,7 @@ document.addEventListener('keydown', ev => {
 });
 async function shareReply(key){
   const m = msgByKey(key); if(!m) return;
+  track('share');
   const p = philById(m.id) || { name: m.name };
   const body = replyPlain(m);
   const model = m.agent && m.agent.model ? shortModel(m.agent.model) : t('an AI model','AI 模型');
@@ -5037,6 +5039,58 @@ const AGENT_URL = (() => {
     return /^https?:$/.test(u.protocol) && nearHost(location.hostname) && nearHost(u.hostname) ? u.origin : null;
   }catch(e){ return null; }
 })();
+/* Site metrics (Docs/agent/site-metrics.md): what pages people open and what
+   they do, sent to our own gate in small batches. Anonymous: no cookie, no
+   id, no account; the gate turns the visit into a daily-salted hash and keeps
+   only the country. Fixed event names and our own ids, never anything typed.
+   Off in the editor's preview, off when the browser sends Global Privacy
+   Control, and off unless the gate is this site. */
+const METRICS = (() => {
+  let on = false;
+  try{
+    on = !!AGENT_URL && new URL(AGENT_URL).origin === location.origin && !PREVIEW && !navigator.globalPrivacyControl;
+  }catch(e){}
+  const q = [];
+  let timer = null, last = '';
+  const flush = () => {
+    timer = null;
+    if(!on || !q.length) return;
+    const body = JSON.stringify({ events: q.splice(0, 40), lang, signed: !!(typeof AUTH !== 'undefined' && AUTH.session),
+      ref: document.referrer || '', tz: -new Date().getTimezoneOffset() });
+    try{
+      if(!(navigator.sendBeacon && navigator.sendBeacon(AGENT_URL + '/v1/event', new Blob([body], { type: 'text/plain' }))))
+        fetch(AGENT_URL + '/v1/event', { method: 'POST', body, keepalive: true }).catch(() => {});
+    }catch(e){}
+  };
+  const track = (e, d) => {
+    if(!on) return;
+    q.push(d === undefined || d === null ? { e } : { e, d: typeof d === 'number' ? d : String(d).slice(0, 64) });
+    if(q.length >= 40) flush(); else if(!timer) timer = setTimeout(flush, 5000);
+  };
+  // One event per page shown, not per re-draw.
+  const page = e => {
+    const [ev, d] = e.phil ? ['open_thinker', e.phil] : e.voice ? ['open_thinker', e.voice]
+      : e.work ? ['open_work', e.work] : e.book ? ['open_work', e.book] : e.thread ? ['open_thread', e.thread]
+      : ['view', e.tab === 'chat' ? 'agon' : (e.tab || 'home')];
+    const key = ev + ':' + (typeof d === 'object' ? JSON.stringify(d) : d);
+    if(key === last) return;
+    last = key;
+    track(ev, typeof d === 'string' || typeof d === 'number' ? d : null);
+  };
+  addEventListener('pagehide', flush);
+  document.addEventListener('visibilitychange', () => { if(document.visibilityState === 'hidden') flush(); });
+  // "Find this book" links, wherever they are drawn.
+  document.addEventListener('click', ev => {
+    const a = ev.target.closest && ev.target.closest('a[href]'); if(!a) return;
+    const h = a.hostname || '';
+    if(/weread\.qq\.com$/.test(h)) track('book_link', 'weread');
+    else if(/gutenberg\.org$/.test(h)) track('book_link', 'gutenberg');
+    else if(/amazon\./.test(h)) track('book_link', 'amazon');
+  }, true);
+  return { track, page, flush };
+})();
+const track = METRICS.track;
+track('visit', (stack[0] && stack[0].tab === 'chat') ? 'agon' : ((stack[0] && stack[0].tab) || 'home'));
 /* The agent's passcode for callers that are not the Mac itself. Never in
    the address (the page server logs every request line, and links get
    shared): asked for in a field when the agent answers 401, kept in this
@@ -5214,7 +5268,7 @@ function joinBody(){
       ${googleButton()}
       <button type="button" class="acc-go join-wide" data-acc-close="1">${t('Keep talking','继续对话')}</button>`;
   if(ACCESS.joined || hasAccess()) return `<p class="acc-done">${t("You're approved.", '你已获批。')}</p>
-      <p class="acc-lede">${t('15 messages a day with the thinkers.', '每天可与思想家对话 15 条。')}</p>
+      <p class="acc-lede">${t('30 messages a day with the thinkers.', '每天可与思想家对话 30 条。')}</p>
       <button type="button" class="acc-go join-wide" data-acc-close="1">${t('Start talking','开始对话')}</button>`;
   const lede = `<div class="join-top">${rpPill()}<p class="acc-lede">${
     t('Still is letting people in a few at a time.', 'Still 正在分批开放。')}</p></div>${rpLine()}`;
@@ -5411,6 +5465,7 @@ async function useCode(){
   if(AUTH.session){
     // Redeemed: approved now ("already_approved" says so too).
     setAccessState('approved'); ACCESS.joined = true; ACCESS.required = false; ACCESS.codeOpen = false;
+    track('code');
     try{ localStorage.removeItem('still.accessRequired'); localStorage.removeItem('still.c'); }catch(e){}
     if(out.status === 'already_approved') ACCESS.codeErr = '';
     refreshMe(); return render();
@@ -5496,6 +5551,7 @@ async function googleSignedIn(resp){
     if(!session) throw new Error('no session');
     setSession({ session, email: u.email, name: u.name });
     try{ localStorage.removeItem('still.c'); }catch(e){}
+    track('signin');
     // A sign-up, not a returning sign-in: the welcome. If the server does
     // not say which, the first sign-in in this browser counts as one.
     const created = out.created ?? out.new_user ?? out.is_new ?? u.created ?? u.is_new;
@@ -6406,7 +6462,7 @@ async function agentSpeak(c, cast){
           ? t("Still has reached today's limit for everyone. It resets at midnight (UTC).", 'Still 今天的总额度已用完，UTC 午夜重置。')
           : out.limit.reason === 'network_daily'
           ? t("This network has reached today's limit for signed-in messages. It resets at midnight (UTC).", '这个网络今天的登录用户消息已达上限，UTC 午夜重置。')
-          : t("Your 15 messages for today are used up. They reset at midnight (UTC).", '你今天的 15 条消息已用完，UTC 午夜重置。') });
+          : t("Your 30 messages for today are used up. They reset at midnight (UTC).", '你今天的 30 条消息已用完，UTC 午夜重置。') });
         save(); render(); return;
       }
       if(out && out.limit){
@@ -6420,8 +6476,10 @@ async function agentSpeak(c, cast){
         // Groq used up too (or a Groq-only pick): the inline line.
         if(groqHit.length){
           const names = [...new Set(groqHit.map(u => modelName(u.model || u.choice)))];
-          const parts = [t(`Today's limit for ${names.join(', ')} is used up. It resets at midnight.`,
-                           `${names.join('、')} 今天的额度已用完，午夜重置。`)];
+          // Everyone on the free models shares one daily allowance; when it
+          // is gone, say so plainly and pause (founder, 2026-12-04).
+          const parts = [t(`Still's free thinking time for today is used up for everyone, so chat is paused. It comes back at midnight (UTC). (${names.join(', ')})`,
+                           `Still 今天的免费额度已被大家用完，对话暂停，UTC 午夜恢复。（${names.join('、')}）`)];
           if(claudeHit) parts.push(claudeHit.reason === 'period'
             ? t("This period's Claude budget is used up too.", '本期的 Claude 预算也已用完。')
             : t("Claude's daily limit is used up too.", 'Claude 今天的额度也已用完。'));
@@ -7604,6 +7662,7 @@ function render(){
   // which the landing then cut off. The landing renders anyway.
   if(BOOK_FLIPPING && stack.length === 1 && here().tab === 'answers') return;
   const e = here();
+  METRICS.page(e);
   const view = document.getElementById('view');
   const html = viewHTML(e);
   // Moving between pages (see NAVIGATION): the page being left is kept as a
@@ -7811,7 +7870,7 @@ document.addEventListener('click', ev => {
 
   if((el = hit('[data-tab]')))    return tab(el.dataset.tab);
   if((el = hit('#back')))         return back();
-  if((el = hit('[data-lang]')))   { lang = el.dataset.lang; save(); return render(); }
+  if((el = hit('[data-lang]')))   { lang = el.dataset.lang; track('lang', lang); save(); return render(); }
 
   if((el = hit('[data-vote]'))){
     const card = el.closest('[data-open]') || el.closest('.q');
@@ -7828,6 +7887,7 @@ document.addEventListener('click', ev => {
       return render();
     }
     state.votes[q.id] = el.dataset.vote; save();
+    track('vote', q.id);
     // In the feed, answering is what unlocks the thread, so it opens straight
     // away rather than making the reader tap twice. Inside the thread it just
     // updates in place.

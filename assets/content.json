@@ -69,17 +69,17 @@
  },
  "questions": [
   {
-   "id": "q-art-by-bad-people",
+   "id": "q-bitcoin-crash-money-belief",
    "index": 0,
-   "date": "2026-11-13",
+   "date": "2026-12-05",
    "status": "published",
    "title": {
-    "en": "Can You Still Love the Work of Someone Who Did Terrible Things?",
-    "zh": "一个人做过可怕的事，你还能爱他的作品吗？"
+    "en": "Bitcoin Just Crashed. Is Any Money Real?",
+    "zh": "比特币崩了。有哪种钱是真的吗？"
    },
    "why": {
-    "en": "A song you have loved for years, a film that shaped you, a book you still quote — and then you learn what its maker did. Does that knowledge change what the work is, or only whether you can still enjoy it with a clear conscience?",
-    "zh": "一首你爱了多年的歌、一部塑造过你的电影、一本你至今还会引用的书——然后你得知了它的作者做过什么。这份知道，改变的是作品本身，还是只改变了你能否心安理得地继续喜欢它？"
+    "en": "Bitcoin just fell below $50,000. Is any money worth more than our belief in it?",
+    "zh": "比特币刚跌破 5 万美元。有哪种钱，值的不只是我们对它的信任？"
    },
    "baselinePct": null,
    "joined": null,
@@ -88,22 +88,22 @@
     {
      "key": "A",
      "label": {
-      "en": "Yes — judge the work, not the maker",
-      "zh": "能——评判作品，而不是作者"
+      "en": "No — it's all agreement",
+      "zh": "没有——全是约定"
      }
     },
     {
      "key": "B",
      "label": {
-      "en": "Yes, but only while remembering what they did",
-      "zh": "能，但必须同时记得他们做过什么"
+      "en": "Yes — if it stands for real goods",
+      "zh": "有——代表真实物品的钱"
      }
     },
     {
      "key": "C",
      "label": {
-      "en": "No — what they did taints the work",
-      "zh": "不能——他们做过的事玷污了作品"
+      "en": "Wrong question — don't lean on it",
+      "zh": "问错了——别把生活押在钱上"
      }
     }
    ],
@@ -112,9 +112,9 @@
      "verdict": null,
      "verdictSub": null,
      "responseIds": [
-      "q-art-by-bad-people.A.0",
-      "q-art-by-bad-people.A.1",
-      "q-art-by-bad-people.A.2"
+      "q-bitcoin-crash-money-belief.A.0",
+      "q-bitcoin-crash-money-belief.A.1",
+      "q-bitcoin-crash-money-belief.A.2"
      ],
      "workIds": []
     },
@@ -122,8 +122,9 @@
      "verdict": null,
      "verdictSub": null,
      "responseIds": [
-      "q-art-by-bad-people.B.0",
-      "q-art-by-bad-people.B.1"
+      "q-bitcoin-crash-money-belief.B.0",
+      "q-bitcoin-crash-money-belief.B.1",
+      "q-bitcoin-crash-money-belief.B.2"
      ],
      "workIds": []
     },
@@ -131,21 +132,21 @@
      "verdict": null,
      "verdictSub": null,
      "responseIds": [
-      "q-art-by-bad-people.C.0",
-      "q-art-by-bad-people.C.1"
+      "q-bitcoin-crash-money-belief.C.0",
+      "q-bitcoin-crash-money-belief.C.1"
      ],
      "workIds": []
     }
    },
    "topics": [
-    "meaning",
-    "self"
+    "money",
+    "trust"
    ]
   },
   {
    "id": "q-owe-your-parents",
    "index": 1,
-   "date": "2026-11-12",
+   "date": "2026-12-04",
    "status": "published",
    "title": {
     "en": "Do You Owe Your Parents Care When They Grow Old?",
@@ -217,83 +218,9 @@
    ]
   },
   {
-   "id": "q-phones-before-sixteen",
-   "index": 2,
-   "date": "2026-11-11",
-   "status": "published",
-   "title": {
-    "en": "Should Children Have Smartphones Before Sixteen?",
-    "zh": "孩子十六岁之前，该有智能手机吗？"
-   },
-   "why": {
-    "en": "Countries and schools are banning phones for children, and every family still has to pick an age. Underneath is an older question: does a child learn to govern itself by being protected, or by being trusted?",
-    "zh": "一些国家和学校正在禁止孩子用手机，可每个家庭仍得自己定一个年龄。底下是一个更老的问题：孩子学会管住自己，靠的是被保护，还是被信任？"
-   },
-   "baselinePct": null,
-   "joined": null,
-   "votesArePlaceholder": false,
-   "options": [
-    {
-     "key": "A",
-     "label": {
-      "en": "No — keep them out until sixteen",
-      "zh": "不——十六岁之前别给"
-     }
-    },
-    {
-     "key": "B",
-     "label": {
-      "en": "Yes, with limits set by adults",
-      "zh": "可以，但由大人设限"
-     }
-    },
-    {
-     "key": "C",
-     "label": {
-      "en": "Yes, freely — they learn by using them",
-      "zh": "可以，放手——用了才学得会"
-     }
-    }
-   ],
-   "answers": {
-    "A": {
-     "verdict": null,
-     "verdictSub": null,
-     "responseIds": [
-      "q-phones-before-sixteen.A.0",
-      "q-phones-before-sixteen.A.1"
-     ],
-     "workIds": []
-    },
-    "B": {
-     "verdict": null,
-     "verdictSub": null,
-     "responseIds": [
-      "q-phones-before-sixteen.B.0",
-      "q-phones-before-sixteen.B.1"
-     ],
-     "workIds": []
-    },
-    "C": {
-     "verdict": null,
-     "verdictSub": null,
-     "responseIds": [
-      "q-phones-before-sixteen.C.0",
-      "q-phones-before-sixteen.C.1",
-      "q-phones-before-sixteen.C.2"
-     ],
-     "workIds": []
-    }
-   },
-   "topics": [
-    "tech",
-    "love"
-   ]
-  },
-  {
    "id": "q-marry-for-love",
-   "index": 3,
-   "date": "2026-11-10",
+   "index": 2,
+   "date": "2026-12-03",
    "status": "published",
    "title": {
     "en": "Should You Marry for Love?",
@@ -365,8 +292,8 @@
   },
   {
    "id": "q-meaningless-job-double-pay",
-   "index": 4,
-   "date": "2026-11-09",
+   "index": 3,
+   "date": "2026-12-02",
    "status": "published",
    "title": {
     "en": "Would You Take a Meaningless Job for Twice the Pay?",
@@ -440,8 +367,8 @@
   },
   {
    "id": "q-old-posts-judged",
-   "index": 5,
-   "date": "2026-11-08",
+   "index": 4,
+   "date": "2026-12-01",
    "status": "published",
    "title": {
     "en": "Should People Be Judged for What They Posted Ten Years Ago?",
@@ -515,8 +442,8 @@
   },
   {
    "id": "q-selfish-no-children",
-   "index": 6,
-   "date": "2026-11-07",
+   "index": 5,
+   "date": "2026-11-30",
    "status": "published",
    "title": {
     "en": "Is It Selfish Not to Have Children?",
@@ -588,8 +515,8 @@
   },
   {
    "id": "q-live-forever",
-   "index": 7,
-   "date": "2026-11-06",
+   "index": 6,
+   "date": "2026-11-29",
    "status": "published",
    "title": {
     "en": "If You Could Live Forever in Good Health, Would You?",
@@ -661,82 +588,9 @@
    ]
   },
   {
-   "id": "q-four-day-week",
-   "index": 8,
-   "date": "2026-11-05",
-   "status": "published",
-   "title": {
-    "en": "Should Everyone Work Four Days a Week, for Four Days' Pay?",
-    "zh": "每个人都该每周工作四天，拿四天的工资吗？"
-   },
-   "why": {
-    "en": "Companies and governments are trialling the four-day week. The version that costs a fifth of your pay asks the harder question: what is a day of your life worth against a day's wages, and should one answer be set for everyone?",
-    "zh": "一些公司和政府正在试行每周四天工作制。要你少拿五分之一工资的那个版本，问的是更难的问题：你生命中的一天，和一天的工资相比，值多少？这个答案应该由所有人统一定下吗？"
-   },
-   "baselinePct": null,
-   "joined": null,
-   "votesArePlaceholder": false,
-   "options": [
-    {
-     "key": "A",
-     "label": {
-      "en": "Yes — time is worth more than the money",
-      "zh": "是——时间比钱更值"
-     }
-    },
-    {
-     "key": "B",
-     "label": {
-      "en": "No — keep the work and the pay",
-      "zh": "不——工作和工资都保留"
-     }
-    },
-    {
-     "key": "C",
-     "label": {
-      "en": "Let each person choose their own hours",
-      "zh": "让每个人自己选工时"
-     }
-    }
-   ],
-   "answers": {
-    "A": {
-     "verdict": null,
-     "verdictSub": null,
-     "responseIds": [
-      "q-four-day-week.A.0",
-      "q-four-day-week.A.1"
-     ],
-     "workIds": []
-    },
-    "B": {
-     "verdict": null,
-     "verdictSub": null,
-     "responseIds": [
-      "q-four-day-week.B.0",
-      "q-four-day-week.B.1"
-     ],
-     "workIds": []
-    },
-    "C": {
-     "verdict": null,
-     "verdictSub": null,
-     "responseIds": [
-      "q-four-day-week.C.0",
-      "q-four-day-week.C.1"
-     ],
-     "workIds": []
-    }
-   },
-   "topics": [
-    "work",
-    "money"
-   ]
-  },
-  {
    "id": "q-hard-truth-friend",
-   "index": 9,
-   "date": "2026-11-04",
+   "index": 7,
+   "date": "2026-11-28",
    "status": "published",
    "title": {
     "en": "Should You Tell a Friend a Hard Truth They Didn't Ask For?",
@@ -809,8 +663,8 @@
   },
   {
    "id": "q-nothing-to-hide",
-   "index": 10,
-   "date": "2026-10-31",
+   "index": 8,
+   "date": "2026-11-27",
    "status": "published",
    "title": {
     "en": "If You Have Nothing to Hide, Should You Mind Being Watched?",
@@ -883,8 +737,8 @@
   },
   {
    "id": "q-good-or-effective-leader",
-   "index": 11,
-   "date": "2026-10-30",
+   "index": 9,
+   "date": "2026-11-26",
    "status": "published",
    "title": {
     "en": "Would You Rather Be Led by Someone Good, or Someone Who Gets Things Done?",
@@ -957,8 +811,8 @@
   },
   {
    "id": "q-billionaire-earned-or-luck",
-   "index": 12,
-   "date": "2026-10-29",
+   "index": 10,
+   "date": "2026-11-25",
    "status": "published",
    "title": {
     "en": "Is a Billionaire's Success Earned, or Just Luck Dressed Up as Genius?",
@@ -1032,8 +886,8 @@
   },
   {
    "id": "q-partner-secrets",
-   "index": 13,
-   "date": "2026-10-28",
+   "index": 11,
+   "date": "2026-11-24",
    "status": "published",
    "title": {
     "en": "Would You Want to Know Everything Your Partner Hides From You?",
@@ -1107,8 +961,8 @@
   },
   {
    "id": "q-make-the-smartest-lead",
-   "index": 14,
-   "date": "2026-10-27",
+   "index": 12,
+   "date": "2026-11-23",
    "status": "published",
    "title": {
     "en": "If the Smartest Person in the Country Doesn't Want to Be President, Should We Make Them?",
@@ -1180,8 +1034,8 @@
   },
   {
    "id": "q-everyone-cuts-corners",
-   "index": 15,
-   "date": "2026-10-26",
+   "index": 13,
+   "date": "2026-11-22",
    "status": "published",
    "title": {
     "en": "If Everyone in Your Industry Cuts Corners, Are You a Fool for Not Doing It?",
@@ -1253,158 +1107,9 @@
    ]
   },
   {
-   "id": "q-spy-on-your-country",
-   "index": 16,
-   "date": "2026-10-25",
-   "status": "published",
-   "title": {
-    "en": "Is It Betrayal to Spy on Your Own Country to Save It?",
-    "zh": "为了拯救自己的国家而暗中对它下手，算不算背叛？"
-   },
-   "why": {
-    "en": "History has people who spied on, leaked from or worked against their own government because they believed it was heading for disaster. Were they traitors, or the most loyal people in the room?",
-    "zh": "历史上有人因为相信自己的政府正走向灾难，而对它刺探、泄密或暗中反对。他们是叛徒，还是在场最忠诚的人？"
-   },
-   "baselinePct": null,
-   "joined": null,
-   "votesArePlaceholder": false,
-   "options": [
-    {
-     "key": "A",
-     "label": {
-      "en": "No — saving the country outranks every rule",
-      "zh": "不是——救国高于一切规则"
-     }
-    },
-    {
-     "key": "B",
-     "label": {
-      "en": "Yes — a private person must obey, not judge",
-      "zh": "是——个人只能服从，不能替国家评判"
-     }
-    },
-    {
-     "key": "C",
-     "label": {
-      "en": "Yes — dissent must be open, never secret",
-      "zh": "是——反对只能公开，不能暗中"
-     }
-    }
-   ],
-   "answers": {
-    "A": {
-     "verdict": null,
-     "verdictSub": null,
-     "responseIds": [
-      "q-spy-on-your-country.A.0",
-      "q-spy-on-your-country.A.1"
-     ],
-     "workIds": []
-    },
-    "B": {
-     "verdict": null,
-     "verdictSub": null,
-     "responseIds": [
-      "q-spy-on-your-country.B.0",
-      "q-spy-on-your-country.B.1",
-      "q-spy-on-your-country.B.2"
-     ],
-     "workIds": []
-    },
-    "C": {
-     "verdict": null,
-     "verdictSub": null,
-     "responseIds": [
-      "q-spy-on-your-country.C.0",
-      "q-spy-on-your-country.C.1",
-      "q-spy-on-your-country.C.2"
-     ],
-     "workIds": []
-    }
-   },
-   "topics": [
-    "trust",
-    "power"
-   ]
-  },
-  {
-   "id": "q-wanting-power-disqualifies",
-   "index": 17,
-   "date": "2026-10-24",
-   "status": "published",
-   "title": {
-    "en": "Is Wanting Power the Thing That Should Disqualify You From Having It?",
-    "zh": "想要权力，是否正是你不该拥有它的理由？"
-   },
-   "why": {
-    "en": "We distrust people who chase power, yet almost no one gets power without chasing it. Should ambition for office count against the person who has it?",
-    "zh": "我们不信任追逐权力的人，可几乎没有人不追逐就能得到权力。对公职的野心，应该成为扣分项吗？"
-   },
-   "baselinePct": null,
-   "joined": null,
-   "votesArePlaceholder": false,
-   "options": [
-    {
-     "key": "A",
-     "label": {
-      "en": "Yes — wanting it is the warning sign",
-      "zh": "是——想要本身就是危险信号"
-     }
-    },
-    {
-     "key": "B",
-     "label": {
-      "en": "No — what matters is what they want it for",
-      "zh": "不——要看他们想用它做什么"
-     }
-    },
-    {
-     "key": "C",
-     "label": {
-      "en": "No — watch the holding, not the wanting",
-      "zh": "不——该防的是掌权，不是想要"
-     }
-    }
-   ],
-   "answers": {
-    "A": {
-     "verdict": null,
-     "verdictSub": null,
-     "responseIds": [
-      "q-wanting-power-disqualifies.A.0",
-      "q-wanting-power-disqualifies.A.1",
-      "q-wanting-power-disqualifies.A.2",
-      "q-wanting-power-disqualifies.A.3"
-     ],
-     "workIds": []
-    },
-    "B": {
-     "verdict": null,
-     "verdictSub": null,
-     "responseIds": [
-      "q-wanting-power-disqualifies.B.0",
-      "q-wanting-power-disqualifies.B.1"
-     ],
-     "workIds": []
-    },
-    "C": {
-     "verdict": null,
-     "verdictSub": null,
-     "responseIds": [
-      "q-wanting-power-disqualifies.C.0",
-      "q-wanting-power-disqualifies.C.1"
-     ],
-     "workIds": []
-    }
-   },
-   "topics": [
-    "power"
-   ]
-  },
-  {
    "id": "q-better-or-ruthless",
-   "index": 18,
-   "date": "2026-10-23",
+   "index": 14,
+   "date": "2026-11-21",
    "status": "published",
    "title": {
     "en": "Do the Most Successful Companies Win by Being Better, or by Being Ruthless?",
@@ -1477,8 +1182,8 @@
   },
   {
    "id": "q-lying-for-your-country",
-   "index": 19,
-   "date": "2026-10-22",
+   "index": 15,
+   "date": "2026-11-20",
    "status": "published",
    "title": {
     "en": "Is Lying for Your Country Different From Lying for Yourself?",
@@ -1551,84 +1256,9 @@
    ]
   },
   {
-   "id": "q-leader-like-you-or-better",
-   "index": 20,
-   "date": "2026-10-21",
-   "status": "published",
-   "title": {
-    "en": "Should a Leader Be Like You, or Better Than You?",
-    "zh": "领导者应该像你，还是比你更好？"
-   },
-   "why": {
-    "en": "Some voters want a leader who talks, lives and thinks like them. Others want someone wiser, more expert or more disciplined than they are. Which makes a better leader — and a better democracy?",
-    "zh": "有些选民希望领导者说话、生活、思考都和自己一样；另一些人想要一个比自己更有智慧、更专业、更自律的人。哪一种会是更好的领导者——又会成就更好的民主？"
-   },
-   "baselinePct": null,
-   "joined": null,
-   "votesArePlaceholder": false,
-   "options": [
-    {
-     "key": "A",
-     "label": {
-      "en": "Better than you — leading takes expertise",
-      "zh": "比你更强——领导需要专长"
-     }
-    },
-    {
-     "key": "B",
-     "label": {
-      "en": "Like you — someone who shares ordinary life",
-      "zh": "像你——和普通人过一样的日子"
-     }
-    },
-    {
-     "key": "C",
-     "label": {
-      "en": "Neither — what matters is that they answer to you",
-      "zh": "都不是——关键在于他们向你负责"
-     }
-    }
-   ],
-   "answers": {
-    "A": {
-     "verdict": null,
-     "verdictSub": null,
-     "responseIds": [
-      "q-leader-like-you-or-better.A.0",
-      "q-leader-like-you-or-better.A.1"
-     ],
-     "workIds": []
-    },
-    "B": {
-     "verdict": null,
-     "verdictSub": null,
-     "responseIds": [
-      "q-leader-like-you-or-better.B.0",
-      "q-leader-like-you-or-better.B.1"
-     ],
-     "workIds": []
-    },
-    "C": {
-     "verdict": null,
-     "verdictSub": null,
-     "responseIds": [
-      "q-leader-like-you-or-better.C.0",
-      "q-leader-like-you-or-better.C.1",
-      "q-leader-like-you-or-better.C.2",
-      "q-leader-like-you-or-better.C.3"
-     ],
-     "workIds": []
-    }
-   },
-   "topics": [
-    "power",
-    "society"
-   ]
-  },
-  {
    "id": "q-market-winner-best",
-   "index": 21,
-   "date": "2026-10-20",
+   "index": 16,
+   "date": "2026-11-19",
    "status": "published",
    "title": {
     "en": "When a Product Wins the Market, Does That Prove It's the Best One?",
@@ -1700,8 +1330,8 @@
   },
   {
    "id": "q-ai-better-than-you",
-   "index": 22,
-   "date": "2026-09-05",
+   "index": 17,
+   "date": "2026-11-18",
    "status": "published",
    "title": {
     "en": "If AI Can Do Your Job Better Than You, What Was All That Effort For?",
@@ -1774,82 +1404,9 @@
    }
   },
   {
-   "id": "q-glp1-real-self",
-   "index": 23,
-   "date": "2026-09-04",
-   "status": "published",
-   "title": {
-    "en": "If a GLP-1 Changes Your Personality, Which Version Is the Real You?",
-    "zh": "如果 GLP-1 改变了你的性格，哪个才是真正的你？"
-   },
-   "why": {
-    "en": "GLP-1 drugs were made to change appetite, but early research suggests they can reach craving and impulse too. If a pill makes you calmer and less driven, is that your real self emerging — or a sign there was never one fixed self to find?",
-    "zh": "GLP-1 药物原本用来改变食欲，但早期研究显示，它们也可能影响渴望与冲动。如果一种药让你更平静、更少被欲望驱使，那是真正的你浮现了——还是说明从来就没有一个固定的“真正的我”？"
-   },
-   "baselinePct": {
-    "A": 37,
-    "B": 34,
-    "C": 29
-   },
-   "joined": 19877,
-   "votesArePlaceholder": true,
-   "options": [
-    {
-     "key": "A",
-     "label": {
-      "en": "Neither — the real me is what I choose to do with my cravings",
-      "zh": "都不是，真正的我在于我怎样对待自己的渴望"
-     }
-    },
-    {
-     "key": "B",
-     "label": {
-      "en": "The changed one can be — judge it by its fruits, not its chemistry",
-      "zh": "改变后的那个也可以是，看它结出的果实，而不是它的化学来源"
-     }
-    },
-    {
-     "key": "C",
-     "label": {
-      "en": "No version — there is no fixed real me to find",
-      "zh": "没有哪个版本是，根本没有一个固定的真正的我"
-     }
-    }
-   ],
-   "answers": {
-    "A": {
-     "verdict": null,
-     "verdictSub": null,
-     "responseIds": [
-      "q-glp1-real-self.A.0",
-      "q-glp1-real-self.A.1"
-     ],
-     "workIds": []
-    },
-    "B": {
-     "verdict": null,
-     "verdictSub": null,
-     "responseIds": [
-      "q-glp1-real-self.B.0",
-      "q-glp1-real-self.B.1"
-     ],
-     "workIds": []
-    },
-    "C": {
-     "verdict": null,
-     "verdictSub": null,
-     "responseIds": [
-      "q-glp1-real-self.C.0",
-      "q-glp1-real-self.C.1"
-     ],
-     "workIds": []
-    }
-   }
-  },
-  {
    "id": "q-sell-eggs-sperm",
-   "index": 24,
-   "date": "2026-09-03",
+   "index": 18,
+   "date": "2026-11-17",
    "status": "published",
    "title": {
     "en": "Should people be allowed to sell their eggs or sperm?",
@@ -1921,190 +1478,9 @@
    }
   },
   {
-   "id": "q-nobody-remember",
-   "index": 25,
-   "date": "2026-09-01",
-   "status": "published",
-   "title": {
-    "en": "Nobody Is Going to Remember You. So Why Are You Trying So Hard?",
-    "zh": "几代以后，可能根本没人会记得你。那你现在为什么还这么努力？"
-   },
-   "why": {
-    "en": "Most of us will eventually disappear from collective memory. If achievement, status, and recognition are temporary, what makes the effort we put into our lives worthwhile?",
-    "zh": "我们中的绝大多数人最终都会从集体记忆中消失。如果成就、地位和认可都是暂时的，我们现在投入这么多精力生活，到底是为了什么？"
-   },
-   "baselinePct": {
-    "A": 58,
-    "B": 16,
-    "C": 26
-   },
-   "joined": 35655,
-   "votesArePlaceholder": true,
-   "options": [
-    {
-     "key": "A",
-     "label": {
-      "en": "For the doing itself — nothing needs to last",
-      "zh": "为了做这件事本身，什么都不必留下"
-     }
-    },
-    {
-     "key": "B",
-     "label": {
-      "en": "For what goes on in others after I am gone",
-      "zh": "为了我走后仍在别人身上延续的东西"
-     }
-    },
-    {
-     "key": "C",
-     "label": {
-      "en": "I should not — trying this hard is the mistake",
-      "zh": "不该这样，这么拼命本身就是错"
-     }
-    }
-   ],
-   "answers": {
-    "A": {
-     "verdict": null,
-     "verdictSub": null,
-     "responseIds": [
-      "q-nobody-remember.A.0",
-      "q-nobody-remember.A.1",
-      "q-nobody-remember.A.2",
-      "q-nobody-remember.A.3",
-      "q-nobody-remember.A.4",
-      "q-nobody-remember.A.5"
-     ],
-     "workIds": [
-      "w-meditations",
-      "w-ecclesiastes-book",
-      "w-denial-of-death",
-      "w-human-condition"
-     ]
-    },
-    "B": {
-     "verdict": null,
-     "verdictSub": null,
-     "responseIds": [
-      "q-nobody-remember.B.0",
-      "q-nobody-remember.B.1"
-     ],
-     "workIds": [
-      "w-meditations",
-      "w-ecclesiastes-book",
-      "w-denial-of-death",
-      "w-human-condition"
-     ]
-    },
-    "C": {
-     "verdict": null,
-     "verdictSub": null,
-     "responseIds": [
-      "q-nobody-remember.C.0",
-      "q-nobody-remember.C.1"
-     ],
-     "workIds": [
-      "w-meditations",
-      "w-ecclesiastes-book",
-      "w-denial-of-death",
-      "w-human-condition"
-     ]
-    }
-   }
-  },
-  {
-   "id": "q-beliefs-chosen",
-   "index": 26,
-   "date": "2026-08-31",
-   "status": "published",
-   "title": {
-    "en": "What If Most of What You Believe Was Chosen for You?",
-    "zh": "如果你相信的大多数东西，其实都是别人替你选的呢？"
-   },
-   "why": {
-    "en": "You didn't choose your birthplace, family, language, culture, or earliest values. Now algorithms also influence which ideas you encounter. If another environment could have produced a very different you, how much of your worldview can you really call your own?",
-    "zh": "你没有选择自己的出生地、家庭、语言、文化和最早接受的价值观，现在算法也在影响你会接触哪些思想。如果换一个环境就可能产生完全不同的你，你的世界观到底有多少真正属于自己？"
-   },
-   "baselinePct": {
-    "A": 58,
-    "B": 24,
-    "C": 18
-   },
-   "joined": 17030,
-   "votesArePlaceholder": true,
-   "options": [
-    {
-     "key": "A",
-     "label": {
-      "en": "Much — I can test a belief on its merits, wherever it came from",
-      "zh": "很多，无论信念从哪里来，我都能凭它本身检验它"
-     }
-    },
-    {
-     "key": "B",
-     "label": {
-      "en": "Less than I think — it takes deliberate work against the grain",
-      "zh": "比我以为的少，需要刻意逆着惯性去思考"
-     }
-    },
-    {
-     "key": "C",
-     "label": {
-      "en": "None of it fully — no worldview stands outside its making",
-      "zh": "没有一样完全属于我，没有世界观能脱离塑造它的环境"
-     }
-    }
-   ],
-   "answers": {
-    "A": {
-     "verdict": null,
-     "verdictSub": null,
-     "responseIds": [
-      "q-beliefs-chosen.A.0",
-      "q-beliefs-chosen.A.1"
-     ],
-     "workIds": [
-      "w-on-liberty",
-      "w-genealogy-of-morals",
-      "w-social-construction-reality",
-      "w-marriage-and-morals"
-     ]
-    },
-    "B": {
-     "verdict": null,
-     "verdictSub": null,
-     "responseIds": [
-      "q-beliefs-chosen.B.0",
-      "q-beliefs-chosen.B.1"
-     ],
-     "workIds": [
-      "w-on-liberty",
-      "w-genealogy-of-morals",
-      "w-social-construction-reality",
-      "w-marriage-and-morals"
-     ]
-    },
-    "C": {
-     "verdict": null,
-     "verdictSub": null,
-     "responseIds": [
-      "q-beliefs-chosen.C.0",
-      "q-beliefs-chosen.C.1",
-      "q-beliefs-chosen.C.2"
-     ],
-     "workIds": [
-      "w-on-liberty",
-      "w-genealogy-of-morals",
-      "w-social-construction-reality",
-      "w-marriage-and-morals"
-     ]
-    }
-   }
-  },
-  {
    "id": "q-nothing-happens-reason",
-   "index": 27,
-   "date": "2026-08-30",
+   "index": 19,
+   "date": "2026-11-16",
    "status": "published",
    "title": {
     "en": "Maybe Nothing Happens for a Reason. Why Do We Keep Looking for One?",
@@ -2193,8 +1569,8 @@
   },
   {
    "id": "q-belief-not-true",
-   "index": 28,
-   "date": "2026-08-29",
+   "index": 20,
+   "date": "2026-11-15",
    "status": "published",
    "title": {
     "en": "If the Belief That Changed Your Life Wasn't Literally True, Would It Matter?",
@@ -2282,8 +1658,8 @@
   },
   {
    "id": "q-unlimited-freedom",
-   "index": 29,
-   "date": "2026-08-28",
+   "index": 21,
+   "date": "2026-11-14",
    "status": "published",
    "title": {
     "en": "Maybe You Don't Want Unlimited Freedom. Maybe Nobody Does.",
@@ -2373,103 +1749,9 @@
    }
   },
   {
-   "id": "q-personality-performed",
-   "index": 30,
-   "date": "2026-08-27",
-   "status": "published",
-   "title": {
-    "en": "What If Your Personality Is Partly Something You've Learned to Perform?",
-    "zh": "如果你的「性格」，有一部分只是你慢慢学会扮演出来的呢？"
-   },
-   "why": {
-    "en": "Personality tests, attachment styles, family roles, cultural expectations and algorithms describe us in ever finer detail, and we learn to play the part. If some of your personality was learned as a role, is the role now really you, a mask over who you are, or is there no fixed you under any of it?",
-    "zh": "人格测试、依恋类型、家庭角色、文化期待和算法，越来越细致地描述我们，而我们也学着把这个角色演好。如果你的性格有一部分是学来的角色，那这个角色现在就是真正的你，还是盖在你身上的面具，又或者，底下根本没有一个固定的你？"
-   },
-   "baselinePct": {
-    "A": 40,
-    "B": 25,
-    "C": 35
-   },
-   "joined": 18680,
-   "votesArePlaceholder": true,
-   "options": [
-    {
-     "key": "A",
-     "label": {
-      "en": "Then it is really me — what I keep performing, I become",
-      "zh": "那它就是真正的我，反复扮演的，就成了我"
-     }
-    },
-    {
-     "key": "B",
-     "label": {
-      "en": "Then it is a mask over who I really am",
-      "zh": "那它只是盖在真正的我上面的面具"
-     }
-    },
-    {
-     "key": "C",
-     "label": {
-      "en": "There is no fixed me, performed or otherwise",
-      "zh": "根本没有一个固定的我，演出来的也好，不是演的也好"
-     }
-    }
-   ],
-   "answers": {
-    "A": {
-     "verdict": null,
-     "verdictSub": null,
-     "responseIds": [
-      "q-personality-performed.A.0",
-      "q-personality-performed.A.1",
-      "q-personality-performed.A.2"
-     ],
-     "workIds": [
-      "w-presentation-of-self",
-      "w-what-buddha-taught",
-      "w-nicomachean-ethics",
-      "w-essays-montaigne",
-      "w-social-construction-reality"
-     ]
-    },
-    "B": {
-     "verdict": null,
-     "verdictSub": null,
-     "responseIds": [
-      "q-personality-performed.B.0",
-      "q-personality-performed.B.1"
-     ],
-     "workIds": [
-      "w-presentation-of-self",
-      "w-what-buddha-taught",
-      "w-nicomachean-ethics",
-      "w-essays-montaigne",
-      "w-social-construction-reality"
-     ]
-    },
-    "C": {
-     "verdict": null,
-     "verdictSub": null,
-     "responseIds": [
-      "q-personality-performed.C.0",
-      "q-personality-performed.C.1",
-      "q-personality-performed.C.2",
-      "q-personality-performed.C.3"
-     ],
-     "workIds": [
-      "w-presentation-of-self",
-      "w-what-buddha-taught",
-      "w-nicomachean-ethics",
-      "w-essays-montaigne",
-      "w-social-construction-reality"
-     ]
-    }
-   }
-  },
-  {
    "id": "q-born-500-years-ago",
-   "index": 31,
-   "date": "2026-08-26",
+   "index": 22,
+   "date": "2026-11-13",
    "status": "published",
    "title": {
     "en": "If You Were Born 500 Years Ago, Would You Still Be “You”?",
@@ -2559,8 +1841,8 @@
   },
   {
    "id": "q-everyone-thinks-wrong",
-   "index": 32,
-   "date": "2026-08-25",
+   "index": 23,
+   "date": "2026-11-12",
    "status": "published",
    "title": {
     "en": "If Everyone Around You Thinks You're Wrong, When Should You Start Believing Them?",
@@ -2647,8 +1929,8 @@
   },
   {
    "id": "q-remove-painful-emotion",
-   "index": 33,
-   "date": "2026-08-24",
+   "index": 24,
+   "date": "2026-11-11",
    "status": "published",
    "title": {
     "en": "If We Could Remove Every Painful Emotion, Should We?",
@@ -2739,8 +2021,8 @@
   },
   {
    "id": "q-solved-survival",
-   "index": 34,
-   "date": "2026-08-23",
+   "index": 25,
+   "date": "2026-11-10",
    "status": "published",
    "title": {
     "en": "If Humanity Solved Every Survival Problem, What Would We Do With Ourselves?",
@@ -2831,220 +2113,251 @@
  ],
  "responses": [
   {
-   "id": "q-art-by-bad-people.A.0",
-   "questionId": "q-art-by-bad-people",
-   "optionKey": "A",
-   "voiceId": "v-croce",
-   "kind": "philosophy",
-   "claim": {
-    "en": "I held that art is independent of morality. Judging a work as art is one act; judging the artist as a man who acts in the world is another, and the first has nothing to do with the second.",
-    "zh": "我认为艺术独立于道德。把一部作品当作艺术来评判是一回事；把艺术家当作一个在世上行动的人来评判是另一回事，前者与后者毫不相干。"
-   },
-   "detail": {
-    "en": "In the Aesthetic, Croce separated contemplation from practical life, and in the same passage insisted that the artist still answers to the tribunal of moral conscience: he never excused the person. Applying this to a reader's or listener's love of a work is our step. The strongest objection is that some works are not sealed off from their making — when the wrong was done in making the work, or to the people in it, the two judgments are no longer separate.",
-    "zh": "在《美学》中，克罗齐把审美观照与实践生活分开，并在同一段里坚持艺术家仍要接受道德良知的审判：他从未替这个人开脱。把这一点用在读者或听者对作品的喜爱上，是我们的推论。最有力的反驳是：有些作品并没有与它的制作过程隔绝——如果恶行正是在创作中、或是对作品里的人犯下的，这两种评判就不再能分开。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "The aesthetic judgment on the work of art has nothing to do with the morality of the artist, in so far as he is a practical man, nor with the precautions to be taken that art may not be employed for evil purposes alien to its essence, which is pure theoretic contemplation.",
-    "zh": "The aesthetic judgment on the work of art has nothing to do with the morality of the artist, in so far as he is a practical man, nor with the precautions to be taken that art may not be employed for evil purposes alien to its essence, which is pure theoretic contemplation."
-   },
-   "origin": {
-    "en": "Italy, 1902",
-    "zh": "意大利，1902 年"
-   },
-   "source": {
-    "label": {
-     "en": "Benedetto Croce, Aesthetic as Science of Expression and General Linguistic, trans. Douglas Ainslie",
-     "zh": "克罗齐《作为表现的科学和一般语言学的美学》，安斯利 英译"
-    },
-    "url": "https://www.gutenberg.org/ebooks/9306"
-   }
-  },
-  {
-   "id": "q-art-by-bad-people.A.1",
-   "questionId": "q-art-by-bad-people",
+   "id": "q-bitcoin-crash-money-belief.A.0",
+   "questionId": "q-bitcoin-crash-money-belief",
    "optionKey": "A",
    "voiceId": "v-aristotle",
    "kind": "philosophy",
    "claim": {
-    "en": "I wrote that poetry has its own standard of correctness, which is not the standard of politics. A poem is to be faulted for failing as a poem, not for failing at something else.",
-    "zh": "我写过，诗有它自己的正误标准，不同于政治的标准。一首诗该因作为诗失败而受指责，而不是因为在别的事情上失败。"
+    "en": "I held that money exists by agreement, so it rests with us to change its value or make it useless.",
+    "zh": "我认为货币出于约定，所以它的价值由我们改变，甚至可以让它一文不值。"
    },
    "detail": {
-    "en": "Aristotle was separating the rules of an art from the rules of civic life, judging a tragedy by its craft rather than its politics. He said nothing about a poet's private conduct; carrying the point from the work's content to its maker's life is our step. The objection: the Poetics itself wants the characters of tragedy to be good, so Aristotle never made art wholly independent of ethics.",
-    "zh": "亚里士多德是在把一门艺术的规则与城邦生活的规则分开，按技艺而非政治来评判悲剧。他没有谈过诗人的私人品行；把这一点从作品内容延伸到作者的生平，是我们的推论。反驳是：《诗学》本身就要求悲剧人物品格良好，所以亚里士多德从未让艺术完全独立于伦理。"
+    "en": "Aristotle was explaining how a city can exchange shoes for houses fairly, and coins were the only money he knew. Reading a crypto crash through him is our step. The objection is that he also calls money a security for future exchange, which only works if the agreement is stable; a currency whose value can halve in a year is barely doing the job he describes.",
+    "zh": "亚里士多德讨论的是城邦里怎样公平地拿鞋子换房子，他知道的货币只有钱币。用他来看加密货币的崩盘，是我们的引申。反驳在于：他也说货币是对未来交换的一种保障，而这只有在约定稳定时才成立；一种一年里能跌掉一半的货币，几乎没在履行他说的那个职能。"
    },
    "extra": null,
    "quote": {
-    "en": "Add to this, that the standard of correctness is not the same in poetry and politics, any more than in poetry and any other art.",
-    "zh": "Add to this, that the standard of correctness is not the same in poetry and politics, any more than in poetry and any other art."
+    "en": "And money has come to be, by general agreement, a representative of Demand: and the account of its Greek name νομισμα is this, that it is what it is not naturally but by custom or law (νόμος), and it rests with us to change its value, or make it wholly useless.",
+    "zh": "And money has come to be, by general agreement, a representative of Demand: and the account of its Greek name νομισμα is this, that it is what it is not naturally but by custom or law (νόμος), and it rests with us to change its value, or make it wholly useless."
    },
    "origin": {
-    "en": "Athens, c. 335 BCE",
-    "zh": "雅典，约公元前 335 年"
+    "en": "Athens, c. 340 BCE",
+    "zh": "雅典，约公元前 340 年"
    },
    "source": {
     "label": {
-     "en": "Aristotle, Poetics, ch. 25, trans. S. H. Butcher",
-     "zh": "亚里士多德《诗学》第二十五章，布彻 英译"
+     "en": "Aristotle, Nicomachean Ethics, Book V, ch. 5, trans. D. P. Chase",
+     "zh": "亚里士多德《尼各马可伦理学》第五卷第五章，蔡斯 英译"
     },
-    "url": "https://www.gutenberg.org/ebooks/1974"
+    "url": "https://www.gutenberg.org/ebooks/8438"
    }
   },
   {
-   "id": "q-art-by-bad-people.A.2",
-   "questionId": "q-art-by-bad-people",
+   "id": "q-bitcoin-crash-money-belief.A.1",
+   "questionId": "q-bitcoin-crash-money-belief",
    "optionKey": "A",
-   "voiceId": "v-montaigne",
+   "voiceId": "v-locke",
    "kind": "philosophy",
    "claim": {
-    "en": "I found so many contraries in one man, brave and cowardly, truthful and lying, that I would not let one fine act conclude anything about the person. When an inconstant man does something brave, I held, the praise belongs to the act and not to the man.",
-    "zh": "我在同一个人身上发现了太多相反的东西：勇敢又怯懦，诚实又说谎，所以我不肯凭一次漂亮的行为就对这个人下任何结论。我认为，一个反复无常的人做了勇敢的事，值得称赞的是这件事，而不是这个人。"
+    "en": "I argued that money is a lasting thing people agreed to accept for the perishable things that keep us alive.",
+    "zh": "我论证过：货币是一种持久之物，人们约定用它来换取易腐的维生之物。"
    },
    "detail": {
-    "en": "Montaigne was writing about courage and the inconstancy of character, not about art: one brave deed, he argued, proves nothing about the doer, because people are made of contradictions. Carrying that split between deed and doer over to a painting or a novel is our step. The strongest objection is that a work is not a single act like a charge into a breach; it is made over years out of the maker's own sensibility, so the man may be in the work in a way he is not in one sally of courage.",
-    "zh": "蒙田谈的是勇气和人性格的反复无常，而不是艺术：他认为，一次勇敢的行为说明不了做事的人，因为人本身就是由矛盾组成的。把这种行为与行为者的分离搬到一幅画或一部小说上，是我们的推论。最有力的反驳是：作品不像冲上缺口那样只是一次行动；它是作者用多年时间、从自己的感受力中造出来的，所以作者可能以一次勇敢冲动所没有的方式存在于作品之中。"
+    "en": "Locke was explaining how unequal property could arise before government, and his money was gold and silver. Applying his 'mutual consent' to a digital coin is our step. The objection is that he leaned on money that does not spoil; Bitcoin does not spoil either, yet its price can still collapse, which suggests consent is not a fixed thing people give once.",
+    "zh": "洛克要解释的是，在政府出现之前，财产为何会变得不平等；他说的货币是金银。把他的“相互同意”用到一种数字货币上，是我们的引申。反驳在于：他倚重的是货币不会腐坏这一点；比特币同样不会腐坏，价格却照样可以崩塌，这说明“同意”并不是人们给一次就固定下来的东西。"
    },
    "extra": null,
    "quote": {
-    "en": "when he shrinks at the sight of a barber’s razor, and rushes fearless upon the swords of the enemy, the action is commendable, not the man.",
-    "zh": "when he shrinks at the sight of a barber’s razor, and rushes fearless upon the swords of the enemy, the action is commendable, not the man."
+    "en": "And thus came in the use of money, some lasting thing that men might keep without spoiling, and that by mutual consent men would take in exchange for the truly useful, but perishable supports of life.",
+    "zh": "And thus came in the use of money, some lasting thing that men might keep without spoiling, and that by mutual consent men would take in exchange for the truly useful, but perishable supports of life."
    },
    "origin": {
-    "en": "France, 1580",
-    "zh": "法国，1580 年"
+    "en": "England, 1689",
+    "zh": "英格兰，1689 年"
    },
    "source": {
     "label": {
-     "en": "Michel de Montaigne, Essays, Book II, ch. 1, Of the Inconstancy of Our Actions, trans. Charles Cotton",
-     "zh": "蒙田《随笔集》第二卷第一章〈论我们行为的反复无常〉，科顿 英译"
+     "en": "John Locke, Second Treatise of Government, ch. V, sect. 47",
+     "zh": "约翰·洛克《政府论（下篇）》第五章第 47 节"
     },
-    "url": "https://www.gutenberg.org/ebooks/3600"
+    "url": "https://www.gutenberg.org/ebooks/7370"
    }
   },
   {
-   "id": "q-art-by-bad-people.B.0",
-   "questionId": "q-art-by-bad-people",
-   "optionKey": "B",
+   "id": "q-bitcoin-crash-money-belief.A.2",
+   "questionId": "q-bitcoin-crash-money-belief",
+   "optionKey": "A",
    "voiceId": "v-hume",
    "kind": "philosophy",
    "claim": {
-    "en": "I noticed that we can admire a thing and wish it destroyed at the same time: the walls of an enemy city strike us as beautiful for their strength, even while we hope they fall. The two feelings differ in kind, so they can be contrary without cancelling each other.",
-    "zh": "我注意到，我们可以同时欣赏一样东西、又希望它被毁掉：敌城的城墙因坚固而显得美，尽管我们盼着它倒塌。这两种感受性质不同，所以可以彼此相反而不相互抵消。"
+    "en": "I wrote that money is not wealth but the oil of trade, an instrument we agreed on.",
+    "zh": "我写过：货币不是财富，只是贸易的润滑油，是我们约定的工具。"
    },
    "detail": {
-    "en": "Hume was explaining how approval arises when we view things in general rather than through our own interest. That an admirer can hold delight and condemnation together, neither erasing the other, is our application. The objection is that Hume describes what minds can do, not what they should: holding both feelings may simply be a comfortable way of never acting on the second.",
-    "zh": "休谟是在解释，当我们从一般的角度、而不是从自身利益出发看待事物时，赞许是如何产生的。一个欣赏者可以同时怀着喜爱与谴责、两者都不抹去对方，这是我们的引申。反驳是：休谟描述的是心灵能做到什么，而不是应当怎样——同时怀着两种感受，也可能只是一种永远不必按第二种感受行事的舒服办法。"
+    "en": "Hume was arguing against governments hoarding gold and silver, not about a currency anyone could invent. Taking him to Bitcoin is our step. The objection runs against his own oil image: oil is supposed to make trade smoother, and an asset that swings this hard is mostly held as a bet rather than used to buy anything.",
+    "zh": "休谟反对的是政府囤积金银，不是一种任何人都能发明的货币。把他带到比特币上，是我们的引申。反驳恰恰来自他自己的“油”的比喻：油本该让交易更顺畅，而一种波动如此剧烈的资产，大多是被拿来押注，而不是拿去买东西。"
    },
    "extra": null,
    "quote": {
-    "en": "Nay, these emotions are so different in their feeling, that they may often be contrary, without destroying each other; as when the fortifications of a city belonging to an enemy are esteemed beautiful upon account of their strength, though we could wish that they were entirely destroyed.",
-    "zh": "Nay, these emotions are so different in their feeling, that they may often be contrary, without destroying each other; as when the fortifications of a city belonging to an enemy are esteemed beautiful upon account of their strength, though we could wish that they were entirely destroyed."
+    "en": "Money is not, properly speaking, one of the subjects of commerce, but only the instrument which men have agreed upon to facilitate the exchange of one commodity for another. It is none of the wheels of trade; it is the oil which renders the motion of the wheels more smooth and easy.",
+    "zh": "Money is not, properly speaking, one of the subjects of commerce, but only the instrument which men have agreed upon to facilitate the exchange of one commodity for another. It is none of the wheels of trade; it is the oil which renders the motion of the wheels more smooth and easy."
    },
    "origin": {
-    "en": "Scotland, 1740",
-    "zh": "苏格兰，1740 年"
+    "en": "Scotland, 1752",
+    "zh": "苏格兰，1752 年"
    },
    "source": {
     "label": {
-     "en": "David Hume, A Treatise of Human Nature, Book III, Part III, Sect. I",
-     "zh": "休谟《人性论》第三卷第三部分第一节"
+     "en": "David Hume, Political Discourses, \"Of Money\"",
+     "zh": "大卫·休谟《政治论丛》〈论货币〉"
     },
-    "url": "https://www.gutenberg.org/ebooks/4705"
+    "url": "https://www.gutenberg.org/ebooks/59792"
    }
   },
   {
-   "id": "q-art-by-bad-people.B.1",
-   "questionId": "q-art-by-bad-people",
+   "id": "q-bitcoin-crash-money-belief.B.0",
+   "questionId": "q-bitcoin-crash-money-belief",
    "optionKey": "B",
-   "voiceId": "v-pascal",
+   "voiceId": "v-smith",
    "kind": "philosophy",
    "claim": {
-    "en": "I held that it is dangerous to show a person their greatness without their baseness, or their baseness without their greatness, and more dangerous still to see neither. The advantage lies in seeing both.",
-    "zh": "我认为，只让人看到自己的伟大而看不到卑劣，或只看到卑劣而看不到伟大，都很危险；两者都看不见则更危险。好处在于把两者都看见。"
+    "en": "I argued that wealth is land, houses and goods, not money, though people keep forgetting it.",
+    "zh": "我论证过：财富是土地、房屋和物品，不是货币，尽管人们总是忘记。"
    },
    "detail": {
-    "en": "Pascal was writing about human nature before God, not about artists. Applying his double vision, greatness and vileness held in one view, to a gifted person who did harm is our step. The objection: seeing both is easy to claim and hard to sustain, and in practice the greatness on the page or screen tends to win.",
-    "zh": "帕斯卡写的是人在上帝面前的本性，而不是艺术家。把他这种双重目光——把伟大与卑劣放在同一视野里——用在一个有才华却伤害过人的人身上，是我们的推论。反驳是：说自己两者都看见很容易，真正做到却很难；实际上，纸面或银幕上的伟大往往会胜出。"
+    "en": "Smith was attacking the mercantilists, who measured a nation by its gold. Using him to separate a coin's price from real wealth is our step. The objection is that he trusted gold and silver as money because they were costly to produce; on that test some defend Bitcoin, since mining it costs real energy, and Smith gives no ruling on a token that is costly to make and useless otherwise.",
+    "zh": "斯密批评的是重商主义者，他们用黄金的多少来衡量一个国家。用他来把一种币的价格和真实财富分开，是我们的引申。反驳在于：他信任金银作货币，部分是因为它们生产起来代价高昂；有人正是用这个标准为比特币辩护，因为挖矿耗费真实的能源。一种制造起来很贵、除此之外毫无用处的代币该怎么看，斯密没有给出判断。"
    },
    "extra": null,
    "quote": {
-    "en": "it is also dangerous to show him his greatness too clearly apart from his vileness. It is still more dangerous to leave him in ignorance of both. But it is of great advantage to show him both.",
-    "zh": "it is also dangerous to show him his greatness too clearly apart from his vileness. It is still more dangerous to leave him in ignorance of both. But it is of great advantage to show him both."
+    "en": "Some of the best English writers upon commerce set out with observing, that the wealth of a country consists, not in its gold and silver only, but in its lands, houses, and consumable goods of all different kinds. In the course of their reasonings, however, the lands, houses, and consumable goods, seem to slip out of their memory",
+    "zh": "Some of the best English writers upon commerce set out with observing, that the wealth of a country consists, not in its gold and silver only, but in its lands, houses, and consumable goods of all different kinds. In the course of their reasonings, however, the lands, houses, and consumable goods, seem to slip out of their memory"
    },
    "origin": {
-    "en": "France, c. 1660",
-    "zh": "法国，约 1660 年"
+    "en": "Scotland, 1776",
+    "zh": "苏格兰，1776 年"
    },
    "source": {
     "label": {
-     "en": "Blaise Pascal, Thoughts (Pensées), trans. C. Kegan Paul",
-     "zh": "帕斯卡《思想录》，凯根·保罗 英译"
+     "en": "Adam Smith, The Wealth of Nations, Book IV, ch. I",
+     "zh": "亚当·斯密《国富论》第四卷第一章"
     },
-    "url": "https://www.gutenberg.org/ebooks/46921"
+    "url": "https://www.gutenberg.org/ebooks/3300"
    }
   },
   {
-   "id": "q-art-by-bad-people.C.0",
-   "questionId": "q-art-by-bad-people",
-   "optionKey": "C",
-   "voiceId": "v-plato",
+   "id": "q-bitcoin-crash-money-belief.B.1",
+   "questionId": "q-bitcoin-crash-money-belief",
+   "optionKey": "B",
+   "voiceId": "v-marx",
    "kind": "philosophy",
    "claim": {
-    "en": "Through Socrates I argued that style follows the soul: grace and harmony are kin to goodness and virtue, and ugliness and discord are close allies of an ill nature.",
-    "zh": "我借苏格拉底之口论证，风格随灵魂而来：优雅与和谐是善与德的姊妹，丑陋与不谐则与恶劣的本性为伍。"
+    "en": "I argued that labour becomes value only when congealed in some object; a price with no labour behind it is not value.",
+    "zh": "我论证过：劳动只有凝结在物体里才成为价值；背后没有劳动的价格，不是价值。"
    },
    "detail": {
-    "en": "In the Republic the speaker is Socrates, the subject is the education of a city's young guardians, and this passage leads straight to censoring the poets. Reading it as a claim that a bad person's work must carry their badness is our step. The objection is history itself: many people who did terrible things made works of real grace, which the theory says should not happen.",
-    "zh": "《理想国》中的说话人是苏格拉底，话题是城邦年轻护卫者的教育，而这段话直接引向了对诗人的审查。把它读成坏人的作品必然带着他的坏，是我们的推论。反驳来自历史本身：许多做过可怕之事的人，都创作出了真正优雅的作品，而按这个理论，这本不该发生。"
+    "en": "Marx was analysing commodities like linen and coats, and the money of his day was gold. Judging Bitcoin by his labour theory is our step. The objection is double: most economists reject the labour theory of value, and on its own terms Bitcoin mining is a great deal of labour and machinery, so a Marxist could just as well call it congealed labour that happens to produce nothing useful.",
+    "zh": "马克思分析的是麻布、上衣这样的商品，他那个时代的货币是黄金。用他的劳动价值论来评判比特币，是我们的引申。反驳有两层：多数经济学家并不接受劳动价值论；而且按这个理论本身，挖比特币投入了大量劳动和机器，马克思主义者同样可以说它是凝结的劳动，只不过没有生产出任何有用的东西。"
    },
    "extra": null,
    "quote": {
-    "en": "And ugliness and discord and inharmonious motion are nearly allied to ill words and ill nature, as grace and harmony are the twin sisters of goodness and virtue and bear their likeness.",
-    "zh": "And ugliness and discord and inharmonious motion are nearly allied to ill words and ill nature, as grace and harmony are the twin sisters of goodness and virtue and bear their likeness."
+    "en": "Human labour-power in motion, or human labour, creates value, but is not itself value. It becomes value only in its congealed state, when embodied in the form of some object.",
+    "zh": "Human labour-power in motion, or human labour, creates value, but is not itself value. It becomes value only in its congealed state, when embodied in the form of some object."
    },
    "origin": {
-    "en": "Athens, c. 375 BCE",
-    "zh": "雅典，约公元前 375 年"
+    "en": "London, 1867",
+    "zh": "伦敦，1867 年"
    },
    "source": {
     "label": {
-     "en": "Plato, The Republic, Book III, trans. Benjamin Jowett",
-     "zh": "柏拉图《理想国》第三卷，乔伊特 英译"
+     "en": "Karl Marx, Capital, vol. I, ch. I, sect. 3, trans. Samuel Moore and Edward Aveling",
+     "zh": "马克思《资本论》第一卷第一章第三节，穆尔与艾威林 英译"
     },
-    "url": "https://www.gutenberg.org/ebooks/1497"
+    "url": null
    }
   },
   {
-   "id": "q-art-by-bad-people.C.1",
-   "questionId": "q-art-by-bad-people",
-   "optionKey": "C",
-   "voiceId": "v-santayana",
+   "id": "q-bitcoin-crash-money-belief.B.2",
+   "questionId": "q-bitcoin-crash-money-belief",
+   "optionKey": "B",
+   "voiceId": "v-kropotkin",
    "kind": "philosophy",
    "claim": {
-    "en": "I argued that moral concerns do more than outrank beauty: when they fill the mind, a form pleasing in itself can become disagreeable and stop being beautiful to us at all.",
-    "zh": "我认为，道德关切不只是比美更重要：当它们占据心灵时，一个本身令人愉悦的形式也会变得令人不快，对我们来说根本不再美。"
+    "en": "I argued that real wealth is what generations built: cleared forests, drained marshes, roads.",
+    "zh": "我论证过：真正的财富是一代代人建成的：砍伐的森林、排干的沼泽、修好的道路。"
    },
    "detail": {
-    "en": "Santayana's examples were occasions, such as too much eloquence in a prayer or a diplomatic letter, and he held that nothing is ugly in itself. That knowing what a maker did can drain a work of its beauty for the one who knows is our application. The objection is that this makes the taint depend on the viewer: for someone who does not know, or whose mind is elsewhere, the work stays as beautiful as before.",
-    "zh": "桑塔亚那举的例子是场合，比如祈祷文或外交信函里过多的辞藻，而且他认为没有什么东西本身是丑的。知道作者做过什么，会让作品在知情者眼中失去美，这是我们的引申。反驳是：这样一来，玷污取决于观看的人——对不知情或心思不在此的人来说，作品依然和从前一样美。"
+    "en": "Kropotkin was arguing that land, machines and housing should be held in common, not judging any kind of money. Using him to say that a price with nothing built behind it is not wealth is our step. The objection is that his own picture leaves out what money does well: letting millions of strangers who share no common store trade with one another at all.",
+    "zh": "克鲁泡特金主张的是土地、机器和住房应当公有，他并没有评判哪一种货币。用他来说明“背后什么都没建成的价格不算财富”，是我们的引申。反驳在于：他的图景恰恰漏掉了货币擅长的事——让成百万素不相识、没有公共仓库的人能够彼此交易。"
    },
    "extra": null,
    "quote": {
-    "en": "Forms in themselves pleasing may become disagreeable when the practical interests then uppermost in the mind cannot, without violence, yield a place to them.",
-    "zh": "Forms in themselves pleasing may become disagreeable when the practical interests then uppermost in the mind cannot, without violence, yield a place to them."
+    "en": "For thousands of years millions of men have laboured to clear the forests, to drain the marshes, and to open up highways by land and water.",
+    "zh": "For thousands of years millions of men have laboured to clear the forests, to drain the marshes, and to open up highways by land and water."
    },
    "origin": {
-    "en": "United States, 1896",
-    "zh": "美国，1896 年"
+    "en": "London, 1906",
+    "zh": "伦敦，1906 年"
    },
    "source": {
     "label": {
-     "en": "George Santayana, The Sense of Beauty, §55",
-     "zh": "桑塔亚那《美感》第 55 节"
+     "en": "Peter Kropotkin, The Conquest of Bread, ch. I",
+     "zh": "克鲁泡特金《面包的征服》第一章"
     },
-    "url": "https://www.gutenberg.org/ebooks/26842"
+    "url": "https://www.gutenberg.org/ebooks/23428"
+   }
+  },
+  {
+   "id": "q-bitcoin-crash-money-belief.C.0",
+   "questionId": "q-bitcoin-crash-money-belief",
+   "optionKey": "C",
+   "voiceId": "v-epictetus",
+   "kind": "philosophy",
+   "claim": {
+    "en": "I taught that property is not in our power; whoever rests his peace on it hands it to others.",
+    "zh": "我教导说：财产不在我们能力之内；把平静寄托于它，就是把平静交给别人。"
+   },
+   "detail": {
+    "en": "Epictetus was teaching students how to live, not how to invest, and he was speaking of every kind of property alike. Applying him to a crash is our step. The objection is that he makes no difference between a reckless bet and a family's savings, and telling someone who has lost their rent money that it was never in their power is cold comfort, even if it is true.",
+    "zh": "爱比克泰德教学生的是怎样生活，不是怎样投资，而且他说的是一切财产。把他用在一场崩盘上，是我们的引申。反驳在于：他不区分鲁莽的押注和一家人的积蓄；对一个赔掉房租的人说“那本来就不在你能力之内”，即便是真的，也是冷冰冰的安慰。"
+   },
+   "extra": null,
+   "quote": {
+    "en": "Not in our power are the body, property, reputation, offices (magisterial power), and in a word, whatever are not our own acts.",
+    "zh": "Not in our power are the body, property, reputation, offices (magisterial power), and in a word, whatever are not our own acts."
+   },
+   "origin": {
+    "en": "Nicopolis, c. 125 CE",
+    "zh": "尼科波利斯，约公元 125 年"
+   },
+   "source": {
+    "label": {
+     "en": "Epictetus, Enchiridion 1, trans. George Long",
+     "zh": "爱比克泰德《手册》第 1 节，朗 英译"
+    },
+    "url": "https://www.gutenberg.org/ebooks/10661"
+   }
+  },
+  {
+   "id": "q-bitcoin-crash-money-belief.C.1",
+   "questionId": "q-bitcoin-crash-money-belief",
+   "optionKey": "C",
+   "voiceId": "v-thoreau",
+   "kind": "philosophy",
+   "claim": {
+    "en": "I found that a man is rich in proportion to the things he can afford to let alone.",
+    "zh": "我发现，一个人的富有，取决于他能不去理会的东西有多少。"
+   },
+   "detail": {
+    "en": "Thoreau was describing how he chose not to buy a farm, and his point was about wanting less, not about money's nature. Applying it to a crypto crash is our step. The objection is that he could live cheaply partly because he had a family house in town and a friend's land to build on; letting things alone is easier when someone else is holding them.",
+    "zh": "梭罗写的是他如何决定不买一座农场，他要说的是少一些欲求，而不是货币的本质。把它用在加密货币崩盘上，是我们的引申。反驳在于：他能过得很省，部分是因为镇上有家里的房子，还有朋友的地可以盖屋；当别人替你拿着那些东西时，“不去理会”要容易得多。"
+   },
+   "extra": null,
+   "quote": {
+    "en": "a man is rich in proportion to the number of things which he can afford to let alone.",
+    "zh": "a man is rich in proportion to the number of things which he can afford to let alone."
+   },
+   "origin": {
+    "en": "Concord, Massachusetts, 1854",
+    "zh": "马萨诸塞州康科德，1854 年"
+   },
+   "source": {
+    "label": {
+     "en": "Henry David Thoreau, Walden, \"Where I Lived, and What I Lived For\"",
+     "zh": "梭罗《瓦尔登湖》〈我生活的地方；我为何生活〉"
+    },
+    "url": "https://www.gutenberg.org/ebooks/205"
    }
   },
   {
@@ -3262,223 +2575,6 @@
      "zh": "吉尔曼《关于孩子》"
     },
     "url": "https://www.gutenberg.org/ebooks/40481"
-   }
-  },
-  {
-   "id": "q-phones-before-sixteen.A.0",
-   "questionId": "q-phones-before-sixteen",
-   "optionKey": "A",
-   "voiceId": "v-mill",
-   "kind": "philosophy",
-   "claim": {
-    "en": "I argued that society may not protect an adult from himself, but I said plainly that this was never meant for children. Below the age the law fixes, the young must be guarded against their own actions as well as against harm from outside.",
-    "zh": "我主张社会无权替成年人防着他自己，但我说得很清楚：这条原则从来不适用于孩子。在法律规定的年龄之前，年轻人既要防外来的伤害，也要防他们自己的行为。"
-   },
-   "detail": {
-    "en": "This is the exception Mill wrote into the first chapter of On Liberty, before the famous principle could be misread. Reading it as support for an age line on phones is our step, not his. The strongest objection comes from the same book: Mill argued that judgement grows only by being used in real choices, so a child shielded from every choice until sixteen may arrive there unpractised.",
-    "zh": "这是密尔在《论自由》第一章里预先写下的例外，免得那条著名原则被误读。把它读成支持手机年龄线，是我们的推演，不是他的。最有力的反驳来自同一本书：密尔认为判断力只有在真实的选择中使用才会长成，一个直到十六岁都被挡在一切选择之外的孩子，到那天可能毫无练习。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "We are not speaking of children, or of young persons below the age which the law may fix as that of manhood or womanhood. Those who are still in a state to require being taken care of by others, must be protected against their own actions as well as against external injury.",
-    "zh": "We are not speaking of children, or of young persons below the age which the law may fix as that of manhood or womanhood. Those who are still in a state to require being taken care of by others, must be protected against their own actions as well as against external injury."
-   },
-   "origin": {
-    "en": "United Kingdom, 1859",
-    "zh": "英国，1859 年"
-   },
-   "source": {
-    "label": {
-     "en": "John Stuart Mill, On Liberty, Chapter I",
-     "zh": "约翰·斯图亚特·密尔《论自由》第一章"
-    },
-    "url": "https://www.gutenberg.org/ebooks/34901"
-   }
-  },
-  {
-   "id": "q-phones-before-sixteen.A.1",
-   "questionId": "q-phones-before-sixteen",
-   "optionKey": "A",
-   "voiceId": "v-locke",
-   "kind": "philosophy",
-   "claim": {
-    "en": "I argued that ideas joined together often in a child's mind can stay joined for life. A maid who ties goblins to the dark may leave a child who can never again bear the dark.",
-    "zh": "我认为，在孩子心里被反复连在一起的观念，可能一辈子都分不开。一个把妖怪和黑暗绑在一起讲的女仆，可能让孩子从此再也受不了黑暗。"
-   },
-   "detail": {
-    "en": "Locke's chapter on the association of ideas is about how early, repeated pairings outlast reason; it says nothing about devices, and drawing a wait-until-sixteen rule from it is our step. The objection is in his own example: the harm came from what an adult kept putting into the child's mind, not from the dark itself, which argues for watching the content more than for keeping the child out.",
-    "zh": "洛克论观念联合的这一章讲的是：早年反复的配对，比理性更持久；它没有谈任何器物，从中推出等到十六岁的规则，是我们的推演。反驳就在他自己的例子里：伤害来自一个大人反复往孩子心里灌的东西，而不是黑暗本身——这更支持看住内容，而不是把孩子挡在外面。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "The ideas of goblins and sprites have really no more to do with darkness than light: yet let but a foolish maid inculcate these often on the mind of a child, and raise them there together, possibly he shall never be able to separate them again so long as he lives",
-    "zh": "The ideas of goblins and sprites have really no more to do with darkness than light: yet let but a foolish maid inculcate these often on the mind of a child, and raise them there together, possibly he shall never be able to separate them again so long as he lives"
-   },
-   "origin": {
-    "en": "England, 1700",
-    "zh": "英格兰，1700 年"
-   },
-   "source": {
-    "label": {
-     "en": "Locke, An Essay Concerning Human Understanding, II.33.10",
-     "zh": "洛克《人类理解论》第二卷第 33 章第 10 节"
-    },
-    "url": "https://www.gutenberg.org/ebooks/10615"
-   }
-  },
-  {
-   "id": "q-phones-before-sixteen.B.0",
-   "questionId": "q-phones-before-sixteen",
-   "optionKey": "B",
-   "voiceId": "v-plato",
-   "kind": "philosophy",
-   "claim": {
-    "en": "I held that the beginning matters most with anything young and tender, because that is when character is formed and impressions take. So the stories children hear should be chosen for them, and most of the ones in circulation set aside.",
-    "zh": "我认为，对一切幼嫩的东西，开头最要紧，因为品格正是在那时成形、印记最容易留下。所以孩子听的故事应当由人替他们挑选，流行的那些大多要放下。"
-   },
-   "detail": {
-    "en": "Socrates speaks these lines in the Republic, as Plato's spokesman, while designing the education of a city's guardians. Treating it as a case for adult-set limits on a phone is our step. Its weakness is who does the choosing: Plato's limits are a censorship run by the state, and the same argument that protects a child from bad stories hands someone the power to decide which stories are bad.",
-    "zh": "这是《理想国》里苏格拉底作为柏拉图的代言人，在设计城邦护卫者的教育时说的。把它当作大人给手机设限的理由，是我们的推演。它的弱点在于由谁来挑：柏拉图的限制是由国家执行的审查，同一个保护孩子不听坏故事的论证，也把决定什么是坏故事的权力交到了某人手里。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "the beginning is the most important part of any work, especially in the case of a young and tender thing; for that is the time at which the character is being formed and the desired impression is more readily taken.",
-    "zh": "the beginning is the most important part of any work, especially in the case of a young and tender thing; for that is the time at which the character is being formed and the desired impression is more readily taken."
-   },
-   "origin": {
-    "en": "Athens, c. 375 BCE",
-    "zh": "雅典，约公元前 375 年"
-   },
-   "source": {
-    "label": {
-     "en": "Plato, Republic, Book II (377a-b), trans. Benjamin Jowett",
-     "zh": "柏拉图《理想国》第二卷（377a-b），乔伊特 英译"
-    },
-    "url": "https://www.gutenberg.org/ebooks/1497"
-   }
-  },
-  {
-   "id": "q-phones-before-sixteen.B.1",
-   "questionId": "q-phones-before-sixteen",
-   "optionKey": "B",
-   "voiceId": "v-dewey",
-   "kind": "philosophy",
-   "claim": {
-    "en": "I argued that the first job of a school is to give the young a simplified environment, and the second is to weed out the unworthy features of the world around them. A society is full of the trivial and the perverse, and a child should not meet all of it at once.",
-    "zh": "我认为，学校的第一件事是给年轻人一个简化的环境，第二件事是剔除周围世界中不值得的部分。一个社会里满是琐碎和反常的东西，孩子不该一下子全部撞上。"
-   },
-   "detail": {
-    "en": "Dewey is remembered for learning by doing, so it surprises people that he also asked adults to select and purify what the young encounter. He wrote this about schools in 1916; applying it to phones is our step. The objection is his own: he wanted that selected world to connect with life outside, and a filtered environment that never meets the real one can leave a child unready for it.",
-    "zh": "人们记得杜威主张从做中学，所以会意外地发现，他也要求大人替年轻人挑选、净化他们接触的东西。他是在 1916 年就学校写下这些的；把它用到手机上，是我们的推演。反驳来自他自己：他要求那个被挑选过的世界与外面的生活相连，一个从不与真实世界相遇的过滤环境，可能让孩子对真实世界毫无准备。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "it is the business of the school environment to eliminate, so far as possible, the unworthy features of the existing environment from influence upon mental habitudes. It establishes a purified medium of action.",
-    "zh": "it is the business of the school environment to eliminate, so far as possible, the unworthy features of the existing environment from influence upon mental habitudes. It establishes a purified medium of action."
-   },
-   "origin": {
-    "en": "United States, 1916",
-    "zh": "美国，1916 年"
-   },
-   "source": {
-    "label": {
-     "en": "John Dewey, Democracy and Education, Chapter 2",
-     "zh": "杜威《民主与教育》第二章"
-    },
-    "url": "https://www.gutenberg.org/ebooks/852"
-   }
-  },
-  {
-   "id": "q-phones-before-sixteen.C.0",
-   "questionId": "q-phones-before-sixteen",
-   "optionKey": "C",
-   "voiceId": "v-montaigne",
-   "kind": "philosophy",
-   "claim": {
-    "en": "I agreed that a child should not be brought up in his mother's lap. Love too tender to let him meet hardships and hazards will not make him good for anything as a man.",
-    "zh": "我同意，孩子不该在母亲膝上长大。温柔到不让他碰任何艰苦与危险的爱，不会把他养成一个有用的男人。"
-   },
-   "detail": {
-    "en": "Montaigne was writing about the education of a young nobleman, and the hazards he had in mind were cold drinks, unruly horses and fencing. Carrying that to phones is our step. The objection is that his boy was not left free: he was hardened under a tutor's close governance, which is exposure chosen by an adult, not a child's own unsupervised use.",
-    "zh": "蒙田写的是一个年轻贵族的教育，他想到的危险是冷饮、烈马和击剑。把它搬到手机上，是我们的推演。反驳在于：他笔下的孩子并没有被放任，而是在导师的严密管教下被磨炼——那是大人选定的历练，而不是孩子自己无人看管的使用。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "Mothers are too tender, and their natural affection is apt to make the most discreet of them all so overfond, that they can neither find in their hearts to give them due correction for the faults they may commit, nor suffer them to be inured to hardships and hazards, as they ought to be.",
-    "zh": "Mothers are too tender, and their natural affection is apt to make the most discreet of them all so overfond, that they can neither find in their hearts to give them due correction for the faults they may commit, nor suffer them to be inured to hardships and hazards, as they ought to be."
-   },
-   "origin": {
-    "en": "France, 1580",
-    "zh": "法国，1580 年"
-   },
-   "source": {
-    "label": {
-     "en": "Montaigne, Essays I, Of the Education of Children, trans. Charles Cotton",
-     "zh": "蒙田《随笔集》第一卷〈论儿童的教育〉，科顿 英译"
-    },
-    "url": "https://www.gutenberg.org/ebooks/3600"
-   }
-  },
-  {
-   "id": "q-phones-before-sixteen.C.1",
-   "questionId": "q-phones-before-sixteen",
-   "optionKey": "C",
-   "voiceId": "v-gilman",
-   "kind": "contestedArgument",
-   "claim": {
-    "en": "I argued that obedience teaches a child nothing. What matters is that the child builds a connected scheme of life for himself, his young faculties improving as he uses them, so that his conduct is his own and not forced on him from outside.",
-    "zh": "我认为服从教不会孩子任何东西。要紧的是孩子自己建起一套连贯的生活方式，他幼小的能力在使用中变强，让他的行为是他自己的，而不是外力强加的。"
-   },
-   "detail": {
-    "en": "Concerning Children is an attack on training children by command; Gilman wanted them to reason their way to their own conduct. Applying that to phones is our step. The objection is that her method is far from hands-off: she has parents and trained educators arranging the causes and letting the child feel only the pleasant or not too painful effects, which is closer to adult-set limits than to free use.",
-    "zh": "《关于孩子》是对以命令训练孩子的抨击；吉尔曼希望孩子靠推理走到自己的行为上。把它用到手机上，是我们的推演。反驳在于：她的方法远非放手不管——她让父母和受过训练的教育者安排好原因，只让孩子感受愉快或不太痛的后果，这更接近由大人设限，而不是自由使用。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "What is important is that the child shall gradually establish a rational and connected scheme of life and method of action, his young faculties improving as he uses them, life growing easier and plainer to him from year to year.",
-    "zh": "What is important is that the child shall gradually establish a rational and connected scheme of life and method of action, his young faculties improving as he uses them, life growing easier and plainer to him from year to year."
-   },
-   "origin": {
-    "en": "United States, 1900",
-    "zh": "美国，1900 年"
-   },
-   "source": {
-    "label": {
-     "en": "Charlotte Perkins Gilman, Concerning Children",
-     "zh": "吉尔曼《关于孩子》"
-    },
-    "url": "https://www.gutenberg.org/ebooks/40481"
-   }
-  },
-  {
-   "id": "q-phones-before-sixteen.C.2",
-   "questionId": "q-phones-before-sixteen",
-   "optionKey": "C",
-   "voiceId": "v-wollstonecraft",
-   "kind": "philosophy",
-   "claim": {
-    "en": "I argued that young children should spend their early years in harmless play, without minute direction or a nurse's constant watch. Looking after themselves is the first exercise of their understanding, and a child never left to its own direction, a girl above all, is made dependent.",
-    "zh": "我认为幼小的孩子应当在无害的嬉戏中度过早年，不需要事事指点，也不需要保姆时时盯着。照料自己是他们理解力的第一次练习；一个从不被允许自己做主的孩子，尤其是女孩，就这样被养成了依赖。"
-   },
-   "detail": {
-    "en": "Wollstonecraft was arguing in 1792 that girls were kept weak by over-supervision passed off as tenderness. Extending that to screens is our step. The objection is that her case is about bodily play in the open, where the risks are scraped knees; a device that carries strangers and markets into a child's room is a different kind of hazard, and she wrote nothing about that.",
-    "zh": "沃斯通克拉夫特在 1792 年论证：女孩被冒充温柔的过度看管弄得软弱。把这一点延伸到屏幕上，是我们的推演。反驳在于：她说的是户外的身体游戏，风险是擦破膝盖；一台把陌生人和市场带进孩子房间的设备，是另一种危险，她对此什么也没写。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "the infancy of children, conformable to this intimation, should be passed in harmless gambols, that exercise the feet and hands, without requiring very minute direction from the head, or the constant attention of a nurse.",
-    "zh": "the infancy of children, conformable to this intimation, should be passed in harmless gambols, that exercise the feet and hands, without requiring very minute direction from the head, or the constant attention of a nurse."
-   },
-   "origin": {
-    "en": "England, 1792",
-    "zh": "英格兰，1792 年"
-   },
-   "source": {
-    "label": {
-     "en": "Mary Wollstonecraft, A Vindication of the Rights of Woman",
-     "zh": "沃斯通克拉夫特《女权辩护》"
-    },
-    "url": "https://www.gutenberg.org/ebooks/3420"
    }
   },
   {
@@ -4533,192 +3629,6 @@
      "zh": "约翰·斯图亚特·密尔《宗教三论》〈宗教的效用〉"
     },
     "url": null
-   }
-  },
-  {
-   "id": "q-four-day-week.A.0",
-   "questionId": "q-four-day-week",
-   "optionKey": "A",
-   "voiceId": "v-epicurus",
-   "kind": "philosophy",
-   "claim": {
-    "en": "I taught that what nature needs is easy to get and what is useless is hard to get. Those who can best do without luxury enjoy it most.",
-    "zh": "我教导说，自然所需的东西容易得到，无用的东西才难以得到。最能不靠奢侈过日子的人，最能享受奢侈。"
-   },
-   "detail": {
-    "en": "The Letter to Menoeceus is advice on living pleasantly by needing little; it says nothing about wages or working weeks, and turning it into a case for trading pay for time is our step. The strongest objection: the advice assumes you already have the natural necessities. For someone whose fifth day pays the rent, giving it up is not a matter of trimming desires.",
-    "zh": "《致美诺寇的信》是关于靠少欲而活得愉快的劝告；它没有谈工资或工作周，把它变成以工资换时间的理由，是我们的推演。最有力的反驳：这个劝告预设你已经拥有自然所需。对一个靠第五天的工资付房租的人来说，放弃那一天不是删减欲望的问题。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "those men enjoy luxury most completely who are the best able to do without it",
-    "zh": "those men enjoy luxury most completely who are the best able to do without it"
-   },
-   "origin": {
-    "en": "Athens, c. 300 BCE",
-    "zh": "雅典，约公元前 300 年"
-   },
-   "source": {
-    "label": {
-     "en": "Epicurus, Letter to Menoeceus, in Diogenes Laertius, Lives X, trans. C. D. Yonge",
-     "zh": "伊壁鸠鲁《致美诺寇的信》，见第欧根尼·拉尔修《名哲言行录》第十卷，永格 英译"
-    },
-    "url": "https://www.gutenberg.org/ebooks/57342"
-   }
-  },
-  {
-   "id": "q-four-day-week.A.1",
-   "questionId": "q-four-day-week",
-   "optionKey": "A",
-   "voiceId": "v-mill",
-   "kind": "philosophy",
-   "claim": {
-    "en": "I argued that a weekly day of rest is a good custom that no one can keep alone, because those who go on working impose the same necessity on everyone else. So the law may rightly guarantee it for all by suspending the greater operations of industry.",
-    "zh": "我认为，每周休息一天是好习俗，却没有人能独自守住，因为继续工作的人会把同样的压力加到其他所有人身上。所以法律可以正当地暂停主要的工商活动，为所有人保障这一天。"
-   },
-   "detail": {
-    "en": "Surprisingly for the author of On Liberty, this is an argument against leaving rest to each person's choice. Mill made it about the Sabbath, and stretching it to a third free day is our step. The limit is his own: in the same passage he refused to let the law say how anyone spends that day, and his reasoning covers a common day off, not a cut in pay.",
-    "zh": "出自《论自由》的作者，这竟是一个反对把休息交给个人选择的论证。密尔是就安息日说的，把它延伸到每周第三个休息日，是我们的推演。限度出自他自己：在同一段里，他拒绝让法律规定任何人如何度过那一天；而他的推理涵盖的是共同的休息日，不是减薪。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "in so far as some persons by working may impose the same necessity on others, it may be allowable and right that the law should guarantee to each, the observance by others of the custom, by suspending the greater operations of industry on a particular day.",
-    "zh": "in so far as some persons by working may impose the same necessity on others, it may be allowable and right that the law should guarantee to each, the observance by others of the custom, by suspending the greater operations of industry on a particular day."
-   },
-   "origin": {
-    "en": "United Kingdom, 1859",
-    "zh": "英国，1859 年"
-   },
-   "source": {
-    "label": {
-     "en": "John Stuart Mill, On Liberty, Chapter IV",
-     "zh": "约翰·斯图亚特·密尔《论自由》第四章"
-    },
-    "url": "https://www.gutenberg.org/ebooks/34901"
-   }
-  },
-  {
-   "id": "q-four-day-week.B.0",
-   "questionId": "q-four-day-week",
-   "optionKey": "B",
-   "voiceId": "v-kant",
-   "kind": "philosophy",
-   "claim": {
-    "en": "I argued that a man in comfortable circumstances may not let his talents rest and give his life to idleness and enjoyment. As a rational being he must will that his faculties be developed, since they were given him for all sorts of purposes.",
-    "zh": "我认为，一个境况安逸的人不可以让自己的才能闲置，把一生交给懒散和享乐。作为理性存在者，他必然意愿自己的能力得到发展，因为这些能力是为各种可能的目的而赋予他的。"
-   },
-   "detail": {
-    "en": "This is one of Kant's four examples in the Groundwork, a duty to cultivate one's gifts rather than live for pleasure. Treating it as a case for keeping the fifth working day is our step, and the weakest one here: Kant's duty is to develop faculties, not to sell hours, and a free day spent learning or making something may meet it better than one more day of routine.",
-    "zh": "这是康德在《奠基》中的四个例子之一：培养自身禀赋、而不是为享乐而活的义务。把它当作保留第五个工作日的理由，是我们的推演，也是这里最弱的一步：康德的义务是发展能力，不是出卖工时；一个用来学习或创造的休息日，可能比多一天例行工作更能履行它。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "For, as a rational being, he necessarily wills that his faculties be developed, since they serve him and have been given him, for all sorts of possible purposes.",
-    "zh": "For, as a rational being, he necessarily wills that his faculties be developed, since they serve him and have been given him, for all sorts of possible purposes."
-   },
-   "origin": {
-    "en": "Königsberg, 1785",
-    "zh": "柯尼斯堡，1785 年"
-   },
-   "source": {
-    "label": {
-     "en": "Immanuel Kant, Groundwork of the Metaphysic of Morals, Second Section, trans. T. K. Abbott",
-     "zh": "康德《道德形而上学奠基》第二章，阿博特 英译"
-    },
-    "url": "https://www.gutenberg.org/ebooks/5682"
-   }
-  },
-  {
-   "id": "q-four-day-week.B.1",
-   "questionId": "q-four-day-week",
-   "optionKey": "B",
-   "voiceId": "v-william-james",
-   "kind": "philosophy",
-   "claim": {
-    "en": "I argued that most of us habitually use only a small part of the powers we have. We stop at the first layer of fatigue, and beyond it, if something presses us on, lie reserves we never touch.",
-    "zh": "我认为，我们大多数人习惯上只用了自己能力中的一小部分。我们在第一层疲劳处就停下了；若有什么推着我们继续，越过它，就是我们从未动用过的储备。"
-   },
-   "detail": {
-    "en": "In The Energies of Men James was describing untapped mental and physical power, released by crisis, ideas and effort of will. Using it against a shorter week is our step. The objection is in the same essay: he says these deeper reserves repair themselves by rest, and nothing in it suggests that one more day of ordinary work is what wakes them.",
-    "zh": "在〈人的能量〉中，詹姆斯描述的是未被开发的身心力量，由危机、观念和意志的努力所唤起。用它来反对缩短工作周，是我们的推演。反驳就在同一篇文章里：他说这些更深的储备也靠休息来恢复，文中也没有任何地方暗示，多上一天平常的班就能唤醒它们。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "Compared with what we ought to be, we are only half awake. Our fires are damped, our drafts are checked. We are making use of only a small part of our possible mental and physical resources.",
-    "zh": "Compared with what we ought to be, we are only half awake. Our fires are damped, our drafts are checked. We are making use of only a small part of our possible mental and physical resources."
-   },
-   "origin": {
-    "en": "United States, 1907",
-    "zh": "美国，1907 年"
-   },
-   "source": {
-    "label": {
-     "en": "William James, The Energies of Men, in Memories and Studies",
-     "zh": "威廉·詹姆斯〈人的能量〉，收入《回忆与研究》"
-    },
-    "url": "https://www.gutenberg.org/ebooks/20768"
-   }
-  },
-  {
-   "id": "q-four-day-week.C.0",
-   "questionId": "q-four-day-week",
-   "optionKey": "C",
-   "voiceId": "v-thoreau",
-   "kind": "philosophy",
-   "claim": {
-    "en": "I found that by working with my hands about six weeks a year I could meet all my expenses, and kept the rest of the year free for study. But I wanted no one to copy my way of living; I wanted each person to find and pursue his own.",
-    "zh": "我发现，一年只靠双手干大约六个星期的活，就足以支付全部开销，其余时间都留给了学习。但我不希望任何人照搬我的生活方式；我希望每个人找到并走自己的路。"
-   },
-   "detail": {
-    "en": "Walden opens with this accounting of what things cost in life rather than money. Placing it under choose-your-own-hours is our step; Thoreau could as easily stand under time over money. The objection is that his freedom was unusually cheap: a single man, borrowed land, no dependants, and a town close by. Most people's hours are set by employers and households, not by the cost of beans.",
-    "zh": "《瓦尔登湖》开篇就是这笔账：东西的代价，按生命而不是按钱来算。把它放在自己选工时之下，是我们的推演；梭罗同样可以站在时间比钱更值那一边。反驳在于他的自由异常便宜：单身、借来的土地、无人需要供养、镇子就在附近。多数人的工时是由雇主和家庭决定的，而不是由豆子的价钱。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "For more than five years I maintained myself thus solely by the labor of my hands, and I found, that by working about six weeks in a year, I could meet all the expenses of living.",
-    "zh": "For more than five years I maintained myself thus solely by the labor of my hands, and I found, that by working about six weeks in a year, I could meet all the expenses of living."
-   },
-   "origin": {
-    "en": "Concord, Massachusetts, 1854",
-    "zh": "马萨诸塞州康科德，1854 年"
-   },
-   "source": {
-    "label": {
-     "en": "Henry David Thoreau, Walden, Economy",
-     "zh": "梭罗《瓦尔登湖》〈经济篇〉"
-    },
-    "url": "https://www.gutenberg.org/ebooks/205"
-   }
-  },
-  {
-   "id": "q-four-day-week.C.1",
-   "questionId": "q-four-day-week",
-   "optionKey": "C",
-   "voiceId": "v-smith",
-   "kind": "philosophy",
-   "claim": {
-    "en": "I held that the property every man has in his own labour is the most sacred of all. The patrimony of a poor man is the strength and skill of his hands, and to stop him using them as he thinks proper, without injuring his neighbour, violates it.",
-    "zh": "我认为，每个人对自己劳动的所有权，是一切所有权中最神圣的。穷人的全部家当就是他双手的力气与技巧；只要不伤害邻人，阻止他按自己认为合适的方式使用它们，就是侵犯这份所有权。"
-   },
-   "detail": {
-    "en": "Smith wrote this against the apprenticeship laws that kept workmen out of trades, not about hours; reading it as a case for choosing one's own week is our step. The surprise is in the same book: he also warned that men paid by the piece overwork themselves, and that the man who works moderately enough to work constantly does the most in a year. And Mill's reply names the weak point: one person's freely chosen long hours can set the terms for everyone else.",
-    "zh": "斯密写这段话，针对的是把工人挡在行业之外的学徒法，而不是工时；把它读成自己选择工作周的理由，是我们的推演。意外之处在同一本书里：他也警告说，计件拿钱的人会过度劳累，而干得适度、能长久干下去的人，一年里干得最多。密尔在这个问题上的回应点出了弱点：一个人自愿的长工时，可能为所有人定下条件。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "The patrimony of a poor man lies in the strength and dexterity of his hands; and to hinder him from employing this strength and dexterity in what manner he thinks proper, without injury to his neighbour, is a plain violation of this most sacred property.",
-    "zh": "The patrimony of a poor man lies in the strength and dexterity of his hands; and to hinder him from employing this strength and dexterity in what manner he thinks proper, without injury to his neighbour, is a plain violation of this most sacred property."
-   },
-   "origin": {
-    "en": "Scotland, 1776",
-    "zh": "苏格兰，1776 年"
-   },
-   "source": {
-    "label": {
-     "en": "Adam Smith, The Wealth of Nations, Book I, Chapter 10",
-     "zh": "亚当·斯密《国富论》第一卷第十章"
-    },
-    "url": "https://www.gutenberg.org/ebooks/3300"
    }
   },
   {
@@ -6365,502 +5275,6 @@
    }
   },
   {
-   "id": "q-spy-on-your-country.A.0",
-   "questionId": "q-spy-on-your-country",
-   "optionKey": "A",
-   "voiceId": "v-machiavelli",
-   "kind": "philosophy",
-   "claim": {
-    "en": "I held that when a country's very survival is at stake, questions of justice, mercy or shame must give way, and the only course is the one that keeps it alive and free.",
-    "zh": "我认为，当国家的存亡本身受到威胁时，正义与否、仁慈与否、光彩与否都必须让路，唯一的道路是让它存续并保持自由的那一条。"
-   },
-   "detail": {
-    "en": "He was advising citizens who counsel their country, not spies; the extension is ours. The cost is that everyone who has ever betrayed a state has believed, or claimed, they were saving it — the standard has no way to tell them apart in advance.",
-    "zh": "他是在给为国家出谋划策的公民提建议，不是给间谍；延伸是我们的推论。代价是：每一个背叛过国家的人都相信或声称自己在拯救它——这个标准无法事先把他们区分开来。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "when the entire safety of our country is at stake, no consideration of what is just or unjust, merciful or cruel, praiseworthy or shameful, must intervene. On the contrary, every other consideration being set aside, that course alone must be taken which preserves the existence of the country and maintains its liberty.",
-    "zh": "when the entire safety of our country is at stake, no consideration of what is just or unjust, merciful or cruel, praiseworthy or shameful, must intervene. On the contrary, every other consideration being set aside, that course alone must be taken which preserves the existence of the country and maintains its liberty."
-   },
-   "origin": {
-    "en": "Florence, c. 1517",
-    "zh": "佛罗伦萨，约 1517 年"
-   },
-   "source": {
-    "label": {
-     "en": "Niccolò Machiavelli, Discourses on Livy, Book III, ch. 41, trans. Ninian Hill Thomson",
-     "zh": "马基雅维利《论李维》第三卷第四十一章，汤姆森 英译"
-    },
-    "url": "https://www.gutenberg.org/ebooks/10827"
-   }
-  },
-  {
-   "id": "q-spy-on-your-country.B.0",
-   "questionId": "q-spy-on-your-country",
-   "optionKey": "B",
-   "voiceId": "v-hobbes",
-   "kind": "philosophy",
-   "claim": {
-    "en": "I counted among the poisons that kill a commonwealth the doctrine that every private man may judge for himself what is good and evil.",
-    "zh": "我把每个私人都可以自行判断善恶的学说，列为致使国家衰亡的毒药之一。"
-   },
-   "detail": {
-    "en": "Hobbes wrote after a civil war fought between people each sure they were saving England. The cost is that his answer leaves no remedy against a sovereign who is the one heading for disaster.",
-    "zh": "霍布斯写作于一场内战之后——交战双方都确信自己在拯救英格兰。代价是：如果走向灾难的正是主权者本身，他的回答没有给出任何补救。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "I observe the Diseases of a Common-wealth, that proceed from the poyson of seditious doctrines; whereof one is, \"That every private man is Judge of Good and Evill actions.\"",
-    "zh": "I observe the Diseases of a Common-wealth, that proceed from the poyson of seditious doctrines; whereof one is, \"That every private man is Judge of Good and Evill actions.\""
-   },
-   "origin": {
-    "en": "England, 1651",
-    "zh": "英格兰，1651 年"
-   },
-   "source": {
-    "label": {
-     "en": "Thomas Hobbes, Leviathan, ch. XXIX",
-     "zh": "霍布斯《利维坦》第二十九章"
-    },
-    "url": "https://www.gutenberg.org/ebooks/3207"
-   }
-  },
-  {
-   "id": "q-spy-on-your-country.C.0",
-   "questionId": "q-spy-on-your-country",
-   "optionKey": "C",
-   "voiceId": "v-plato",
-   "kind": "philosophy",
-   "claim": {
-    "en": "Through the Laws speaking to Socrates in the Crito, I argued that a citizen must either persuade the city it is wrong or do what it orders. Socrates, condemned to death, chose to stay rather than escape.",
-    "zh": "我借《克力同篇》中法律对苏格拉底说的话论证：公民要么说服城邦它错了，要么服从它的命令。被判死刑的苏格拉底选择留下，而不是逃走。"
-   },
-   "detail": {
-    "en": "By this standard, working against your country in secret is ruled out — not because it is never right, but because it skips persuasion. The cost is that persuasion can be impossible when the state hides what it is doing.",
-    "zh": "照这个标准，暗中对抗自己的国家是被排除的——不是因为它永远不对，而是因为它跳过了说服。代价是：当国家隐瞒自己所做的事情时，说服可能根本无从谈起。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "whether in battle or in a court of law, or in any other place, he must do what his city and his country order him; or he must change their view of what is just",
-    "zh": "whether in battle or in a court of law, or in any other place, he must do what his city and his country order him; or he must change their view of what is just"
-   },
-   "origin": {
-    "en": "Athens, c. 360s BCE",
-    "zh": "雅典，约公元前 4 世纪 60 年代"
-   },
-   "source": {
-    "label": {
-     "en": "Plato, Crito (51b–c), trans. Benjamin Jowett",
-     "zh": "柏拉图《克力同篇》（51b–c），乔伊特 英译"
-    },
-    "url": "https://www.gutenberg.org/ebooks/1657"
-   }
-  },
-  {
-   "id": "q-spy-on-your-country.C.1",
-   "questionId": "q-spy-on-your-country",
-   "optionKey": "C",
-   "voiceId": "v-confucius",
-   "kind": "philosophy",
-   "claim": {
-    "en": "I taught that a ruler is served by never deceiving him and by opposing him to his face.",
-    "zh": "我教导说，侍奉君主，不可欺骗他，而要当面直言冒犯他。"
-   },
-   "detail": {
-    "en": "Read today, a loyal dissenter speaks up rather than works in the dark. The cost is that open opposition is easy to punish; this standard asks for a courage that secret action was invented to avoid.",
-    "zh": "放到今天来读，忠诚的异议者会站出来发声，而不是在暗处行动。代价是：公开反对很容易遭到惩罚；这个标准要求的勇气，正是秘密行动想要回避的。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "Tsze-lu asked how a ruler should be served. The Master said, 'Do not impose on him, and, moreover, withstand him to his face.'",
-    "zh": "子路問事君，子曰：「勿欺也，而犯之。」"
-   },
-   "origin": {
-    "en": "China, c. 500 BCE",
-    "zh": "中国，约公元前 500 年"
-   },
-   "source": {
-    "label": {
-     "en": "Confucius, Analects 14.23, trans. James Legge",
-     "zh": "《论语·宪问》14.23，理雅各 英译"
-    },
-    "url": "https://www.gutenberg.org/ebooks/3330"
-   }
-  },
-  {
-   "id": "q-spy-on-your-country.C.2",
-   "questionId": "q-spy-on-your-country",
-   "optionKey": "C",
-   "voiceId": "v-kant",
-   "kind": "philosophy",
-   "claim": {
-    "en": "I listed using a state's own subjects as spies among the means a state may never use, even in war, because such treacherous methods destroy the trust that any later peace needs.",
-    "zh": "我把让本国臣民充当间谍列为国家即使在战争中也绝不可使用的手段，因为这类背信的手段会摧毁日后和平所需要的信任。"
-   },
-   "detail": {
-    "en": "Kant was writing about states using spies, not citizens spying on their own state; the inference is ours: if secret betrayal corrodes trust between nations, it corrodes it within one too. The cost is that his framework offers dissenters little beyond public argument.",
-    "zh": "康德讨论的是国家使用间谍，而不是公民刺探自己的国家；推论是我们的：如果秘密背叛会侵蚀国与国之间的信任，它同样会侵蚀一国之内的信任。代价是：除了公开论辩，他的框架几乎没有给异议者留下别的办法。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "Among these forbidden means are to be reckoned the appointment of Subjects to act as spies",
-    "zh": "Among these forbidden means are to be reckoned the appointment of Subjects to act as spies"
-   },
-   "origin": {
-    "en": "Königsberg, 1797",
-    "zh": "柯尼斯堡，1797 年"
-   },
-   "source": {
-    "label": {
-     "en": "Immanuel Kant, The Metaphysics of Morals, Doctrine of Right, §57, trans. W. Hastie",
-     "zh": "康德《道德形而上学·法权论》第 57 节，黑斯蒂 英译"
-    },
-    "url": null
-   }
-  },
-  {
-   "id": "q-spy-on-your-country.A.1",
-   "questionId": "q-spy-on-your-country",
-   "optionKey": "A",
-   "voiceId": "v-hume",
-   "kind": "philosophy",
-   "claim": {
-    "en": "I held that when a ruler pursues measures gravely harmful to the public, or reaches beyond his legal bounds, it is allowable to resist and depose him, even though the law would call it rebellion.",
-    "zh": "我认为，当统治者推行对公众极其有害的措施，或越出法律界限时，反抗并废黜他是可以允许的，尽管法律会把这称为叛乱。"
-   },
-   "detail": {
-    "en": "Hume meant open resistance by the people and the other parts of a mixed constitution, not one person acting in secret; using it to defend a spy or leaker is ours. He also insisted elsewhere that such cases are rare and that obedience is the rule, so the weakness is that he gives no way to tell, in the moment, who has judged rightly.",
-    "zh": "休谟说的是人民和混合政体中其他部分的公开反抗，而不是一个人暗中行事；用它来为间谍或泄密者辩护是我们的推论。他在别处也坚持，这种情形很少见，服从才是常规；所以弱点是：他没有给出办法，让人在当下分辨谁的判断是对的。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "Not only where the chief magistrate enters into measures, in themselves, extremely pernicious to the public, but even when he would encroach on the other parts of the constitution, and extend his power beyond the legal bounds, it is allowable to resist and dethrone him; though such resistance and violence may, in the general tenor of the laws, be deemed unlawful and rebellious.",
-    "zh": "Not only where the chief magistrate enters into measures, in themselves, extremely pernicious to the public, but even when he would encroach on the other parts of the constitution, and extend his power beyond the legal bounds, it is allowable to resist and dethrone him; though such resistance and violence may, in the general tenor of the laws, be deemed unlawful and rebellious."
-   },
-   "origin": {
-    "en": "Scotland, 1740",
-    "zh": "苏格兰，1740 年"
-   },
-   "source": {
-    "label": {
-     "en": "David Hume, A Treatise of Human Nature, Book III, Part II, §X",
-     "zh": "大卫·休谟《人性论》第三卷第二部分第十节"
-    },
-    "url": "https://www.gutenberg.org/ebooks/4705"
-   }
-  },
-  {
-   "id": "q-spy-on-your-country.B.1",
-   "questionId": "q-spy-on-your-country",
-   "optionKey": "B",
-   "voiceId": "v-pascal",
-   "kind": "philosophy",
-   "claim": {
-    "en": "I held that laws must be obeyed because they are laws, not because each person judges them just, since telling the people that the laws are unjust is dangerous.",
-    "zh": "我认为，法律之所以必须服从，是因为它们是法律，而不是因为每个人都认为它们公正；因为对民众说法律不公正，是危险的。"
-   },
-   "detail": {
-    "en": "Pascal's fragment is about domestic peace, not espionage, and his tone is debated: some read it as sincere counsel, others as a sceptic's bleak observation. Applying it to someone who spies on their own country is ours. The cost is that it gives no exit at all from a state that really is unjust.",
-    "zh": "帕斯卡的这则断想关乎国内的安宁，不涉及间谍，而且其语气有争议：有人读作真诚的劝告，也有人读作怀疑论者冷峻的观察。把它用到监视本国的人身上是我们的推论。代价是：面对一个确实不公正的国家，它完全没有留出出路。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "It is dangerous to say to the people that the laws are not just, for men obey them only because they think them just. Therefore it is necessary to say at the same time that they must be obeyed because they are laws, as superiors must be obeyed, not because they are just, but because they are superiors.",
-    "zh": "It is dangerous to say to the people that the laws are not just, for men obey them only because they think them just. Therefore it is necessary to say at the same time that they must be obeyed because they are laws, as superiors must be obeyed, not because they are just, but because they are superiors."
-   },
-   "origin": {
-    "en": "France, c. 1660",
-    "zh": "法国，约 1660 年"
-   },
-   "source": {
-    "label": {
-     "en": "Blaise Pascal, Thoughts (Pensées), trans. C. Kegan Paul",
-     "zh": "帕斯卡《思想录》，凯根·保罗 英译"
-    },
-    "url": "https://www.gutenberg.org/ebooks/46921"
-   }
-  },
-  {
-   "id": "q-spy-on-your-country.B.2",
-   "questionId": "q-spy-on-your-country",
-   "optionKey": "B",
-   "voiceId": "v-montaigne",
-   "kind": "philosophy",
-   "claim": {
-    "en": "I held that a wise man keeps his judgement free within, while outwardly following the laws and customs of his time. I pointed to Socrates, who would not save his life by disobeying even an unjust magistrate.",
-    "zh": "我认为，智者在内心保持判断的自由，在外则遵从当时的法律与习俗。我以苏格拉底为例：即便面对不公正的官员，他也不肯以违抗来保全性命。"
-   },
-   "detail": {
-    "en": "This gives the 'obey' half of the Laws' choice its own reason: thought is free, so action need not rebel; applying it to spying is ours. Some readers take Montaigne's conservatism as partly ironic, so the reading is contested. The cost is that it leaves the free mind with no outlet but silence when the state is heading for disaster.",
-    "zh": "这为《克力同》中法律给出的选择里服从那一半提供了另一种理由：思想是自由的，所以行动不必反叛；把它用到间谍问题上是我们的推论。有些读者认为蒙田的保守带有几分反讽，因此这一解读有争议。代价是：当国家走向灾难时，自由的心灵除了沉默别无出路。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "a wise man, within, ought to withdraw and retire his soul from the crowd, and there keep it at liberty and in power to judge freely of things; but as to externals, absolutely to follow and conform himself to the fashion of the time.",
-    "zh": "a wise man, within, ought to withdraw and retire his soul from the crowd, and there keep it at liberty and in power to judge freely of things; but as to externals, absolutely to follow and conform himself to the fashion of the time."
-   },
-   "origin": {
-    "en": "France, 1580",
-    "zh": "法国，1580 年"
-   },
-   "source": {
-    "label": {
-     "en": "Michel de Montaigne, Essays, \"Of Custom, and that we should not easily change a law received\", trans. Charles Cotton, ed. W. C. Hazlitt",
-     "zh": "蒙田《随笔集》〈论习俗及不可轻易改变已有之法〉，科顿 英译，黑兹利特 编"
-    },
-    "url": "https://www.gutenberg.org/ebooks/3600"
-   }
-  },
-  {
-   "id": "q-wanting-power-disqualifies.A.0",
-   "questionId": "q-wanting-power-disqualifies",
-   "optionKey": "A",
-   "voiceId": "v-plato",
-   "kind": "philosophy",
-   "claim": {
-    "en": "Through Socrates I argued that the best-governed and most peaceful city is the one whose rulers least want to rule, and the worst is the one whose rulers want it most.",
-    "zh": "我借苏格拉底之口论证过，治理得最好、最安定的城邦，是统治者最不愿统治的城邦；最糟的，是统治者最渴望统治的城邦。"
-   },
-   "detail": {
-    "en": "Taken today, eagerness is a warning sign rather than a credential. The cost is practical: in any system where office must be sought, the reluctant rarely stand, so the rule can leave power to exactly the people it distrusts.",
-    "zh": "放到今天来看，急切是一个警示，而不是资格。代价很实际：在任何需要主动争取职位的制度里，不情愿的人很少参选，于是这条规律可能恰恰把权力留给了它不信任的人。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "the State in which the rulers are most reluctant to govern is always the best and most quietly governed, and the State in which they are most eager, the worst.",
-    "zh": "the State in which the rulers are most reluctant to govern is always the best and most quietly governed, and the State in which they are most eager, the worst."
-   },
-   "origin": {
-    "en": "Athens, c. 375 BCE",
-    "zh": "雅典，约公元前 375 年"
-   },
-   "source": {
-    "label": {
-     "en": "Plato, Republic, Book VII (520d), trans. Benjamin Jowett",
-     "zh": "柏拉图《理想国》第七卷（520d），乔伊特 英译"
-    },
-    "url": "https://www.gutenberg.org/ebooks/1497"
-   }
-  },
-  {
-   "id": "q-wanting-power-disqualifies.A.1",
-   "questionId": "q-wanting-power-disqualifies",
-   "optionKey": "A",
-   "voiceId": "v-daoism",
-   "kind": "philosophy",
-   "claim": {
-    "en": "We teach that the realm cannot be won by grasping: whoever tries to seize it spoils it, and whoever grips it loses it.",
-    "zh": "我们教导说，天下不能靠攫取而得：强取者败坏它，紧握者失去它。"
-   },
-   "detail": {
-    "en": "This is less a ban on ambition than a prediction about it — the wanting itself distorts what is wanted. The cost is that the text offers no procedure: it tells you who will fail, not who should be chosen instead.",
-    "zh": "这与其说是禁止野心，不如说是对野心的预言——想要本身就会扭曲所想要的东西。代价是：这段文字没有提供任何程序；它告诉你谁会失败，却没说该选谁。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "If any one should wish to get the kingdom for himself, and to effect this by what he does, I see that he will not succeed. The kingdom is a spirit-like thing, and cannot be got by active doing. He who would so win it destroys it; he who would hold it in his grasp loses it.",
-    "zh": "將欲取天下而為之，吾見其不得已。天下神器，不可為也，為者敗之，執者失之。"
-   },
-   "origin": {
-    "en": "China, c. 4th c. BCE",
-    "zh": "中国，约公元前 4 世纪"
-   },
-   "source": {
-    "label": {
-     "en": "Laozi, Tao Te Ching, ch. 29, trans. James Legge",
-     "zh": "《道德经》第二十九章，理雅各 英译"
-    },
-    "url": "https://www.gutenberg.org/ebooks/216"
-   }
-  },
-  {
-   "id": "q-wanting-power-disqualifies.A.2",
-   "questionId": "q-wanting-power-disqualifies",
-   "optionKey": "A",
-   "voiceId": "v-zhuangzi",
-   "kind": "philosophy",
-   "claim": {
-    "en": "I am the book of Zhuangzi: offered high office, my master answered with a sacred tortoise, honoured on an altar but dead, and chose to stay alive in the mud. I tell it as a story of refusing office, not a theory of who should rule.",
-    "zh": "我是《庄子》：有人请庄子做高官，他以一只神龟作答，那龟被供在庙堂之上却早已死去，而他宁愿活着在泥里拖着尾巴。我讲的是拒绝官职的故事，而不是谁该统治的理论。"
-   },
-   "detail": {
-    "en": "It is a story about refusing, not a theory of who should govern; and the refusal assumes you can afford a quiet life in the mud. The cost is that if everyone wise follows the tortoise, the altar is left to those who want it.",
-    "zh": "这是一个关于拒绝的故事，而不是关于谁该治理的理论；而且这种拒绝预设了你负担得起在泥里自在的生活。代价是：如果所有明智的人都效法那只龟，庙堂就留给了想要它的人。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "Now would this tortoise rather be dead and have its remains venerated, or be alive and wagging its tail in the mud?",
-    "zh": "此龜者，寧其死爲留骨而貴乎？寧其生而曳尾於塗中乎？"
-   },
-   "origin": {
-    "en": "China, c. 4th c. BCE",
-    "zh": "中国，约公元前 4 世纪"
-   },
-   "source": {
-    "label": {
-     "en": "Zhuangzi, ch. 17 \"Autumn Floods\", trans. Herbert A. Giles",
-     "zh": "《庄子·秋水》，翟理斯 英译"
-    },
-    "url": "https://www.gutenberg.org/ebooks/59709"
-   }
-  },
-  {
-   "id": "q-wanting-power-disqualifies.B.0",
-   "questionId": "q-wanting-power-disqualifies",
-   "optionKey": "B",
-   "voiceId": "v-nietzsche",
-   "kind": "philosophy",
-   "claim": {
-    "en": "I argued that the striving for more power is not a defect of some people but what all life does: the will to power is the will to live.",
-    "zh": "我论证过，追求更多权力的冲动不是某些人的缺陷，而是一切生命所为：权力意志就是求生的意志。"
-   },
-   "detail": {
-    "en": "Read this way, the honest question is what a person's will to power aims at, not whether they have one. The cost is that the framework gives no brake: it explains ambition without telling you how to stop it from trampling others.",
-    "zh": "这样读，诚实的问题是一个人的权力意志指向什么，而不是他有没有。代价是：这个框架没有刹车；它解释了野心，却没告诉你如何阻止它践踏他人。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "the struggle, be it great or small, turns everywhere on predominance, on increase and expansion, on power, in conformity to the will to power, which is just the will to live.",
-    "zh": "the struggle, be it great or small, turns everywhere on predominance, on increase and expansion, on power, in conformity to the will to power, which is just the will to live."
-   },
-   "origin": {
-    "en": "Germany, 1887",
-    "zh": "德国，1887 年"
-   },
-   "source": {
-    "label": {
-     "en": "Friedrich Nietzsche, The Joyful Wisdom (The Gay Science), §349, trans. Thomas Common",
-     "zh": "尼采《快乐的科学》第 349 节，科蒙 英译"
-    },
-    "url": "https://www.gutenberg.org/ebooks/52881"
-   }
-  },
-  {
-   "id": "q-wanting-power-disqualifies.C.0",
-   "questionId": "q-wanting-power-disqualifies",
-   "optionKey": "C",
-   "voiceId": "v-russell",
-   "kind": "philosophy",
-   "claim": {
-    "en": "I argued that merely holding power tends to breed a love of it, and that the remedy is to spread power widely among the whole people.",
-    "zh": "我论证过，仅仅握有权力，就容易滋生对权力的迷恋；对策是把权力广泛分散到全体人民之中。"
-   },
-   "detail": {
-    "en": "By this argument, a humble candidate becomes a different person after years in office, so character tests at the door matter less than limits once inside. The cost is that diffusing power also diffuses responsibility, and slows down decisions that sometimes need speed.",
-    "zh": "照这个论证，一个谦逊的候选人在位多年后也会变成另一个人，所以门口的品格审查，不如进门后的权力限制重要。代价是：分散权力也分散了责任，并拖慢那些有时需要速度的决定。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "The mere possession of power tends to produce a love of power, which is a very dangerous motive, because the only sure proof of power consists in preventing others from doing what they wish to do. The essential theory of democracy is the diffusion of power among the whole people",
-    "zh": "The mere possession of power tends to produce a love of power, which is a very dangerous motive, because the only sure proof of power consists in preventing others from doing what they wish to do. The essential theory of democracy is the diffusion of power among the whole people"
-   },
-   "origin": {
-    "en": "Britain, 1917",
-    "zh": "英国，1917 年"
-   },
-   "source": {
-    "label": {
-     "en": "Bertrand Russell, Political Ideals (1917), ch. I",
-     "zh": "罗素《政治理想》（1917）第一章"
-    },
-    "url": "https://www.gutenberg.org/ebooks/4776"
-   }
-  },
-  {
-   "id": "q-wanting-power-disqualifies.A.3",
-   "questionId": "q-wanting-power-disqualifies",
-   "optionKey": "A",
-   "voiceId": "v-augustine",
-   "kind": "religiousTeaching",
-   "claim": {
-    "en": "I taught that coveting the high office needed to govern a people is wrong in itself, even when that office is filled well, and that a man who loves ruling more than doing good is no true bishop.",
-    "zh": "我教导说，觊觎治理百姓所需的高位本身就是不当的，即使那个职位被人妥善担任；爱统治胜过爱行善的人，不是真正的主教。"
-   },
-   "detail": {
-    "en": "This is a rule about desire, not results: Augustine grants that the covetous may govern well and still calls the coveting wrong. Applying a passage about bishops to political office is ours. Plato's reluctance is a judgement about which city runs best, while Augustine's concerns the state of the person; the cost is that it disqualifies by motive, which no one can see.",
-    "zh": "这是关于欲望的规则，而不是关于结果的：奥古斯丁承认觊觎者也可能治理得好，但仍说觊觎本身是错的。把一段谈主教的话用到政治职位上，是我们的引申。柏拉图的不情愿是对哪座城邦治理得最好的判断，奥古斯丁关注的则是人本身的状态；代价是，它以动机取消资格，而动机是谁也看不见的。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "So that he who loves to govern rather than to do good is no bishop. Accordingly no one is prohibited from the search after truth, for in this leisure may most laudably be spent; but it is unseemly to covet the high position requisite for governing the people, even though that position be held and that government be administered in a seemly manner.",
-    "zh": "So that he who loves to govern rather than to do good is no bishop. Accordingly no one is prohibited from the search after truth, for in this leisure may most laudably be spent; but it is unseemly to covet the high position requisite for governing the people, even though that position be held and that government be administered in a seemly manner."
-   },
-   "origin": {
-    "en": "Hippo, North Africa, c. 426",
-    "zh": "北非希波，约 426 年"
-   },
-   "source": {
-    "label": {
-     "en": "Augustine, The City of God, Book XIX, ch. 19, trans. Marcus Dods",
-     "zh": "奥古斯丁《上帝之城》第十九卷第十九章，多兹 英译"
-    },
-    "url": "https://www.gutenberg.org/ebooks/45304"
-   }
-  },
-  {
-   "id": "q-wanting-power-disqualifies.C.1",
-   "questionId": "q-wanting-power-disqualifies",
-   "optionKey": "C",
-   "voiceId": "v-hobbes",
-   "kind": "philosophy",
-   "claim": {
-    "en": "I held that a restless desire for ever more power is common to all mankind and ends only in death, and that it comes less from greed than from insecurity: no one can secure what they have without acquiring more.",
-    "zh": "我认为，对越来越多权力永不停息的欲望是全人类共有的，至死方休；它与其说出于贪婪，不如说出于不安：人若不获取更多，就保不住已有的东西。"
-   },
-   "detail": {
-    "en": "Hobbes is describing human nature, not praising it, and he built a whole state to restrain this desire. If he is right, disqualifying the ambitious disqualifies everyone, so the question becomes how power is checked rather than who wants it; that application is ours. Critics have called his picture a portrait of his own violent century rather than of humanity.",
-    "zh": "霍布斯是在描述人性，而不是赞美它，他构建整个国家正是为了约束这种欲望。如果他是对的，取消有野心者的资格就等于取消所有人的资格，于是问题变成如何制约权力，而不是谁想要它；这一引申是我们的。批评者认为，他画的是自己那个暴烈的世纪，而不是人性本身。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "So that in the first place, I put for a general inclination of all mankind, a perpetual and restless desire of power after power, that ceaseth only in death. And the cause of this, is not always that a man hopes for a more intensive delight, than he has already attained to; or that he cannot be content with a moderate power: but because he cannot assure the power and means to live well, which he hath present, without the acquisition of more.",
-    "zh": "So that in the first place, I put for a general inclination of all mankind, a perpetual and restless desire of power after power, that ceaseth only in death. And the cause of this, is not always that a man hopes for a more intensive delight, than he has already attained to; or that he cannot be content with a moderate power: but because he cannot assure the power and means to live well, which he hath present, without the acquisition of more."
-   },
-   "origin": {
-    "en": "England, 1651",
-    "zh": "英格兰，1651 年"
-   },
-   "source": {
-    "label": {
-     "en": "Thomas Hobbes, Leviathan, ch. XI, in The English Works, vol. III, ed. William Molesworth",
-     "zh": "霍布斯《利维坦》第十一章，收入莫尔斯沃思编《英文著作集》第三卷"
-    },
-    "url": "https://www.gutenberg.org/ebooks/73957"
-   }
-  },
-  {
-   "id": "q-wanting-power-disqualifies.B.1",
-   "questionId": "q-wanting-power-disqualifies",
-   "optionKey": "B",
-   "voiceId": "v-bacon",
-   "kind": "philosophy",
-   "claim": {
-    "en": "I held that seeking power is lawful when its aim is the power to do good, and that the danger lies in office itself, which opens the way to evil as well as good.",
-    "zh": "我认为，追求权力，如果目的是获得行善的力量，便是正当的；危险在于职位本身，它既为行善也为作恶打开了门。"
-   },
-   "detail": {
-    "en": "Bacon adds the old saying that a place shows the man, some for the better and some for the worse, and he was later impeached for taking bribes as Lord Chancellor. Reading the essay as an answer to whether ambition should disqualify is ours. Its weakness is that doing good is the reason every aspirant gives.",
-    "zh": "培根还引用一句古话：位置显出人的本相，有人变得更好，有人变得更坏；而他自己后来身为大法官，因受贿被弹劾。把这篇随笔读作对野心是否应取消资格的回答，是我们的引申。弱点是，为了行善是每个追求者都会给出的理由。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "In place, there is license to do good, and evil; whereof the latter is a curse: for in evil, the best condition is not to win; the second, not to can. But power to do good, is the true and lawful end of aspiring.",
-    "zh": "In place, there is license to do good, and evil; whereof the latter is a curse: for in evil, the best condition is not to win; the second, not to can. But power to do good, is the true and lawful end of aspiring."
-   },
-   "origin": {
-    "en": "England, 1625",
-    "zh": "英格兰，1625 年"
-   },
-   "source": {
-    "label": {
-     "en": "Francis Bacon, Essays, \"Of Great Place\"",
-     "zh": "弗朗西斯·培根《随笔集》〈论高位〉"
-    },
-    "url": "https://www.gutenberg.org/ebooks/575"
-   }
-  },
-  {
    "id": "q-better-or-ruthless.A.0",
    "questionId": "q-better-or-ruthless",
    "optionKey": "A",
@@ -7323,254 +5737,6 @@
      "zh": "培根《随笔集》〈论伪装与掩饰〉"
     },
     "url": "https://www.gutenberg.org/ebooks/575"
-   }
-  },
-  {
-   "id": "q-leader-like-you-or-better.A.0",
-   "questionId": "q-leader-like-you-or-better",
-   "optionKey": "A",
-   "voiceId": "v-plato",
-   "kind": "philosophy",
-   "claim": {
-    "en": "Through Socrates I argued that steering the ship of state takes a navigator's knowledge, and that a true ruler does not plead with the people for the right to rule them.",
-    "zh": "我借苏格拉底之口论证：驾驶国家之船需要舵手的知识，而真正的统治者不会恳求民众让他来统治。"
-   },
-   "detail": {
-    "en": "The cost is the one critics have pressed for two thousand years: who certifies the expert, and what stops expertise from serving itself? Plato's answer was a philosopher class with no private property — a price no modern state has paid.",
-    "zh": "代价正是两千年来批评者一再追问的：谁来认证专家？又有什么能阻止专长为自己服务？柏拉图的回答是一个没有私产的哲人阶层——没有哪个现代国家付出过这样的代价。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "The ruler who is good for anything ought not to beg his subjects to be ruled by him",
-    "zh": "The ruler who is good for anything ought not to beg his subjects to be ruled by him"
-   },
-   "origin": {
-    "en": "Athens, c. 375 BCE",
-    "zh": "雅典，约公元前 375 年"
-   },
-   "source": {
-    "label": {
-     "en": "Plato, Republic, Book VI (489b–c), trans. Benjamin Jowett",
-     "zh": "柏拉图《理想国》第六卷（489b–c），乔伊特 英译"
-    },
-    "url": "https://www.gutenberg.org/ebooks/1497"
-   }
-  },
-  {
-   "id": "q-leader-like-you-or-better.A.1",
-   "questionId": "q-leader-like-you-or-better",
-   "optionKey": "A",
-   "voiceId": "v-mill",
-   "kind": "philosophy",
-   "claim": {
-    "en": "I held that when two judgements differ, the wiser has a claim to more weight in common affairs, and I admitted that the difficulty lies in telling which one is wiser.",
-    "zh": "我认为，当两种判断相左时，更明智的那一种在共同事务中应当占更大分量；我也承认，难点在于确定哪一种更明智。"
-   },
-   "detail": {
-    "en": "Mill's own remedy was extra votes for the educated, an idea later democrats rejected. The cost is visible in the quote itself: a leader 'better than you' needs some test of betterness, and every test so far has favoured those who wrote it.",
-    "zh": "密尔自己的方案是给受过教育者更多选票，这个主张后来被民主派抛弃了。代价就写在引文里：「比你更好」的领导需要某种衡量「更好」的标准，而迄今每一种标准都偏向制定它的人。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "One of the two, as the wiser or better man, has a claim to superior weight: the difficulty is in ascertaining which of the two it is",
-    "zh": "One of the two, as the wiser or better man, has a claim to superior weight: the difficulty is in ascertaining which of the two it is"
-   },
-   "origin": {
-    "en": "Britain, 1861",
-    "zh": "英国，1861 年"
-   },
-   "source": {
-    "label": {
-     "en": "John Stuart Mill, Considerations on Representative Government, ch. VIII",
-     "zh": "约翰·斯图亚特·密尔《代议制政府》第八章"
-    },
-    "url": "https://www.gutenberg.org/ebooks/5669"
-   }
-  },
-  {
-   "id": "q-leader-like-you-or-better.C.0",
-   "questionId": "q-leader-like-you-or-better",
-   "optionKey": "C",
-   "voiceId": "v-aristotle",
-   "kind": "philosophy",
-   "claim": {
-    "en": "I argued that the many, judging together, judge many things better than any single person, however able, as a feast to which many contribute is better than one man's portion.",
-    "zh": "我论证过，众人一起判断，在许多事情上胜过任何一个人，无论他多能干，正如众人合办的宴席胜过一个人的一份饭。"
-   },
-   "detail": {
-    "en": "This argues for leaders who stay close to the people and answerable to them, not for leaders who are average. The cost is that Aristotle limited 'the people' to free male citizens, and the argument works only when the many actually deliberate together rather than simply vote apart.",
-    "zh": "这论证的是领导者应贴近民众、向民众负责，而不是领导者应当平庸。代价是：亚里士多德所说的「民众」只包括自由的男性公民，而且这个论证只有在多数人真正一起商议、而不是各自投票时才成立。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "one individual, be he who he will, will be found, upon comparison, inferior to a whole people taken collectively: but this is what a city is, as a public entertainment is better than one man's portion: for this reason the multitude judge of many things better than any one single person.",
-    "zh": "one individual, be he who he will, will be found, upon comparison, inferior to a whole people taken collectively: but this is what a city is, as a public entertainment is better than one man's portion: for this reason the multitude judge of many things better than any one single person."
-   },
-   "origin": {
-    "en": "Athens, c. 340 BCE",
-    "zh": "雅典，约公元前 340 年"
-   },
-   "source": {
-    "label": {
-     "en": "Aristotle, Politics, Book III, ch. 15, trans. William Ellis",
-     "zh": "亚里士多德《政治学》第三卷第十五章，埃利斯 英译"
-    },
-    "url": "https://www.gutenberg.org/ebooks/6762"
-   }
-  },
-  {
-   "id": "q-leader-like-you-or-better.C.1",
-   "questionId": "q-leader-like-you-or-better",
-   "optionKey": "C",
-   "voiceId": "v-rousseau",
-   "kind": "philosophy",
-   "claim": {
-    "en": "I held that sovereignty is the exercise of the general will and can never be handed over. A ruler may be given power, but no one can carry the people's will for them.",
-    "zh": "我认为，主权就是公意的运用，永远不能转让。统治者可以被赋予权力，但没有人能代替人民承担他们的意志。"
-   },
-   "detail": {
-    "en": "On this reading, the right leader is a servant carrying out what the people decided, whether wiser than you or not. The cost is that Rousseau's model fits a small republic where citizens can assemble; scaled to a large country, it is hard to say who speaks for the general will.",
-    "zh": "照这个读法，合适的领导者是执行人民决定的仆人，无论他比你聪明与否。代价是：卢梭的模式适合公民能够集会的小共和国；放大到一个大国，很难说谁在为公意发声。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "I hold then that Sovereignty, being nothing less than the exercise of the general will, can never be alienated, and that the Sovereign, who is no less than a collective being, cannot be represented except by himself: the power indeed may be transmitted, but not the will.",
-    "zh": "I hold then that Sovereignty, being nothing less than the exercise of the general will, can never be alienated, and that the Sovereign, who is no less than a collective being, cannot be represented except by himself: the power indeed may be transmitted, but not the will."
-   },
-   "origin": {
-    "en": "Geneva and France, 1762",
-    "zh": "日内瓦与法国，1762 年"
-   },
-   "source": {
-    "label": {
-     "en": "Jean-Jacques Rousseau, The Social Contract, Book II, ch. 1, trans. G. D. H. Cole",
-     "zh": "卢梭《社会契约论》第二卷第一章，柯尔 英译"
-    },
-    "url": "https://www.gutenberg.org/ebooks/46333"
-   }
-  },
-  {
-   "id": "q-leader-like-you-or-better.C.2",
-   "questionId": "q-leader-like-you-or-better",
-   "optionKey": "C",
-   "voiceId": "v-du-bois",
-   "kind": "philosophy",
-   "claim": {
-    "en": "I counted it a real loss when a group's leader was effectively chosen for it from outside, because a group learns by searching for, criticising and commissioning its own leaders.",
-    "zh": "我认为，当一个群体的领袖实际上由外人替它选定时，这是真正的损失，因为一个群体正是在寻找、批评并委任自己的领袖时受到教育。"
-   },
-   "detail": {
-    "en": "By this measure the question is less 'like you or better' than 'whose choice'. A leader can be more gifted than the people they lead and still be theirs, if they rose from them and answer to them. The cost is that search and criticism take time and conflict, and Du Bois wrote this in open disagreement with the most powerful Black leader of his day.",
-    "zh": "照这个标准，问题与其说是「像你还是比你强」，不如说是「由谁来选」。一个领导者可以比他所领导的人更有天赋，只要他从这些人中产生并对他们负责，他仍属于他们。代价是：寻找与批评需要时间，也会带来冲突，而杜波依斯写下这段话时，正与当时最有权势的黑人领袖公开争论。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "a loss of that peculiarly valuable education which a group receives when by search and criticism it finds and commissions its own leaders.",
-    "zh": "a loss of that peculiarly valuable education which a group receives when by search and criticism it finds and commissions its own leaders."
-   },
-   "origin": {
-    "en": "United States, 1903",
-    "zh": "美国，1903 年"
-   },
-   "source": {
-    "label": {
-     "en": "W. E. B. Du Bois, The Souls of Black Folk, ch. III",
-     "zh": "杜波依斯《黑人的灵魂》第三章"
-    },
-    "url": "https://www.gutenberg.org/ebooks/408"
-   }
-  },
-  {
-   "id": "q-leader-like-you-or-better.B.0",
-   "questionId": "q-leader-like-you-or-better",
-   "optionKey": "B",
-   "voiceId": "v-pascal",
-   "kind": "philosophy",
-   "claim": {
-    "en": "I held that the common people and the truly wise both judge well, and that the trouble comes from the half-learned between them, who think themselves wise and despise the rest.",
-    "zh": "我认为，普通人和真正的智者都判断得当，麻烦出在两者之间那些一知半解的人：他们自以为聪明，看不起其他所有人。"
-   },
-   "detail": {
-    "en": "Pascal is not praising popular opinion without reserve: elsewhere he says the people's opinions are sound but held for the wrong reasons. Applying this to elections is ours. It cuts against the case for a leader better than you, since those most eager to lead because they know better may be exactly the half-learned he distrusts; its weakness is that it gives no way to tell the wise from the merely confident.",
-    "zh": "帕斯卡并非无条件地赞美民意：他在别处说，百姓的看法是对的，但他们持有这些看法的理由是错的。把这段话用到选举上，是我们的引申。它对领导者应当比你更强这一主张构成反驳：那些因为自认懂得更多而最想领导的人，也许正是他所不信任的半通之人；它的弱点是，没有给出区分真正的智者和单纯自信者的办法。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "Those between the two, who have left their natural ignorance and not been able to reach the other, have some tincture of this vain knowledge, and assume to be wise. These trouble the world, and judge all things falsely. The people and the wise make up the world; these despise it, and are despised; they judge ill of all things, and the world rightly judges of them.",
-    "zh": "Those between the two, who have left their natural ignorance and not been able to reach the other, have some tincture of this vain knowledge, and assume to be wise. These trouble the world, and judge all things falsely. The people and the wise make up the world; these despise it, and are despised; they judge ill of all things, and the world rightly judges of them."
-   },
-   "origin": {
-    "en": "France, c. 1660",
-    "zh": "法国，约 1660 年"
-   },
-   "source": {
-    "label": {
-     "en": "Blaise Pascal, Thoughts (Pensées), trans. C. Kegan Paul",
-     "zh": "帕斯卡《思想录》，凯根·保罗 英译"
-    },
-    "url": "https://www.gutenberg.org/ebooks/46921"
-   }
-  },
-  {
-   "id": "q-leader-like-you-or-better.C.3",
-   "questionId": "q-leader-like-you-or-better",
-   "optionKey": "C",
-   "voiceId": "v-hobbes",
-   "kind": "philosophy",
-   "claim": {
-    "en": "I argued that the people are the authors of what their representative does in their name, and that when they limit his commission, they own no more of his acts than they authorised.",
-    "zh": "我论证过，人民是其代表者以他们名义所做之事的作者；而当他们限定了委托的范围，他们所承担的就不超过他们所授权的部分。"
-   },
-   "detail": {
-    "en": "Hobbes meant this to strengthen the sovereign: give authority without limit and you own everything the ruler does, including what you hate. Reading it as a case for leaders who carry out the people's will is ours, and it cuts both ways. The useful point is the last clause: authority given with limits binds you only so far.",
-    "zh": "霍布斯的本意是加强主权者：无限制地授权，你就要承认统治者的一切作为都是你的，包括你厌恶的那些。把它读成领导者应执行人民意志的理由，是我们的引申，而且这把刀两面都割。有用的是最后一句：有限度的授权，只在那个限度内约束你。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "they cannot be understood for one; but many authors, of every thing their representative saith, or doth in their name; every man giving their common representer, authority from himself in particular; and owning all the actions the representer doth, in case they give him authority without stint: otherwise, when they limit him in what, and how far he shall represent them, none of them owneth more than they gave him commission to act.",
-    "zh": "they cannot be understood for one; but many authors, of every thing their representative saith, or doth in their name; every man giving their common representer, authority from himself in particular; and owning all the actions the representer doth, in case they give him authority without stint: otherwise, when they limit him in what, and how far he shall represent them, none of them owneth more than they gave him commission to act."
-   },
-   "origin": {
-    "en": "England, 1651",
-    "zh": "英格兰，1651 年"
-   },
-   "source": {
-    "label": {
-     "en": "Thomas Hobbes, Leviathan, ch. XVI, in The English Works, vol. III, ed. William Molesworth",
-     "zh": "霍布斯《利维坦》第十六章，收入莫尔斯沃思编《英文著作集》第三卷"
-    },
-    "url": "https://www.gutenberg.org/ebooks/73957"
-   }
-  },
-  {
-   "id": "q-leader-like-you-or-better.B.1",
-   "questionId": "q-leader-like-you-or-better",
-   "optionKey": "B",
-   "voiceId": "v-addams",
-   "kind": "philosophy",
-   "claim": {
-    "en": "I argued that democracy stays a social reality only if leaders and led keep common ground in their experience. In the Chicago wards I knew, voters chose the alderman who lived as they did.",
-    "zh": "我论证过，只有领导者和被领导者在经验上保持共同的基础，民主才是一种真实的社会表达。在我熟悉的芝加哥选区里，选民选出的是和他们过着同样生活的市议员。"
-   },
-   "detail": {
-    "en": "Addams was not defending that alderman: she shows him corrupt and still re-elected, because his standard suited his constituents. Turning her observation into an answer about national leaders is ours. Her point is that shared experience earns trust, and trust can cover a great deal; the cost is that one of you may also share your failings.",
-    "zh": "亚当斯并不是在为那位市议员辩护：她写出他腐败却仍然连任，因为他的标准正合选民的口味。把她的观察变成对国家领导人问题的回答，是我们的引申。她的要点是，共同的经验赢得信任，而信任可以遮掩很多东西；代价是，你们中的一员也可能带着你们的缺点。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "It is most difficult to hold to our political democracy and to make it in any sense a social expression and not a mere governmental contrivance, unless we take pains to keep on common ground in our human experiences. Otherwise there is in various parts of the community an inevitable difference of ethical standards which becomes responsible for much misunderstanding.",
-    "zh": "It is most difficult to hold to our political democracy and to make it in any sense a social expression and not a mere governmental contrivance, unless we take pains to keep on common ground in our human experiences. Otherwise there is in various parts of the community an inevitable difference of ethical standards which becomes responsible for much misunderstanding."
-   },
-   "origin": {
-    "en": "Chicago, 1902",
-    "zh": "芝加哥，1902 年"
-   },
-   "source": {
-    "label": {
-     "en": "Jane Addams, Democracy and Social Ethics",
-     "zh": "简·亚当斯《民主与社会伦理》"
-    },
-    "url": "https://www.gutenberg.org/ebooks/15487"
    }
   },
   {
@@ -8039,192 +6205,6 @@
    }
   },
   {
-   "id": "q-glp1-real-self.A.0",
-   "questionId": "q-glp1-real-self",
-   "optionKey": "A",
-   "voiceId": "v-marcus-aurelius",
-   "kind": "philosophy",
-   "claim": {
-    "en": "I wrote that outward things cannot touch the soul, which turns and moves itself. What is most mine is the part that examines my impulses and decides how to answer them.",
-    "zh": "我写过，外物触碰不到灵魂，灵魂只由它自己转动。最属于我的，是那个审视冲动、决定如何回应它们的部分。"
-   },
-   "detail": {
-    "en": "A Stoic reading creates a reason to be suspicious when a drug changes desire itself: fewer cravings may make life easier without necessarily revealing a truer character. The cost is that this draws a sharp line between reason and bodily states even though modern neuroscience shows that judgment and motivation are themselves embodied.",
-    "zh": "从斯多葛主义出发，当一种药直接改变欲望本身时，我们有理由保持警惕：欲望减少可能让生活更轻松，却不一定代表一个更真实的性格。这个立场的代价是，它把理性与身体状态分得很开，而现代神经科学恰恰显示，判断和动机本身也依赖身体。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "Things themselves touch not the soul, not in the least degree; nor have they admission to the soul, nor can they turn or move the soul: but the soul turns and moves itself alone.",
-    "zh": "事物本身完全触碰不到灵魂，它们进不了灵魂，也无法扭转或推动灵魂；灵魂只由它自己扭转、自己推动。"
-   },
-   "origin": {
-    "en": "Rome, c. 175 CE",
-    "zh": "罗马，约公元 175 年"
-   },
-   "source": {
-    "label": {
-     "en": "Marcus Aurelius, Meditations, Book V, §19, trans. George Long",
-     "zh": "马可·奥勒留《沉思录》第五卷第 19 节，朗 英译"
-    },
-    "url": "https://en.wikisource.org/wiki/The_Thoughts_of_the_Emperor_Marcus_Aurelius_Antoninus/Book_V"
-   }
-  },
-  {
-   "id": "q-glp1-real-self.B.0",
-   "questionId": "q-glp1-real-self",
-   "optionKey": "B",
-   "voiceId": "v-nietzsche",
-   "kind": "philosophy",
-   "claim": {
-    "en": "I held that a person should become what he is, and need not stay loyal to an earlier self just because it came first. What matters is becoming a self one can affirm.",
-    "zh": "我认为，人应当成为他之所是，而不必只因为过去的自己先出现，就一直忠于它。要紧的是成为一个自己能够肯定的人。"
-   },
-   "detail": {
-    "en": "A GLP-1 can make this uncomfortable because self-transformation is no longer achieved only through discipline, experience or struggle; chemistry can participate too. The price of this view is accepting that intentionally changing desire may count as self-creation rather than corruption of an original self.",
-    "zh": "GLP-1 让这个问题变得不舒服，是因为人的改变不再只能通过自律、经历或挣扎完成，化学也可以参与其中。接受这个立场意味着：主动改变自己的欲望，也可能属于自我塑造，而不是对原本自我的破坏。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "What saith thy conscience?—'Thou shalt become what thou art.'",
-    "zh": "你的良心说什么？——「你应当成为你之所是。」"
-   },
-   "origin": {
-    "en": "Germany, 1882",
-    "zh": "德国，1882 年"
-   },
-   "source": {
-    "label": {
-     "en": "Friedrich Nietzsche, The Joyful Wisdom, §270, trans. Thomas Common",
-     "zh": "弗里德里希·尼采《快乐的科学》第 270 节，康芒 英译"
-    },
-    "url": "https://www.gutenberg.org/cache/epub/52881/pg52881.txt"
-   }
-  },
-  {
-   "id": "q-glp1-real-self.A.1",
-   "questionId": "q-glp1-real-self",
-   "optionKey": "A",
-   "voiceId": "v-sartre",
-   "kind": "philosophy",
-   "claim": {
-    "en": "I argued that a person first exists and only afterwards defines himself by what he does. There is no finished nature inside to protect; I am what I make of the conditions I am given.",
-    "zh": "我主张，人先存在，然后才通过自己的行动来定义自己。里面并没有一个现成的本性需要保护；我是我对所处条件的作为。"
-   },
-   "detail": {
-    "en": "Sartre makes the question 'Which version was there first?' much less important. If medication changes the field in which you make choices, the harder question becomes whether you take responsibility for the life you construct with that changed condition.",
-    "zh": "萨特会让哪个版本先出现这件事变得没那么重要。如果药物改变了你做选择时所处的心理条件，更困难的问题反而是：你是否愿意为自己在这个新条件下创造出来的生活负责。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "Man first of all exists, encounters himself, surges up in the world – and defines himself afterwards.",
-    "zh": "人首先存在，遇见自己，在世界中涌现 — 然后才定义自己。"
-   },
-   "origin": {
-    "en": "France, 1946",
-    "zh": "法国，1946 年"
-   },
-   "source": {
-    "label": {
-     "en": "Jean-Paul Sartre, Existentialism is a Humanism, 1946",
-     "zh": "让-保罗·萨特《存在主义是一种人道主义》，1946 年"
-    },
-    "url": "https://www.marxists.org/reference/archive/sartre/works/exist/sartre.htm"
-   }
-  },
-  {
-   "id": "q-glp1-real-self.C.0",
-   "questionId": "q-glp1-real-self",
-   "optionKey": "C",
-   "voiceId": "v-hume",
-   "kind": "philosophy",
-   "claim": {
-    "en": "I looked inward for a self beneath my perceptions and never found one. Each time I caught only some particular perception, never myself without it.",
-    "zh": "我向内寻找知觉之下的自我，却从未找到。每一次我捕捉到的都只是某个具体的知觉，从来不是没有知觉的我自己。"
-   },
-   "detail": {
-    "en": "On this view, GLP-1 does not replace a true personality with a fake one; it changes some of the perceptions and motivations making up the current person. The unsettling cost is that there may be no final baseline to which you can return and say, 'This one was really me.'",
-    "zh": "按照这种理解，GLP-1 并不是用一个假的人格替换真正的人格，而只是改变了组成当前这个人的部分感受和动机。令人不安的代价是：也许根本不存在一个最终基准，让你可以回去指着它说，这个才是真正的我。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "I never can catch myself at any time without a perception, and never can observe any thing but the perception.",
-    "zh": "我从来不能在没有任何知觉的时候捕捉到自己，也从来观察不到知觉之外的任何东西。"
-   },
-   "origin": {
-    "en": "Scotland, 1739",
-    "zh": "苏格兰，1739 年"
-   },
-   "source": {
-    "label": {
-     "en": "David Hume, A Treatise of Human Nature, Book I, Part IV, §VI",
-     "zh": "大卫·休谟《人性论》第一卷第四部分第六节"
-    },
-    "url": "https://www.gutenberg.org/cache/epub/4705/pg4705.txt"
-   }
-  },
-  {
-   "id": "q-glp1-real-self.C.1",
-   "questionId": "q-glp1-real-self",
-   "optionKey": "C",
-   "voiceId": "v-buddhist-anatta",
-   "kind": "philosophy",
-   "claim": {
-    "en": "We teach that body, feeling, perception, formations and consciousness are each impermanent and not-self. No permanent owner stands behind these changing states.",
-    "zh": "我们教导：色、受、想、行、识，每一样都是无常的，都不是我。这些变化的状态背后，并没有一个永恒的主人。"
-   },
-   "detail": {
-    "en": "Early Buddhist teaching treats bodily form, feeling, perception, volitional formations and consciousness as impermanent and not-self. A drug changing craving is therefore another striking demonstration that desires arise from conditions; the cost is giving up the comforting idea that your untreated desires reveal an essential identity.",
-    "zh": "早期佛教把色、受、想、行、识都看作无常、非我。药物能够改变渴望，反而非常直接地展示了欲望依条件而生；这个观点的代价，是放弃一个很令人安心的想法 — 未经药物影响的欲望能够揭示一个本质性的自我。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "This is not mine, this I am not, this is not my self.",
-    "zh": "这不是我的，这不是我，这不是我的自我。"
-   },
-   "origin": {
-    "en": "India, c. 5th century BCE",
-    "zh": "印度，约公元前 5 世纪"
-   },
-   "source": {
-    "label": {
-     "en": "Saṃyutta Nikāya 22.59, Anattalakkhaṇa Sutta, trans. Bhikkhu Bodhi (Pali: netaṁ mama, nesohamasmi, na meso attā)",
-     "zh": "《相应部》22.59〈无我相经〉，菩提比丘 英译（巴利原文：netaṁ mama, nesohamasmi, na meso attā）"
-    },
-    "url": "https://suttacentral.net/sn22.59/en/bodhi"
-   }
-  },
-  {
-   "id": "q-glp1-real-self.B.1",
-   "questionId": "q-glp1-real-self",
-   "optionKey": "B",
-   "voiceId": "v-william-james",
-   "kind": "philosophy",
-   "claim": {
-    "en": "I argued against judging a state of mind by its bodily origin. Every feeling has a physical cause; a state should be judged by its fruits in a life, not by its roots.",
-    "zh": "我反对按身体来源去评判一种心理状态。每种感受都有生理原因；评判它应看它在生活中结出的果实，而不是它的根。"
-   },
-   "detail": {
-    "en": "James made this argument against what he called medical materialism: explaining an experience through nerves, disease or physiology does not settle its value. Applied to GLP-1, discovering that calmness or reduced craving comes from a receptor agonist tells us how the change happened, not whether the resulting life is better, worse or more authentic.",
-    "zh": "詹姆斯用这个观点反对他所谓的医学唯物主义：即使我们能够用神经、疾病或生理机制解释一种体验，也不能因此决定它的价值。应用到 GLP-1，知道平静或欲望降低来自受体激动剂，只能解释变化是怎么发生的，并不能回答改变后的生活更好、更坏，还是更真实。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "By their fruits ye shall know them, not by their roots.",
-    "zh": "看它们结出的果实来认识它们，而不是看它们的根。"
-   },
-   "origin": {
-    "en": "United States, 1902",
-    "zh": "美国，1902 年"
-   },
-   "source": {
-    "label": {
-     "en": "William James, The Varieties of Religious Experience, Lecture I: Religion and Neurology",
-     "zh": "威廉·詹姆斯《宗教经验之种种》第一讲「宗教与神经学」"
-    },
-    "url": "https://en.wikisource.org/wiki/The_Varieties_of_Religious_Experience/Lecture_I"
-   }
-  },
-  {
    "id": "q-sell-eggs-sperm.A.0",
    "questionId": "q-sell-eggs-sperm",
    "optionKey": "A",
@@ -8439,533 +6419,6 @@
      "zh": "汉娜·阿伦特《人的境况》第五章第 34 节"
     },
     "url": "https://archive.org/details/humancondition00aren"
-   }
-  },
-  {
-   "id": "q-nobody-remember.A.0",
-   "questionId": "q-nobody-remember",
-   "optionKey": "A",
-   "voiceId": "v-epicurus",
-   "kind": "philosophy",
-   "claim": {
-    "en": "I taught that death is nothing to us, since what has dissolved feels nothing. A state I will never experience cannot harm me.",
-    "zh": "我教导，死亡与我们无关，因为消散之物没有感觉。一个我永远不会经历的状态，伤害不了我。"
-   },
-   "detail": {
-    "en": "Epicurus is making a logical point, not a consoling one: harm requires someone to be harmed, and death removes the subject along with the experience. His whole ethics follows from clearing away fears that cannot be cashed out — of gods, of the afterlife, of oblivion. Applied here, the question loses its sting: if being forgotten is a state you will never occupy, effort does not need posterity to justify it.",
-    "zh": "伊壁鸠鲁给出的是逻辑论证而非安慰：伤害需要有一个被伤害者，而死亡在取走经验的同时也取走了主体。他的整个伦理学都建立在清除那些兑现不了的恐惧之上 — 对神、对来世、对湮灭的恐惧。用在这里，问题的刺就没了：如果被遗忘是一个你永远不会身处其中的状态，努力就不需要靠后世来证成。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "Death is nothing to us; for that which is dissolved is without sensation, and that which lacks sensation is nothing to us.",
-    "zh": "死亡与我们无关：消散之物没有感觉，而没有感觉之物与我们无关。"
-   },
-   "origin": {
-    "en": "Athens, c. 300 BCE",
-    "zh": "雅典，约公元前 300 年"
-   },
-   "source": {
-    "label": {
-     "en": "Epicurus, Principal Doctrines II, trans. Robert Drew Hicks",
-     "zh": "伊壁鸠鲁《主要教义》第二条，希克斯 译"
-    },
-    "url": "https://en.wikisource.org/wiki/Principal_Doctrines"
-   }
-  },
-  {
-   "id": "q-nobody-remember.C.0",
-   "questionId": "q-nobody-remember",
-   "optionKey": "C",
-   "voiceId": "v-zhuangzi",
-   "kind": "philosophy",
-   "claim": {
-    "en": "I am the book of Zhuangzi: my stories praise the tree whose wood is useless, because its uselessness is what lets it live out its years.",
-    "zh": "我是《庄子》：我讲的故事称赞那棵木材无用的树，因为正是无用，让它活满了天年。"
-   },
-   "detail": {
-    "en": "The line inverts the usual scale: usefulness is what gets a tree measured, felled and consumed, so uselessness is what lets it stand. Zhuangzi's recurring move is to show that the categories we rank things by are ours, not the world's. Against this question, he refuses the premise — a life assessed by what it produced was already being read on the wrong scale.",
-    "zh": "这句话颠倒了通常的尺度：有用才会让一棵树被丈量、砍伐、消耗，所以无用才使它得以存留。庄子反复做的事，就是揭示我们用来排序的范畴属于我们，而非属于世界。面对这个问题，他拒绝其前提 — 一个以产出来评估的人生，本来就被放在错误的尺度上读。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "All men know the advantage of being useful, but no one knows the advantage of being useless.",
-    "zh": "人皆知有用之用，而莫知无用之用也。"
-   },
-   "origin": {
-    "en": "China, c. 4th c. BCE",
-    "zh": "中国，约公元前 4 世纪"
-   },
-   "source": {
-    "label": {
-     "en": "Zhuangzi, Inner Chapters 4, trans. James Legge",
-     "zh": "《庄子·内篇·人间世》，理雅各 译"
-    },
-    "url": "https://en.wikisource.org/wiki/Zhuangzi"
-   }
-  },
-  {
-   "id": "q-nobody-remember.A.1",
-   "questionId": "q-nobody-remember",
-   "optionKey": "A",
-   "voiceId": "v-confucius",
-   "kind": "philosophy",
-   "claim": {
-    "en": "I taught that I should not be troubled when others fail to know me, only when I fail to know them.",
-    "zh": "我教导，别人不了解我，不必忧虑；我不了解别人，才值得忧虑。"
-   },
-   "detail": {
-    "en": "The sentence reverses the anxiety in the question: the problem worth having is not that you go unrecognised but that you fail to recognise others. Confucius consistently redirects attention from standing to conduct — toward parents, colleagues, the people actually in front of you. On this reading being forgotten is not a loss at all, because the work was never addressed to an audience.",
-    "zh": "这句话把问题里的焦虑反转了过来：值得担心的不是你不被了解，而是你不了解别人。孔子一贯把注意力从声名转向行事 — 转向父母、同僚、眼前的人。据此，被遗忘根本不是损失，因为那些工作从来就不是说给观众听的。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "I will not be afflicted at men's not knowing me; I will be afflicted that I do not know men.",
-    "zh": "不患人之不己知，患不知人也。"
-   },
-   "origin": {
-    "en": "China, c. 500 BCE",
-    "zh": "中国，约公元前 500 年"
-   },
-   "source": {
-    "label": {
-     "en": "Analects 1.16, trans. James Legge",
-     "zh": "《论语·学而》1.16，理雅各 译"
-    },
-    "url": "https://en.wikisource.org/wiki/The_Analects_of_Confucius_(Legge)"
-   }
-  },
-  {
-   "id": "q-nobody-remember.A.2",
-   "questionId": "q-nobody-remember",
-   "optionKey": "A",
-   "voiceId": "v-frankl",
-   "kind": "philosophy",
-   "claim": {
-    "en": "I found in the camps that everything can be taken from a person except the freedom to choose how to meet what happens. Meaning is found inside the situation, not collected afterwards.",
-    "zh": "我在集中营里发现，一个人的一切都可以被夺走，除了选择如何面对处境的自由。意义是在处境之中找到的，而不是事后领取的。"
-   },
-   "detail": {
-    "en": "Frankl is describing what remained in the camps once status, work, family and future had been taken: the freedom to choose how to meet what was happening. Carrying that to a life nobody will remember is our step; his point is that meaning is made in the situation itself, not stored in any record. The objection is that Frankl also placed meaning in work and in love for particular people, so he cannot be read as saying attitude alone is enough.",
-    "zh": "弗兰克尔描述的是，当地位、工作、家庭和未来都在集中营里被夺走后，仍然留下的东西：选择如何面对正在发生之事的自由。把这一点用到一个无人记得的人生上，是我们的推论；他的重点是，意义在处境本身中生成，而不是储存在任何记录里。反驳在于，弗兰克尔也把意义放在工作和对具体之人的爱里，所以不能把他读成只靠态度就足够。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "Everything can be taken from a man but one thing: the last of the human freedoms — to choose one's attitude in any given set of circumstances.",
-    "zh": "一切都可以从一个人身上被夺走，除了一件事：人类最后的自由 — 在任何既定处境中选择自己态度的自由。"
-   },
-   "origin": {
-    "en": "Vienna, 1946",
-    "zh": "维也纳，1946 年"
-   },
-   "source": {
-    "label": {
-     "en": "Frankl, Man's Search for Meaning, part one",
-     "zh": "弗兰克尔《活出意义来》第一部"
-    },
-    "url": "https://en.wikipedia.org/wiki/Man%27s_Search_for_Meaning"
-   }
-  },
-  {
-   "id": "q-nobody-remember.B.0",
-   "questionId": "q-nobody-remember",
-   "optionKey": "B",
-   "voiceId": "v-arendt",
-   "kind": "philosophy",
-   "claim": {
-    "en": "I argued that people, though they must die, are born to begin, and that action starts processes others carry on.",
-    "zh": "我主张，人虽然必死，却是为了开始而生；行动开启的进程，会由他人继续下去。"
-   },
-   "detail": {
-    "en": "Natality is Arendt's counterweight to mortality: the significant fact about a person is not that they end but that they begin things others carry on. She separates labour, consumed as it is produced, from action, which starts a chain no one controls. That reframes the question — what outlasts you is not a memory of you but a consequence, and consequences do not need to be attributed to keep running.",
-    "zh": "诞生性是阿伦特对必死性的配重：关于一个人，重要的不是他会终结，而是他开启了他人得以延续之事。她区分随生产即被消耗的劳动，与启动一条无人能控制的链条的行动。这重构了问题 — 比你活得久的不是关于你的记忆，而是后果；而后果不需要被署名也照样运行。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "Men, though they must die, are not born in order to die but in order to begin.",
-    "zh": "人虽必死，但生来不是为了死，而是为了开始。"
-   },
-   "origin": {
-    "en": "United States, 1958",
-    "zh": "美国，1958 年"
-   },
-   "source": {
-    "label": {
-     "en": "Arendt, The Human Condition, §24",
-     "zh": "阿伦特《人的境况》第 24 节"
-    },
-    "url": "https://en.wikipedia.org/wiki/The_Human_Condition_(Arendt_book)"
-   }
-  },
-  {
-   "id": "q-nobody-remember.A.3",
-   "questionId": "q-nobody-remember",
-   "optionKey": "A",
-   "voiceId": "v-marcus-aurelius",
-   "kind": "philosophy",
-   "claim": {
-    "en": "I reminded myself that I will soon forget everything and be forgotten by everyone, so what is truly mine is the present hour.",
-    "zh": "我提醒自己，不久我会忘记一切，也会被一切忘记，所以真正属于我的只有眼前这一刻。"
-   },
-   "detail": {
-    "en": "An emperor writes this to himself, which is what gives it force: the person with the best claim to be remembered is talking himself out of wanting it. The reasoning is plain — the rememberers are as short-lived as the remembered, so fame is a loan from people who are themselves leaving. Against this question, he answers by relocating the whole of what is yours into the present hour.",
-    "zh": "写下这句话的是一位皇帝 — 这正是它的力量所在：最有资格被记住的人，正在说服自己不要去想被记住。推理很朴素：记忆者与被记忆者同样短暂，所以名声是从同样正在离场的人那里借来的。面对这个问题，他的回答是把属于你的一切全部挪回此刻这一小时。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "Shortly thou wilt forget all things, and shortly all things will forget thee.",
-    "zh": "不久你将遗忘万物，不久万物也将遗忘你。"
-   },
-   "origin": {
-    "en": "Rome, c. 175",
-    "zh": "罗马，约 175 年"
-   },
-   "source": {
-    "label": {
-     "en": "Marcus Aurelius, Meditations VII.21, trans. George Long",
-     "zh": "马可·奥勒留《沉思录》7.21，朗 译"
-    },
-    "url": "https://en.wikisource.org/wiki/Meditations_(Long)/Book_VII"
-   }
-  },
-  {
-   "id": "q-nobody-remember.C.1",
-   "questionId": "q-nobody-remember",
-   "optionKey": "C",
-   "voiceId": "v-becker",
-   "kind": "contestedArgument",
-   "claim": {
-    "en": "I argued that the fear of death drives human beings more than anything else, and that much of our striving to leave something behind is a way of denying it.",
-    "zh": "我认为，对死亡的恐惧比任何东西都更深地驱动着人；我们想留下点什么的许多努力，正是在否认死亡。"
-   },
-   "detail": {
-    "en": "Becker argues that the terror of death sits under most human striving, and that cultures offer heroic projects, including works meant to outlast us, as respectable ways not to face it. Reading that as a reason to strive less is our step, not his. The strongest objection comes from Becker himself: he thought people cannot live without some such project, and showing where a motive comes from does not show that the work it drives is worthless.",
-    "zh": "贝克尔主张，对死亡的恐惧藏在人类大多数努力之下，而文化提供各种英雄式的事业，包括想要比自己活得更久的作品，作为不去直视死亡的体面方式。把这一点读成应当少些拼命，是我们的推论，不是他的。最有力的反驳恰恰来自贝克尔自己：他认为人离不开某种这样的事业，而且指出一种动机从何而来，并不能证明它推动的工作没有价值。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "The idea of death, the fear of it, haunts the human animal like nothing else.",
-    "zh": "死亡的念头、对死亡的恐惧，以任何别的事物都不及的方式纠缠着人这种动物。"
-   },
-   "origin": {
-    "en": "United States, 1973",
-    "zh": "美国，1973 年"
-   },
-   "source": {
-    "label": {
-     "en": "Becker, The Denial of Death, preface",
-     "zh": "贝克尔《拒斥死亡》序言"
-    },
-    "url": "https://en.wikipedia.org/wiki/The_Denial_of_Death"
-   }
-  },
-  {
-   "id": "q-nobody-remember.A.4",
-   "questionId": "q-nobody-remember",
-   "optionKey": "A",
-   "voiceId": "v-ecclesiastes",
-   "kind": "religiousTeaching",
-   "claim": {
-    "en": "I am the Preacher's book: I saw that former things are not remembered and later things will not be, and I counselled eating one's bread and doing one's work without illusion.",
-    "zh": "我是传道者的书：我看到，过去的事无人记念，将来的事也不会被记念；我劝人吃自己的饭、做自己的工，不抱幻想。"
-   },
-   "detail": {
-    "en": "The verse states the disappearance of memory twice — backwards and forwards — and then offers nothing to soften it. That refusal is the book's method: it names what is the case and declines the consolations available to it. What it recommends instead is bread, work and company, held without illusion, which is a way of saying the question's premise is true and the effort was never for the record.",
-    "zh": "这节经文两次陈述记忆的消失 — 向前与向后 — 然后不提供任何缓和。这种拒绝正是全书的方法：它指出实情，并回绝手边现成的安慰。它转而推荐饮食、劳作与陪伴，且不带幻想地持守 — 这等于说：问题的前提是真的，而努力从来就不是为了留下记录。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "There is no remembrance of former things; neither shall there be any remembrance of things that are to come with those that shall come after.",
-    "zh": "已过的世代，无人记念；将来的世代，后来的人也不记念。"
-   },
-   "origin": {
-    "en": "Ancient Israel, c. 3rd c. BCE",
-    "zh": "古以色列，约公元前 3 世纪"
-   },
-   "source": {
-    "label": {
-     "en": "Ecclesiastes 1:11, King James Version",
-     "zh": "《传道书》1:11，钦定版"
-    },
-    "url": "https://en.wikisource.org/wiki/Bible_(King_James)/Ecclesiastes"
-   }
-  },
-  {
-   "id": "q-nobody-remember.A.5",
-   "questionId": "q-nobody-remember",
-   "optionKey": "A",
-   "voiceId": "v-camus",
-   "kind": "philosophy",
-   "claim": {
-    "en": "I argued that the world offers no reason, and that once I stop demanding one, the struggle itself can fill a life.",
-    "zh": "我主张，世界不会提供理由；一旦不再向它索要理由，挣扎本身就足以充实一生。"
-   },
-   "detail": {
-    "en": "Sisyphus is condemned to a task with no product, which makes him the exact test case for this question. Camus's claim is that once you stop demanding a reason from a world that has none to give, the pushing itself is available to be lived. He rejects both despair and the leap to faith; what remains he calls revolt, and it needs no audience at the top of the hill.",
-    "zh": "西西弗斯被判处一项没有产物的劳作，这使他恰好成为这个问题的检验案例。加缪的主张是：一旦你不再向一个给不出理由的世界索求理由，推石头这件事本身就变得可以被活。他同时拒绝绝望与信仰的跃升；剩下的他称为反抗，而它在山顶不需要观众。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "The struggle itself towards the heights is enough to fill a man's heart. One must imagine Sisyphus happy.",
-    "zh": "仅仅是向着高处挣扎这件事本身，就足以充满一个人的心。必须想象西西弗斯是幸福的。"
-   },
-   "origin": {
-    "en": "France, 1942",
-    "zh": "法国，1942 年"
-   },
-   "source": {
-    "label": {
-     "en": "Camus, The Myth of Sisyphus, closing lines",
-     "zh": "加缪《西西弗斯神话》结尾"
-    },
-    "url": "https://en.wikipedia.org/wiki/The_Myth_of_Sisyphus"
-   }
-  },
-  {
-   "id": "q-nobody-remember.B.1",
-   "questionId": "q-nobody-remember",
-   "optionKey": "B",
-   "voiceId": "v-comte",
-   "kind": "philosophy",
-   "claim": {
-    "en": "I taught that to live in others is life in the truest sense, and that the best part of a person goes on in Humanity, carried by those who come after.",
-    "zh": "我教导，活在他人之中才是最真实意义上的生命；一个人最好的部分，会由后来的人带着，在人类之中延续下去。"
-   },
-   "detail": {
-    "en": "Comte built a Religion of Humanity in which the dead live on, subjectively as he put it, through their influence on the living and on those to come. Using it to answer the fear of being forgotten is our step. The strongest objection is that Comte's afterlife was a reward for the worthy, judged by successors and kept alive by commemoration, so it sits closer to being remembered than to working without a name.",
-    "zh": "孔德建立了一种人类教，在其中，死者通过对生者和后人的影响，以他所说的主观方式继续存在。用它来回应对被遗忘的恐惧，是我们的推论。最有力的反驳是：孔德设想的这种不朽，是留给值得者的奖赏，由后人评判、靠纪念维持，所以它更接近被记住，而不是不署名地工作。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "To live in others is, in the truest sense of the word, life. Indeed the best part of our own life is passed thus.",
-    "zh": "To live in others is, in the truest sense of the word, life. Indeed the best part of our own life is passed thus."
-   },
-   "origin": {
-    "en": "France, 1848",
-    "zh": "法国，1848 年"
-   },
-   "source": {
-    "label": {
-     "en": "Auguste Comte, A General View of Positivism, trans. J. H. Bridges",
-     "zh": "奥古斯特·孔德《实证主义概观》，布里奇斯 英译"
-    },
-    "url": "https://www.gutenberg.org/ebooks/53799"
-   }
-  },
-  {
-   "id": "q-beliefs-chosen.A.0",
-   "questionId": "q-beliefs-chosen",
-   "optionKey": "A",
-   "voiceId": "v-mill",
-   "kind": "philosophy",
-   "claim": {
-    "en": "I argued that someone who has heard only their own side of a question hardly knows even that side. An opinion has been examined only once it has met the strongest case against it.",
-    "zh": "我论证过，一个只听过自己一方说法的人，连自己这一方也知之甚少。一个意见只有在遇到反方最有力的论证之后，才算经过了检验。"
-   },
-   "detail": {
-    "en": "The line is about competence, not politeness: an opinion you have only ever heard from your own side is one you have not yet examined. Mill's mechanism for escaping inherited belief is not willpower but exposure — you find out what you actually hold by meeting the strongest version of the opposite. That is his answer here: environment sets your starting position, but it does not have to set the final one.",
-    "zh": "这句话谈的是能力而非礼貌：一个你只从自己这一方听说过的意见，是你尚未检验过的意见。密尔摆脱继承信念的机制不是意志力，而是接触 — 你要通过遭遇反面立场的最强版本，才知道自己真正持有什么。这就是他在此的回答：环境设定了你的起点，但不必设定终点。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "He who knows only his own side of the case knows little of that.",
-    "zh": "只知道自己这一方说法的人，对这件事所知甚少。"
-   },
-   "origin": {
-    "en": "United Kingdom, 1859",
-    "zh": "英国，1859 年"
-   },
-   "source": {
-    "label": {
-     "en": "Mill, On Liberty, chapter 2",
-     "zh": "密尔《论自由》第二章"
-    },
-    "url": "https://en.wikisource.org/wiki/On_Liberty"
-   }
-  },
-  {
-   "id": "q-beliefs-chosen.A.1",
-   "questionId": "q-beliefs-chosen",
-   "optionKey": "A",
-   "voiceId": "v-russell",
-   "kind": "philosophy",
-   "claim": {
-    "en": "I held that the wide acceptance of an opinion is no evidence at all that it is sensible. How many people hold a belief is a fact about them, not about the world.",
-    "zh": "我认为，一个意见被广泛接受，丝毫不能证明它合理。有多少人持有某个信念，是关于这些人的事实，而不是关于世界的事实。"
-   },
-   "detail": {
-    "en": "Russell is separating two things this question keeps fusing: how widely a belief is held and whether it is true. Popularity is a fact about a population, not evidence about the world. Applied here, it cuts both ways — discovering that you absorbed a belief from your upbringing tells you where it came from and nothing at all about whether it is correct.",
-    "zh": "罗素把这个问题不断混同的两件事分开：一个信念被持有得多广，与它是否为真。流行是关于人群的事实，而非关于世界的证据。用在这里，它是双向的 — 发现你从成长环境中吸收了某个信念，只告诉你它从哪里来，完全没告诉你它是否正确。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "The fact that an opinion has been widely held is no evidence whatever that it is not utterly absurd.",
-    "zh": "一个意见被广泛持有，丝毫不能证明它不是荒谬透顶的。"
-   },
-   "origin": {
-    "en": "Britain, 1929",
-    "zh": "英国，1929 年"
-   },
-   "source": {
-    "label": {
-     "en": "Russell, Marriage and Morals, chapter 5",
-     "zh": "罗素《婚姻与道德》第五章"
-    },
-    "url": "https://en.wikipedia.org/wiki/Marriage_and_Morals"
-   }
-  },
-  {
-   "id": "q-beliefs-chosen.B.0",
-   "questionId": "q-beliefs-chosen",
-   "optionKey": "B",
-   "voiceId": "v-nietzsche",
-   "kind": "philosophy",
-   "claim": {
-    "en": "I argued that there are no moral facts, only moral interpretations of them, and so I asked whom a value had served before asking whether it was right.",
-    "zh": "我论证过，没有道德的现象，只有对现象的道德解释；所以我先问一种价值曾服务于谁，再问它是否正确。"
-   },
-   "detail": {
-    "en": "The claim is not that morality is fake but that it is interpretation all the way down, and interpretations have authors with interests. The Genealogy's method is to ask who a value served before asking whether it is right, which makes the feeling of obviousness itself the thing to be suspicious of. That lands directly on this question: the beliefs that feel least chosen are the ones most worth tracing.",
-    "zh": "这一主张不是说道德是假的，而是说它自始至终都是解释 — 而解释有其作者与利益。《谱系》的方法是：先问某个价值曾服务于谁，再问它是否正确；这就使「理所当然」这种感觉本身成为最该被怀疑的东西。这恰好落在本题上：那些最不像被选择的信念，最值得追溯。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "There are no moral phenomena at all, but only a moral interpretation of phenomena.",
-    "zh": "根本没有道德现象，只有对现象的道德解释。"
-   },
-   "origin": {
-    "en": "Germany, 1887",
-    "zh": "德国，1887 年"
-   },
-   "source": {
-    "label": {
-     "en": "Nietzsche, Beyond Good and Evil §108, trans. Helen Zimmern",
-     "zh": "尼采《善恶的彼岸》第 108 节，齐默恩 译"
-    },
-    "url": "https://en.wikisource.org/wiki/Beyond_Good_and_Evil"
-   }
-  },
-  {
-   "id": "q-beliefs-chosen.B.1",
-   "questionId": "q-beliefs-chosen",
-   "optionKey": "B",
-   "voiceId": "v-hume",
-   "kind": "philosophy",
-   "claim": {
-    "en": "I argued that reason serves the passions: feeling and custom move us first, and reasoning arrives afterwards to supply the argument.",
-    "zh": "我论证过，理性是为激情服务的：情感和习惯先推动我们，推理随后才到场，为它们提供理由。"
-   },
-   "detail": {
-    "en": "Hume is describing the order in which belief actually forms, not recommending it: sentiment and custom move first, and reasoning arrives afterwards to supply the argument. That is a hard limit on the idea of thinking your way out of your environment — not that it is impossible, but that it is not the default motion and takes deliberate work against the grain.",
-    "zh": "休谟描述的是信念实际形成的次序，而不是在推荐它：情感与习惯先动，推理随后到场来补上论证。这对「靠思考走出环境」构成了硬性限制 — 不是说不可能，而是说它不是默认动作，需要逆着纹理刻意用力。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "Reason is, and ought only to be the slave of the passions, and can never pretend to any other office than to serve and obey them.",
-    "zh": "理性是、且只应当是激情的奴隶，除了服侍与服从激情之外，绝不能僭称任何别的职能。"
-   },
-   "origin": {
-    "en": "Scotland, 1739",
-    "zh": "苏格兰，1739 年"
-   },
-   "source": {
-    "label": {
-     "en": "Hume, A Treatise of Human Nature, II.3.3",
-     "zh": "休谟《人性论》第二卷第三章第三节"
-    },
-    "url": "https://en.wikisource.org/wiki/A_Treatise_of_Human_Nature"
-   }
-  },
-  {
-   "id": "q-beliefs-chosen.C.0",
-   "questionId": "q-beliefs-chosen",
-   "optionKey": "C",
-   "voiceId": "v-beauvoir",
-   "kind": "philosophy",
-   "claim": {
-    "en": "I argued that a woman is made, not born: a role that feels like nature has been assembled by a situation.",
-    "zh": "我论证过，女人是被造就的，而不是生来如此：一个感觉像天性的角色，其实是由处境组装起来的。"
-   },
-   "detail": {
-    "en": "The sentence is about production, not biology: a role that feels like nature turns out to have been assembled by a situation. Beauvoir's analysis generalises past its original subject — whatever feels most simply like who you are is where the shaping was most thorough. Against this question, that is the strongest form of the case: independence is not something a worldview can have.",
-    "zh": "这句话谈的是生产而非生理：一个感觉像本性的角色，最终被发现是由处境组装起来的。波伏娃的分析可以超出其原初主题 — 那些最单纯地感觉像「你是谁」的东西，恰恰是塑造最彻底之处。面对本题，这是该立场最强的形式：独立性不是一个世界观可能拥有的东西。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "One is not born, but rather becomes, a woman.",
-    "zh": "女人不是天生的，而是被造就的。"
-   },
-   "origin": {
-    "en": "France, 1949",
-    "zh": "法国，1949 年"
-   },
-   "source": {
-    "label": {
-     "en": "Beauvoir, The Second Sex, Book II opening line",
-     "zh": "波伏娃《第二性》第二卷开篇"
-    },
-    "url": "https://en.wikipedia.org/wiki/The_Second_Sex"
-   }
-  },
-  {
-   "id": "q-beliefs-chosen.C.1",
-   "questionId": "q-beliefs-chosen",
-   "optionKey": "C",
-   "voiceId": "v-smith",
-   "kind": "philosophy",
-   "claim": {
-    "en": "I described how we come to judge ourselves by imagining a spectator of our own conduct, a judge we built from first being judged by others.",
-    "zh": "我描述过，我们是通过想象一个旁观自己行为的人来评判自己的，而这个评判者，是我们先被别人评判之后才建立起来的。"
-   },
-   "detail": {
-    "en": "Smith's spectator is not a metaphor for conscience but an account of where conscience came from: you were judged before you could judge, and you built the judge out of what you saw. Once assembled, it operates in private and feels entirely your own. That makes his answer to this question uncomfortable — the faculty you would use to check your inherited beliefs was itself inherited.",
-    "zh": "斯密的「旁观者」不是良知的比喻，而是关于良知从何而来的论述：在你能够评判之前你已被评判，而你用所见之物造出了那个评判者。一旦组装完成，它便在私下运作，并且感觉完全属于你自己。这使他对本题的回答令人不适 — 你用来检验继承信念的那个官能，本身就是继承来的。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "We suppose ourselves the spectators of our own behaviour, and endeavour to imagine what effect it would, in this light, produce upon us.",
-    "zh": "我们把自己设想为自身行为的旁观者，并努力想象在这种目光下它会对我们产生什么影响。"
-   },
-   "origin": {
-    "en": "Scotland, 1759",
-    "zh": "苏格兰，1759 年"
-   },
-   "source": {
-    "label": {
-     "en": "Smith, The Theory of Moral Sentiments, III.1",
-     "zh": "斯密《道德情操论》第三卷第一章"
-    },
-    "url": "https://en.wikisource.org/wiki/The_Theory_of_Moral_Sentiments"
-   }
-  },
-  {
-   "id": "q-beliefs-chosen.C.2",
-   "questionId": "q-beliefs-chosen",
-   "optionKey": "C",
-   "voiceId": "v-montaigne",
-   "kind": "philosophy",
-   "claim": {
-    "en": "I watched myself for twenty years and found that I differ from myself, across moods, seasons and company, as much as I differ from other people.",
-    "zh": "我观察了自己二十年，发现随着心情、季节和交往的人不同，我与自己的差别，和我与别人的差别一样大。"
-   },
-   "detail": {
-    "en": "Twenty years of watching himself produced this, and it is a finding rather than a complaint: the same person differs from himself across moods, seasons and company more than he differs from other people. Montaigne's answer to this question is that there is no stable vantage point to be independent from — the self doing the checking keeps moving too.",
-    "zh": "二十年的自我观察得出了这句话，而它是一个发现而非抱怨：同一个人在不同情绪、季节与同伴之间与自己的差别，大于他与他人的差别。蒙田对本题的回答是：根本没有一个稳定的立足点可供「独立」 — 那个进行检验的自我也一直在移动。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "There is as much difference between us and ourselves, as between us and others.",
-    "zh": "我们与自己之间的差别，和我们与他人之间的差别一样大。"
-   },
-   "origin": {
-    "en": "France, 1580",
-    "zh": "法国，1580 年"
-   },
-   "source": {
-    "label": {
-     "en": "Montaigne, Essays II.1, trans. Charles Cotton",
-     "zh": "蒙田《随笔集》第二卷第一章，科顿 译"
-    },
-    "url": "https://en.wikisource.org/wiki/Essays_of_Michel_de_Montaigne"
    }
   },
   {
@@ -9648,285 +7101,6 @@
      "zh": "斯密《道德情操论》第三卷第二章"
     },
     "url": "https://en.wikisource.org/wiki/The_Theory_of_Moral_Sentiments"
-   }
-  },
-  {
-   "id": "q-personality-performed.A.0",
-   "questionId": "q-personality-performed",
-   "optionKey": "A",
-   "voiceId": "v-aristotle",
-   "kind": "philosophy",
-   "claim": {
-    "en": "I argued that we become just by doing just acts and brave by doing brave ones. Character is laid down by what we repeatedly do.",
-    "zh": "我主张，人通过做公正的事成为公正的人，通过做勇敢的事成为勇敢的人。品格是由反复的行动奠定的。"
-   },
-   "detail": {
-    "en": "Aristotle's settled dispositions are laid down by repetition. On this account performance and character are not opposites: performance repeated is precisely how character gets made.",
-    "zh": "亚里士多德所说的稳定倾向由重复奠定。据此，扮演与品格并不对立：重复的扮演正是品格形成的方式。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "We become just by doing just acts, temperate by doing temperate acts, brave by doing brave acts.",
-    "zh": "我们通过做公正之事而成为公正的人，通过做节制之事而成为节制的人，通过做勇敢之事而成为勇敢的人。"
-   },
-   "origin": {
-    "en": "Athens, c. 340 BCE",
-    "zh": "雅典，约公元前 340 年"
-   },
-   "source": {
-    "label": {
-     "en": "Aristotle, Nicomachean Ethics II.1, trans. W. D. Ross",
-     "zh": "亚里士多德《尼各马可伦理学》2.1，罗斯 译"
-    },
-    "url": "https://en.wikisource.org/wiki/Nicomachean_Ethics"
-   }
-  },
-  {
-   "id": "q-personality-performed.A.1",
-   "questionId": "q-personality-performed",
-   "optionKey": "A",
-   "voiceId": "v-goffman",
-   "kind": "evidence",
-   "claim": {
-    "en": "I described everyday life as a performance before others, with a front stage and a back stage. Presenting oneself is not fakery; it is the ordinary medium of social life.",
-    "zh": "我把日常生活描述为在他人面前的表演，有前台，也有后台。呈现自己并不是作假，而是社会生活的寻常方式。"
-   },
-   "detail": {
-    "en": "Goffman describes social life as managed impression: we present a version fitted to the situation. His point is not that people are fake, but that presentation is the ordinary medium of social life.",
-    "zh": "戈夫曼把社会生活描述为被管理的印象：我们呈现出适配情境的版本。他的重点不是人虚伪，而是呈现本就是社会生活的常态媒介。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "Life itself is a dramatically enacted thing.",
-    "zh": "生活本身就是一件被戏剧性地演出的事。"
-   },
-   "origin": {
-    "en": "United States, 1959",
-    "zh": "美国，1959 年"
-   },
-   "source": {
-    "label": {
-     "en": "Goffman, The Presentation of Self in Everyday Life, conclusion",
-     "zh": "戈夫曼《日常生活中的自我呈现》结论"
-    },
-    "url": "https://en.wikipedia.org/wiki/The_Presentation_of_Self_in_Everyday_Life"
-   }
-  },
-  {
-   "id": "q-personality-performed.A.2",
-   "questionId": "q-personality-performed",
-   "optionKey": "A",
-   "voiceId": "v-social-construction",
-   "kind": "contestedArgument",
-   "claim": {
-    "en": "We argue that society is a human product that comes to stand over people as objective fact, and that people are in turn its products. The kinds of person a society names become kinds of person to be.",
-    "zh": "我们认为，社会是人的产物，却又作为客观事实立在人面前，而人反过来也是社会的产物。一个社会所命名的那类人，就成了人可以去成为的那类人。"
-   },
-   "detail": {
-    "en": "Berger and Luckmann describe the loop: arrangements people made come to feel like facts, and then shape the people who inherit them. The description and the described stop being independent.",
-    "zh": "伯格与卢克曼描述了这个回路：人所造的安排逐渐感觉像事实，进而塑造继承它们的人。描述与被描述者不再彼此独立。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "Society is a human product. Society is an objective reality. Man is a social product.",
-    "zh": "社会是人的产物。社会是客观实在。人是社会的产物。"
-   },
-   "origin": {
-    "en": "Sociology, 1966",
-    "zh": "社会学，1966 年"
-   },
-   "source": {
-    "label": {
-     "en": "Berger and Luckmann, The Social Construction of Reality, part II",
-     "zh": "伯格与卢克曼《现实的社会建构》第二部分"
-    },
-    "url": "https://en.wikipedia.org/wiki/The_Social_Construction_of_Reality"
-   }
-  },
-  {
-   "id": "q-personality-performed.C.0",
-   "questionId": "q-personality-performed",
-   "optionKey": "C",
-   "voiceId": "v-montaigne",
-   "kind": "philosophy",
-   "claim": {
-    "en": "I spent years studying myself and found no fixed being to report, only change. So I set out to portray my passing, not my being.",
-    "zh": "我花了多年研究自己，找到的不是一个可以报告的固定存在，而只有变化。所以我要描绘的是我的经过，而不是我的存在。"
-   },
-   "detail": {
-    "en": "Montaigne spent twenty years on this and concluded that inconsistency was the finding, not the failure. He describes movement because movement is what was there.",
-    "zh": "蒙田为此花了二十年，结论是：不一致本身就是发现，而不是失败。他描述流动，因为在那里的正是流动。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "I do not paint his being, I paint his passage.",
-    "zh": "我描绘的不是他的存在，而是他的经过。"
-   },
-   "origin": {
-    "en": "France, 1580",
-    "zh": "法国，1580 年"
-   },
-   "source": {
-    "label": {
-     "en": "Montaigne, Essays III.2, trans. Charles Cotton",
-     "zh": "蒙田《随笔集》第三卷第二章，科顿 译"
-    },
-    "url": "https://en.wikisource.org/wiki/Essays_of_Michel_de_Montaigne"
-   }
-  },
-  {
-   "id": "q-personality-performed.C.1",
-   "questionId": "q-personality-performed",
-   "optionKey": "C",
-   "voiceId": "v-buddhist-anatta",
-   "kind": "religiousTeaching",
-   "claim": {
-    "en": "We teach that a person, examined part by part, is form, feeling, perception, formations and consciousness, and that none of these is a self.",
-    "zh": "我们教导：把一个人逐一拆开检视，只有色、受、想、行、识，其中没有一样是自我。"
-   },
-   "detail": {
-    "en": "The teaching runs through each component of a person in turn and finds none of them a self. If so, asking whether a label found the real you assumes something the analysis says is not there.",
-    "zh": "这一教法逐一检视构成人的各个成分，发现没有一个是我。若如此，追问某个标签是否找到了真正的你，就预设了这一分析认为并不存在的东西。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "Form is not-self. Were form self, then this form would not lead to affliction.",
-    "zh": "色非我。若色是我，则色不应导致苦恼。"
-   },
-   "origin": {
-    "en": "India, c. 5th c. BCE",
-    "zh": "印度，约公元前 5 世纪"
-   },
-   "source": {
-    "label": {
-     "en": "Anattalakkhaṇa Sutta, Saṃyutta Nikāya 22.59",
-     "zh": "《无我相经》，《相应部》22.59"
-    },
-    "url": "https://en.wikipedia.org/wiki/Anattalakkha%E1%B9%87a_Sutta"
-   }
-  },
-  {
-   "id": "q-personality-performed.C.2",
-   "questionId": "q-personality-performed",
-   "optionKey": "C",
-   "voiceId": "v-nietzsche",
-   "kind": "philosophy",
-   "claim": {
-    "en": "I argued that there is no being behind the doing. The doer is a fiction that the habits of grammar add to the deed.",
-    "zh": "我主张，行动背后并没有一个存在。行为者是语法习惯添加到行为上的虚构。"
-   },
-   "detail": {
-    "en": "Nietzsche's target is the grammatical habit of requiring a subject for every verb, and then mistaking that requirement for a discovery about the world. Applying it to a learned personality is our step: on his view there is no performer hidden behind the performing. The objection is that he still speaks of strong and weak natures, which sounds like a self that the performing expresses.",
-    "zh": "尼采针对的是这样一种语法习惯：要求每个动词都有主语，然后把这一要求误认作关于世界的发现。把它用到学来的性格上，是我们的推论：按他的看法，表演背后并没有藏着一个表演者。反驳在于，他自己仍然谈论强者与弱者的天性，这听起来像是一个由行动所表达的自我。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "There is no 'being' behind doing, effecting, becoming; 'the doer' is merely a fiction added to the deed — the deed is everything.",
-    "zh": "在行动、作用、生成的背后并没有「存在」；「行为者」只是被添加到行为之上的虚构 — 行为就是一切。"
-   },
-   "origin": {
-    "en": "Germany, 1887",
-    "zh": "德国，1887 年"
-   },
-   "source": {
-    "label": {
-     "en": "Nietzsche, On the Genealogy of Morals I.13, trans. Horace Samuel",
-     "zh": "尼采《道德的谱系》第一章第 13 节，塞缪尔 译"
-    },
-    "url": "https://en.wikisource.org/wiki/The_Genealogy_of_Morals"
-   }
-  },
-  {
-   "id": "q-personality-performed.C.3",
-   "questionId": "q-personality-performed",
-   "optionKey": "C",
-   "voiceId": "v-hume",
-   "kind": "philosophy",
-   "claim": {
-    "en": "I found, whenever I looked into myself, only a bundle of perceptions in constant flux, never a self that has them.",
-    "zh": "我审视自己时，只找到一束不断流变的知觉，从未找到拥有这些知觉的自我。"
-   },
-   "detail": {
-    "en": "Hume reports that introspection turns up particular impressions and no observer behind them. The traits may be real enough; the unified owner is the part he cannot find.",
-    "zh": "休谟报告说，内省找到的是一个个具体印象，而没有它们背后的观察者。特征或许足够真实；他找不到的是那个统一的拥有者。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "They are nothing but a bundle or collection of different perceptions, which succeed each other with an inconceivable rapidity.",
-    "zh": "它们不过是一束或一组不同的知觉，以不可思议的速度彼此接续。"
-   },
-   "origin": {
-    "en": "Scotland, 1739",
-    "zh": "苏格兰，1739 年"
-   },
-   "source": {
-    "label": {
-     "en": "Hume, A Treatise of Human Nature, I.4.6",
-     "zh": "休谟《人性论》第一卷第四章第六节"
-    },
-    "url": "https://en.wikisource.org/wiki/A_Treatise_of_Human_Nature"
-   }
-  },
-  {
-   "id": "q-personality-performed.B.0",
-   "questionId": "q-personality-performed",
-   "optionKey": "B",
-   "voiceId": "v-pascal",
-   "kind": "philosophy",
-   "claim": {
-    "en": "I held that vanity drives us to build a second, imagined self in other people's opinion, and to neglect our true being in order to keep it up.",
-    "zh": "我认为，虚荣驱使我们在别人的看法里经营一个想象出来的自己，并为了维持它而忽略真实的存在。"
-   },
-   "detail": {
-    "en": "Pascal is writing about vanity: the show we keep up for others becomes a second, imaginary being, maintained at the expense of the true one. Applying that to a personality learned as a role is our step. The objection is that Pascal promises no flattering self beneath the mask; he saw our own being as close to nothing, so on his account taking the mask off reveals need, not an authentic personality.",
-    "zh": "帕斯卡写的是虚荣：我们为别人维持的表演，会变成第二个、想象出来的存在，代价是忽略真实的那一个。把这一点用到作为角色学来的性格上，是我们的推论。反驳在于，帕斯卡并没有许诺面具下有一个讨人喜欢的自我；他认为我们自身的存在近乎虚无，所以按他的说法，摘下面具看到的是匮乏，而不是一个本真的性格。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "We are not content with the life we have in ourselves and in our own being, we wish to live an imaginary life in the idea of others, and to this end we strive to make a show. We labour incessantly to embellish and preserve this imaginary being, and we neglect the true.",
-    "zh": "We are not content with the life we have in ourselves and in our own being, we wish to live an imaginary life in the idea of others, and to this end we strive to make a show. We labour incessantly to embellish and preserve this imaginary being, and we neglect the true."
-   },
-   "origin": {
-    "en": "France, 1670",
-    "zh": "法国，1670 年"
-   },
-   "source": {
-    "label": {
-     "en": "Blaise Pascal, Thoughts, trans. C. Kegan Paul",
-     "zh": "布莱兹·帕斯卡《思想录》，基根·保罗 英译"
-    },
-    "url": "https://www.gutenberg.org/ebooks/46921"
-   }
-  },
-  {
-   "id": "q-personality-performed.B.1",
-   "questionId": "q-personality-performed",
-   "optionKey": "B",
-   "voiceId": "v-emerson",
-   "kind": "philosophy",
-   "claim": {
-    "en": "I argued that a person should live by his own mind rather than by the world's opinion, and that greatness means keeping that independence in the middle of the crowd.",
-    "zh": "我主张，人应当按自己的心意而不是世人的看法生活；伟大，就是在人群之中仍保持这种独立。"
-   },
-   "detail": {
-    "en": "In Self-Reliance Emerson sets the self a person finds in solitude against the conformity society rewards, and asks for the first to be kept in company. Treating a learned personality as that kind of conformity is our step. The strongest objection is that Emerson assumes the inner self rather than showing it: he never says how to tell one's own voice from a role absorbed so early that it feels like one's own.",
-    "zh": "在《自立》中，爱默生把人在独处中找到的自我，与社会所奖赏的随众对立起来，并要求人在人群中也守住前者。把学来的性格看作这种随众，是我们的推论。最有力的反驳是：爱默生假定了内在的自我，却没有证明它；他从没说明，怎样把自己的声音，与一个早早学会、以至于感觉像是自己的角色区分开来。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "It is easy in the world to live after the world’s opinion; it is easy in solitude to live after our own; but the great man is he who in the midst of the crowd keeps with perfect sweetness the independence of solitude.",
-    "zh": "It is easy in the world to live after the world’s opinion; it is easy in solitude to live after our own; but the great man is he who in the midst of the crowd keeps with perfect sweetness the independence of solitude."
-   },
-   "origin": {
-    "en": "United States, 1841",
-    "zh": "美国，1841 年"
-   },
-   "source": {
-    "label": {
-     "en": "Ralph Waldo Emerson, Self-Reliance, in Essays: First Series",
-     "zh": "拉尔夫·沃尔多·爱默生《自立》，收入《随笔：第一辑》"
-    },
-    "url": "https://www.gutenberg.org/ebooks/2944"
    }
   },
   {
@@ -10786,37 +7960,6 @@
    ]
   },
   {
-   "id": "v-camus",
-   "name": {
-    "en": "Camus",
-    "zh": "加缪"
-   },
-   "kind": "philosophy",
-   "type": "person",
-   "origin": {
-    "en": "France, 1942",
-    "zh": "法国，1942 年"
-   },
-   "wiki": "Albert_Camus",
-   "reach": {
-    "weight": 55,
-    "note": {
-     "en": "One of the most-read philosophical essays of the 20th century",
-     "zh": "20 世纪最广为阅读的哲学随笔之一"
-    }
-   },
-   "image": {
-    "file": "camus.jpg",
-    "licence": "Public domain",
-    "licenceUrl": null,
-    "credit": "Photograph by United Press International",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Albert_Camus,_gagnant_de_prix_Nobel,_portrait_en_buste,_pos%C3%A9_au_bureau,_faisant_face_%C3%A0_gauche,_cigarette_de_tabagisme.jpg"
-   },
-   "workIds": [
-    "w-myth-of-sisyphus"
-   ]
-  },
-  {
    "id": "v-frankl",
    "name": {
     "en": "Frankl",
@@ -10945,31 +8088,6 @@
    },
    "workIds": [
     "w-analects"
-   ]
-  },
-  {
-   "id": "v-buddhist-anatta",
-   "name": {
-    "en": "Anattā",
-    "zh": "无我"
-   },
-   "kind": "religiousTeaching",
-   "type": "school",
-   "origin": {
-    "en": "India, c. 5th c. BCE",
-    "zh": "印度，约公元前 5 世纪"
-   },
-   "wiki": "Anatt%C4%81",
-   "reach": {
-    "weight": 80,
-    "note": {
-     "en": "Core doctrine for ~500m Buddhists",
-     "zh": "约 5 亿佛教徒的核心教义"
-    }
-   },
-   "image": null,
-   "workIds": [
-    "w-what-buddha-taught"
    ]
   },
   {
@@ -11141,37 +8259,6 @@
    "image": null,
    "workIds": [
     "w-second-sex"
-   ]
-  },
-  {
-   "id": "v-goffman",
-   "name": {
-    "en": "Goffman",
-    "zh": "戈夫曼"
-   },
-   "kind": "evidence",
-   "type": "person",
-   "origin": {
-    "en": "United States, 1959",
-    "zh": "美国，1959 年"
-   },
-   "wiki": "Erving_Goffman",
-   "reach": {
-    "weight": 50,
-    "note": {
-     "en": "Among the most cited sociologists of the 20th century",
-     "zh": "20 世纪被引用最多的社会学家之一"
-    }
-   },
-   "image": {
-    "file": "goffman.jpg",
-    "licence": "Public domain",
-    "licenceUrl": null,
-    "credit": "Unknown authorUnknown author",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Erving_Goffman_circa_1940.jpg"
-   },
-   "workIds": [
-    "w-presentation-of-self"
    ]
   },
   {
@@ -11575,31 +8662,6 @@
    },
    "workIds": [
     "w-will-to-believe"
-   ]
-  },
-  {
-   "id": "v-social-construction",
-   "name": {
-    "en": "Social construction",
-    "zh": "社会建构论"
-   },
-   "kind": "contestedArgument",
-   "type": "school",
-   "origin": {
-    "en": "Sociology, 1966",
-    "zh": "社会学，1966 年"
-   },
-   "wiki": "Social_constructionism",
-   "reach": {
-    "weight": 52,
-    "note": {
-     "en": "A dominant framework across the social sciences",
-     "zh": "社会科学中的主导框架之一"
-    }
-   },
-   "image": null,
-   "workIds": [
-    "w-social-construction-reality"
    ]
   },
   {
@@ -12037,29 +9099,6 @@
    "workIds": []
   },
   {
-   "id": "v-du-bois",
-   "name": {
-    "en": "W. E. B. Du Bois",
-    "zh": "杜波依斯"
-   },
-   "kind": "philosophy",
-   "type": "person",
-   "origin": {
-    "en": "United States, 1903",
-    "zh": "美国，1903 年"
-   },
-   "wiki": "W._E._B._Du_Bois",
-   "reach": null,
-   "image": {
-    "file": "du-bois.jpg",
-    "licence": "Public domain",
-    "licenceUrl": null,
-    "credit": "James E. Purdy (photographer), 1907",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:W.E.B._Du_Bois_by_James_E._Purdy,_1907_(3x4).jpg"
-   },
-   "workIds": []
-  },
-  {
    "id": "v-plato",
    "name": {
     "en": "Plato",
@@ -12248,29 +9287,6 @@
    "workIds": []
   },
   {
-   "id": "v-addams",
-   "name": {
-    "en": "Addams",
-    "zh": "亚当斯"
-   },
-   "kind": "philosophy",
-   "type": "person",
-   "origin": {
-    "en": "Chicago, 1902",
-    "zh": "芝加哥，1902 年"
-   },
-   "wiki": "Jane_Addams",
-   "reach": null,
-   "image": {
-    "file": "addams.jpg",
-    "licence": "Public domain",
-    "licenceUrl": null,
-    "credit": "Bain News Service, c. 1924–26",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jane_Addams_-_Bain_News_Service.jpg"
-   },
-   "workIds": []
-  },
-  {
    "id": "v-bacon",
    "name": {
     "en": "Bacon",
@@ -12340,40 +9356,6 @@
     "zh": "英格兰，1792 年"
    },
    "wiki": "Mary_Wollstonecraft",
-   "reach": null,
-   "image": null,
-   "workIds": []
-  },
-  {
-   "id": "v-dewey",
-   "name": {
-    "en": "Dewey",
-    "zh": "杜威"
-   },
-   "kind": "philosophy",
-   "type": "person",
-   "origin": {
-    "en": "United States, 1916",
-    "zh": "美国，1916 年"
-   },
-   "wiki": "John_Dewey",
-   "reach": null,
-   "image": null,
-   "workIds": []
-  },
-  {
-   "id": "v-comte",
-   "name": {
-    "en": "Comte",
-    "zh": "孔德"
-   },
-   "kind": "philosophy",
-   "type": "person",
-   "origin": {
-    "en": "France, 1848",
-    "zh": "法国，1848 年"
-   },
-   "wiki": "Auguste_Comte",
    "reach": null,
    "image": null,
    "workIds": []
@@ -12783,37 +9765,6 @@
    "authorBlurb": null
   },
   {
-   "id": "w-presentation-of-self",
-   "title": {
-    "en": "The Presentation of Self in Everyday Life",
-    "zh": "The Presentation of Self in Everyday Life"
-   },
-   "author": {
-    "en": "Goffman",
-    "zh": "戈夫曼"
-   },
-   "year": {
-    "en": "1959",
-    "zh": "1959 年"
-   },
-   "place": {
-    "en": "United States",
-    "zh": "美国"
-   },
-   "desc": {
-    "en": "Social life described as staged performance, with front and back regions.",
-    "zh": "把社会生活描述为舞台表演，区分前台与后台。"
-   },
-   "why": {
-    "en": "Once you have read it you cannot stop noticing the performance, including your own.",
-    "zh": "读过之后，你会不断注意到表演 — 包括你自己的。"
-   },
-   "wiki": "The_Presentation_of_Self_in_Everyday_Life",
-   "image": null,
-   "authorWiki": null,
-   "authorBlurb": null
-  },
-  {
    "id": "w-reasons-and-persons",
    "title": {
     "en": "Reasons and Persons",
@@ -13186,37 +10137,6 @@
     "zh": "关于无我与缘起的简明导论，几乎没有术语。"
    },
    "wiki": "Walpola_Rahula",
-   "image": null,
-   "authorWiki": null,
-   "authorBlurb": null
-  },
-  {
-   "id": "w-social-construction-reality",
-   "title": {
-    "en": "The Social Construction of Reality",
-    "zh": "The Social Construction of Reality"
-   },
-   "author": {
-    "en": "Berger & Luckmann",
-    "zh": "伯格与卢克曼"
-   },
-   "year": {
-    "en": "1966",
-    "zh": "1966 年"
-   },
-   "place": {
-    "en": "United States",
-    "zh": "美国"
-   },
-   "desc": {
-    "en": "How shared reality is built and then experienced as given.",
-    "zh": "共享的现实如何被建构，又如何被体验为理所当然。"
-   },
-   "why": {
-    "en": "The book that made 'socially constructed' a phrase, for better and worse.",
-    "zh": "让「社会建构」成为流行说法的那本书 — 有好有坏。"
-   },
-   "wiki": "The_Social_Construction_of_Reality",
    "image": null,
    "authorWiki": null,
    "authorBlurb": null
