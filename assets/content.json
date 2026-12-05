@@ -78,8 +78,8 @@
     "zh": "比特币崩了。有哪种钱是真的吗？"
    },
    "why": {
-    "en": "Bitcoin just fell below $50,000. Is any money worth more than our belief in it?",
-    "zh": "比特币刚跌破 5 万美元。有哪种钱，值的不只是我们对它的信任？"
+    "en": "Your salary, your savings, your rent: numbers that work only because everyone agrees on them. This week Bitcoin fell below $50,000, less than half its peak. Was that belief failing, or just what all money is?",
+    "zh": "你的工资、存款、房租，都是只因大家认可才成立的数字。这周比特币跌破 5 万美元，不到高点的一半。那是信念崩塌，还是所有钱本来就是这样？"
    },
    "baselinePct": null,
    "joined": null,
@@ -88,22 +88,22 @@
     {
      "key": "A",
      "label": {
-      "en": "No — it's all agreement",
-      "zh": "没有——全是约定"
+      "en": "Money is only a shared agreement",
+      "zh": "钱只是一种共同的约定"
      }
     },
     {
      "key": "B",
      "label": {
-      "en": "Yes — if it stands for real goods",
-      "zh": "有——代表真实物品的钱"
+      "en": "Real money stands for real work and goods",
+      "zh": "真正的钱代表真实的劳动和物品"
      }
     },
     {
      "key": "C",
      "label": {
-      "en": "Wrong question — don't lean on it",
-      "zh": "问错了——别把生活押在钱上"
+      "en": "Don't rest your life on any money",
+      "zh": "别把生活寄托在任何钱上"
      }
     }
    ],
@@ -113,8 +113,7 @@
      "verdictSub": null,
      "responseIds": [
       "q-bitcoin-crash-money-belief.A.0",
-      "q-bitcoin-crash-money-belief.A.1",
-      "q-bitcoin-crash-money-belief.A.2"
+      "q-bitcoin-crash-money-belief.A.1"
      ],
      "workIds": []
     },
@@ -123,8 +122,7 @@
      "verdictSub": null,
      "responseIds": [
       "q-bitcoin-crash-money-belief.B.0",
-      "q-bitcoin-crash-money-belief.B.1",
-      "q-bitcoin-crash-money-belief.B.2"
+      "q-bitcoin-crash-money-belief.B.1"
      ],
      "workIds": []
     },
@@ -133,7 +131,8 @@
      "verdictSub": null,
      "responseIds": [
       "q-bitcoin-crash-money-belief.C.0",
-      "q-bitcoin-crash-money-belief.C.1"
+      "q-bitcoin-crash-money-belief.C.1",
+      "q-bitcoin-crash-money-belief.C.2"
      ],
      "workIds": []
     }
@@ -2147,37 +2146,6 @@
    "id": "q-bitcoin-crash-money-belief.A.1",
    "questionId": "q-bitcoin-crash-money-belief",
    "optionKey": "A",
-   "voiceId": "v-locke",
-   "kind": "philosophy",
-   "claim": {
-    "en": "I argued that money is a lasting thing people agreed to accept for the perishable things that keep us alive.",
-    "zh": "我论证过：货币是一种持久之物，人们约定用它来换取易腐的维生之物。"
-   },
-   "detail": {
-    "en": "Locke was explaining how unequal property could arise before government, and his money was gold and silver. Applying his 'mutual consent' to a digital coin is our step. The objection is that he leaned on money that does not spoil; Bitcoin does not spoil either, yet its price can still collapse, which suggests consent is not a fixed thing people give once.",
-    "zh": "洛克要解释的是，在政府出现之前，财产为何会变得不平等；他说的货币是金银。把他的“相互同意”用到一种数字货币上，是我们的引申。反驳在于：他倚重的是货币不会腐坏这一点；比特币同样不会腐坏，价格却照样可以崩塌，这说明“同意”并不是人们给一次就固定下来的东西。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "And thus came in the use of money, some lasting thing that men might keep without spoiling, and that by mutual consent men would take in exchange for the truly useful, but perishable supports of life.",
-    "zh": "And thus came in the use of money, some lasting thing that men might keep without spoiling, and that by mutual consent men would take in exchange for the truly useful, but perishable supports of life."
-   },
-   "origin": {
-    "en": "England, 1689",
-    "zh": "英格兰，1689 年"
-   },
-   "source": {
-    "label": {
-     "en": "John Locke, Second Treatise of Government, ch. V, sect. 47",
-     "zh": "约翰·洛克《政府论（下篇）》第五章第 47 节"
-    },
-    "url": "https://www.gutenberg.org/ebooks/7370"
-   }
-  },
-  {
-   "id": "q-bitcoin-crash-money-belief.A.2",
-   "questionId": "q-bitcoin-crash-money-belief",
-   "optionKey": "A",
    "voiceId": "v-hume",
    "kind": "philosophy",
    "claim": {
@@ -2268,37 +2236,6 @@
    }
   },
   {
-   "id": "q-bitcoin-crash-money-belief.B.2",
-   "questionId": "q-bitcoin-crash-money-belief",
-   "optionKey": "B",
-   "voiceId": "v-kropotkin",
-   "kind": "philosophy",
-   "claim": {
-    "en": "I argued that real wealth is what generations built: cleared forests, drained marshes, roads.",
-    "zh": "我论证过：真正的财富是一代代人建成的：砍伐的森林、排干的沼泽、修好的道路。"
-   },
-   "detail": {
-    "en": "Kropotkin was arguing that land, machines and housing should be held in common, not judging any kind of money. Using him to say that a price with nothing built behind it is not wealth is our step. The objection is that his own picture leaves out what money does well: letting millions of strangers who share no common store trade with one another at all.",
-    "zh": "克鲁泡特金主张的是土地、机器和住房应当公有，他并没有评判哪一种货币。用他来说明“背后什么都没建成的价格不算财富”，是我们的引申。反驳在于：他的图景恰恰漏掉了货币擅长的事——让成百万素不相识、没有公共仓库的人能够彼此交易。"
-   },
-   "extra": null,
-   "quote": {
-    "en": "For thousands of years millions of men have laboured to clear the forests, to drain the marshes, and to open up highways by land and water.",
-    "zh": "For thousands of years millions of men have laboured to clear the forests, to drain the marshes, and to open up highways by land and water."
-   },
-   "origin": {
-    "en": "London, 1906",
-    "zh": "伦敦，1906 年"
-   },
-   "source": {
-    "label": {
-     "en": "Peter Kropotkin, The Conquest of Bread, ch. I",
-     "zh": "克鲁泡特金《面包的征服》第一章"
-    },
-    "url": "https://www.gutenberg.org/ebooks/23428"
-   }
-  },
-  {
    "id": "q-bitcoin-crash-money-belief.C.0",
    "questionId": "q-bitcoin-crash-money-belief",
    "optionKey": "C",
@@ -2358,6 +2295,37 @@
      "zh": "梭罗《瓦尔登湖》〈我生活的地方；我为何生活〉"
     },
     "url": "https://www.gutenberg.org/ebooks/205"
+   }
+  },
+  {
+   "id": "q-bitcoin-crash-money-belief.C.2",
+   "questionId": "q-bitcoin-crash-money-belief",
+   "optionKey": "C",
+   "voiceId": "v-confucius",
+   "kind": "philosophy",
+   "claim": {
+    "en": "I said that with coarse rice, water and my arm for a pillow I still had joy; riches gained without what is right are to me a floating cloud.",
+    "zh": "我说过：吃粗饭、喝清水、弯起胳膊当枕头，乐趣也在其中；不义得来的富贵，对我如浮云。"
+   },
+   "detail": {
+    "en": "Confucius was speaking of wealth gained wrongly, not of wealth that might vanish, and applying him to a crash is our step. The objection is that most people who held Bitcoin did nothing unrighteous; his line tells you where to rest your joy, not what to do with savings you have already lost.",
+    "zh": "孔子说的是以不义手段得来的财富，而不是可能会消失的财富；把它用在一场崩盘上，是我们的引申。反驳在于：大多数持有比特币的人并没有做什么不义之事；他这句话告诉你该把快乐放在哪里，却没告诉你已经赔掉的积蓄该怎么办。"
+   },
+   "extra": null,
+   "quote": {
+    "en": "Riches and honours acquired by unrighteousness, are to me as a floating cloud.",
+    "zh": "不義而富且貴，於我如浮雲。"
+   },
+   "origin": {
+    "en": "China, c. 500 BCE",
+    "zh": "中国，约公元前 500 年"
+   },
+   "source": {
+    "label": {
+     "en": "Confucius, Analects 7.15, trans. James Legge",
+     "zh": "《论语·述而》7.15，理雅各 英译"
+    },
+    "url": "https://www.gutenberg.org/ebooks/3330"
    }
   },
   {
