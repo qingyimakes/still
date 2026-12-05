@@ -7960,6 +7960,37 @@
    ]
   },
   {
+   "id": "v-camus",
+   "name": {
+    "en": "Camus",
+    "zh": "加缪"
+   },
+   "kind": "philosophy",
+   "type": "person",
+   "origin": {
+    "en": "France, 1942",
+    "zh": "法国，1942 年"
+   },
+   "wiki": "Albert_Camus",
+   "reach": {
+    "weight": 55,
+    "note": {
+     "en": "One of the most-read philosophical essays of the 20th century",
+     "zh": "20 世纪最广为阅读的哲学随笔之一"
+    }
+   },
+   "image": {
+    "file": "camus.jpg",
+    "licence": "Public domain",
+    "licenceUrl": null,
+    "credit": "Photograph by United Press International",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Albert_Camus,_gagnant_de_prix_Nobel,_portrait_en_buste,_pos%C3%A9_au_bureau,_faisant_face_%C3%A0_gauche,_cigarette_de_tabagisme.jpg"
+   },
+   "workIds": [
+    "w-myth-of-sisyphus"
+   ]
+  },
+  {
    "id": "v-frankl",
    "name": {
     "en": "Frankl",
@@ -8259,6 +8290,37 @@
    "image": null,
    "workIds": [
     "w-second-sex"
+   ]
+  },
+  {
+   "id": "v-goffman",
+   "name": {
+    "en": "Goffman",
+    "zh": "戈夫曼"
+   },
+   "kind": "evidence",
+   "type": "person",
+   "origin": {
+    "en": "United States, 1959",
+    "zh": "美国，1959 年"
+   },
+   "wiki": "Erving_Goffman",
+   "reach": {
+    "weight": 50,
+    "note": {
+     "en": "Among the most cited sociologists of the 20th century",
+     "zh": "20 世纪被引用最多的社会学家之一"
+    }
+   },
+   "image": {
+    "file": "goffman.jpg",
+    "licence": "Public domain",
+    "licenceUrl": null,
+    "credit": "Unknown authorUnknown author",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Erving_Goffman_circa_1940.jpg"
+   },
+   "workIds": [
+    "w-presentation-of-self"
    ]
   },
   {
@@ -9760,6 +9822,37 @@
     "zh": "「身份由处境造就而非在自然中被发现」这一论证的源头。"
    },
    "wiki": "The_Second_Sex",
+   "image": null,
+   "authorWiki": null,
+   "authorBlurb": null
+  },
+  {
+   "id": "w-presentation-of-self",
+   "title": {
+    "en": "The Presentation of Self in Everyday Life",
+    "zh": "The Presentation of Self in Everyday Life"
+   },
+   "author": {
+    "en": "Goffman",
+    "zh": "戈夫曼"
+   },
+   "year": {
+    "en": "1959",
+    "zh": "1959 年"
+   },
+   "place": {
+    "en": "United States",
+    "zh": "美国"
+   },
+   "desc": {
+    "en": "Social life described as staged performance, with front and back regions.",
+    "zh": "把社会生活描述为舞台表演，区分前台与后台。"
+   },
+   "why": {
+    "en": "Once you have read it you cannot stop noticing the performance, including your own.",
+    "zh": "读过之后，你会不断注意到表演 — 包括你自己的。"
+   },
+   "wiki": "The_Presentation_of_Self_in_Everyday_Life",
    "image": null,
    "authorWiki": null,
    "authorBlurb": null
