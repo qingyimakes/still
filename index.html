@@ -6545,6 +6545,16 @@ async function agentSpeak(c, cast){
       save(); render(); refreshAgentInfo();
       continue;
     }
+    // Busy only when the last model really was rate limited (the agent sets
+    // row.busy on a 429). Any other failure is said as a failure, so a broken
+    // key or model never reads as "try again in a minute" (B65).
+    if(row && row.why && row.why.degraded && !row.busy){
+      c.msgs.push({ id:null, name:'—', at: Date.now(), said:null, text:
+        t(`The model could not answer, so ${pn(p)} has no reply. This is a fault on our side, not a busy moment.`,
+          `模型没能作答，${pn(p)} 这次没有回应。这是我们这边的故障，不是繁忙。`) });
+      save(); render();
+      continue;
+    }
     if(row && row.why && row.why.degraded){ busy = true; row = null; }
     if(busy){
       c.msgs.push({ id:null, name:'—', at: Date.now(), said:null, text:
