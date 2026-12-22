@@ -151,6 +151,11 @@ img{max-width:100%}
   padding:1px var(--sp-xs);border-radius:var(--r-pill);background:var(--chip);
   color:var(--ink-secondary);text-shadow:none;white-space:nowrap;letter-spacing:normal}
 .nav .brand-rp{font-size:11px}
+/* The chip centres on the wordmark's height, not its baseline. */
+.brand:has(.brand-rp){display:inline-flex;align-items:center}
+.nav .nav-brand:has(.brand-rp){display:none;align-items:center}
+@media (min-width:900px){.nav .nav-brand:has(.brand-rp){display:flex}}
+.brand .brand-rp,.nav-brand .brand-rp{vertical-align:baseline}
 /* Every back button is the same round chevron, as the app's system back:
    no words, the label is for screen readers. */
 .bar .back,.rback{width:44px;height:44px;border-radius:50%;display:flex;align-items:center;
