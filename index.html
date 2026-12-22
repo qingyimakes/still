@@ -144,6 +144,13 @@ img{max-width:100%}
   left:0;right:0;top:calc(-1 * env(safe-area-inset-top,0px));bottom:-14px;
   background:linear-gradient(var(--bg) 70%,rgba(250,250,250,0))}
 .brand{font-family:var(--serif);font-style:italic;font-size:17px}
+/* "Research preview" beside the wordmark, on every page (founder, 2026-12-22).
+   Same chip as .rp-pill: its own background, so it reads on the forest too. */
+.brand-rp{display:inline-block;vertical-align:middle;margin-left:var(--sp-xs);
+  font-family:var(--sans);font-style:normal;font-size:11px;font-weight:500;line-height:1.4;
+  padding:1px var(--sp-xs);border-radius:var(--r-pill);background:var(--chip);
+  color:var(--ink-secondary);text-shadow:none;white-space:nowrap;letter-spacing:normal}
+.nav .brand-rp{font-size:11px}
 /* Every back button is the same round chevron, as the app's system back:
    no words, the label is for screen readers. */
 .bar .back,.rback{width:44px;height:44px;border-radius:50%;display:flex;align-items:center;
@@ -1929,7 +1936,7 @@ button.sim-tag:hover{color:var(--ink)}
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"
            stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
     </button>
-    <span class="brand">Still</span>
+    <span class="brand">Still<span class="brand-rp" id="brand-rp">Research preview</span></span>
     <button type="button" class="rp-pill bar-acc" id="bar-acc" data-join="home" hidden></button>
     <button type="button" class="bar-set" id="bar-set" data-me-settings="1" aria-label="Settings" hidden><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button>
   </header>
@@ -7660,7 +7667,7 @@ const TABS = [
 function navBar(){
   const cur = stack[0].tab;
   document.getElementById('nav').innerHTML =
-    '<span class="nav-brand">Still</span>' + `<div class="vresize" data-resize="nav" role="separator"
+    `<span class="nav-brand">Still<span class="brand-rp">${t('Research preview','研究预览')}</span></span>` + `<div class="vresize" data-resize="nav" role="separator"
       aria-orientation="vertical" tabindex="0" aria-label="${t('Resize the sidebar','调整侧栏宽度')}"></div>` + TABS.map(([id, label, path]) => `
     <button data-tab="${id}" ${cur===id?'aria-current="page"':''}>
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
@@ -7815,6 +7822,7 @@ function render(){
   const showAcc = e.tab === 'home' && stack.length <= 1 && !!accessUrl() && !hasAccess() && !onList() && !seated();
   accBtn.hidden = !showAcc;
   accBtn.textContent = t('Request access', '申请访问');
+  document.getElementById('brand-rp').textContent = t('Research preview', '研究预览');
   // Settings: a gear at the bar's right on Me, signed in or not (founder).
   const setBtn = document.getElementById('bar-set');
   const showSet = e.tab === 'me' && stack.length <= 1;
